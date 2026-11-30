@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-348471756086.0,
+348699369656.0,
 "China"
 ],
 [
@@ -434,7 +434,7 @@
 [
 "0857.HK",
 "PetroChina",
-225114893959.0,
+224998006790.0,
 "China"
 ],
 [
@@ -468,16 +468,16 @@
 "United States"
 ],
 [
-"0941.HK",
-"China Mobile",
-214779185378.0,
-"China"
-],
-[
 "MC.PA",
 "LVMH",
 214757839036.0,
 "France"
+],
+[
+"0941.HK",
+"China Mobile",
+214640702041.0,
+"China"
 ],
 [
 "AXP",
@@ -494,7 +494,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-202563280890.0,
+202870176216.0,
 "India"
 ],
 [
@@ -558,6 +558,12 @@
 "Canada"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+189324801626.0,
+"United Arab Emirates"
+],
+[
 "ALV.DE",
 "Allianz SE",
 189201893633.0,
@@ -586,12 +592,6 @@
 "Abbott Laboratories",
 187170930688.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186876121227.0,
-"United Arab Emirates"
 ],
 [
 "APH",

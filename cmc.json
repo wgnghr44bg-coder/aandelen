@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-898368691733.0,
+900811256598.0,
 "South Korea"
 ],
 [
@@ -134,7 +134,7 @@
 [
 "000660.KS",
 "SK Hynix",
-620522029893.0,
+624754053682.0,
 "South Korea"
 ],
 [
@@ -156,16 +156,16 @@
 "Netherlands"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-489745315195.0,
-"China"
-],
-[
 "COST",
 "Costco",
 486471860224.0,
 "United States"
+],
+[
+"601939.SS",
+"China Construction Bank",
+482265320872.0,
+"China"
 ],
 [
 "KO",
@@ -186,15 +186,15 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-413981677433.0,
-"China"
-],
-[
 "0700.HK",
 "Tencent",
 409104570000.0,
+"China"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+406607923054.0,
 "China"
 ],
 [
@@ -204,16 +204,16 @@
 "United States"
 ],
 [
+"688825.SS",
+"CXMT",
+399852671692.0,
+"China"
+],
+[
 "RO.SW",
 "Roche",
 393398725302.0,
 "Switzerland"
-],
-[
-"688825.SS",
-"CXMT",
-390687605124.0,
-"China"
 ],
 [
 "CSCO",
@@ -230,7 +230,7 @@
 [
 "601988.SS",
 "Bank of China",
-356887747292.0,
+351553815631.0,
 "China"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-347926672810.0,
+347015891397.0,
 "China"
 ],
 [
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-279258736509.0,
+275061607762.0,
 "China"
 ],
 [
@@ -440,7 +440,7 @@
 [
 "0857.HK",
 "PetroChina",
-223567076028.0,
+223800909467.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0941.HK",
 "China Mobile",
-216249589988.0,
+215279839405.0,
 "China"
 ],
 [
@@ -540,16 +540,16 @@
 "United States"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-191387269833.0,
-"Australia"
-],
-[
 "C",
 "Citigroup",
 191325077504.0,
 "United States"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+191131621061.0,
+"Australia"
 ],
 [
 "TD",
@@ -588,15 +588,15 @@
 "United Arab Emirates"
 ],
 [
-"2454.TW",
-"MediaTek",
-186208325159.0,
-"Taiwan"
-],
-[
 "APH",
 "Amphenol",
 185540296704.0,
 "United States"
+],
+[
+"2454.TW",
+"MediaTek",
+184755456488.0,
+"Taiwan"
 ]
 ]

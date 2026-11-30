@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1707596733820.0,
+1717731417607.0,
 "Saudi Arabia"
 ],
 [
@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-935517919007.0,
+939404014789.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-653711385744.0,
+656426870939.0,
 "South Korea"
 ],
 [
@@ -164,13 +164,13 @@
 [
 "601939.SS",
 "China Construction Bank",
-478139277487.0,
+484845669516.0,
 "China"
 ],
 [
 "688825.SS",
 "CXMT",
-425656726305.0,
+423866341589.0,
 "China"
 ],
 [
@@ -200,7 +200,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-400852384616.0,
+404552971686.0,
 "China"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-392717624155.0,
+391945425819.0,
 "Switzerland"
 ],
 [
@@ -228,9 +228,15 @@
 "United States"
 ],
 [
+"601988.SS",
+"Bank of China",
+353078973279.0,
+"China"
+],
+[
 "1398.HK",
 "ICBC",
-349009268662.0,
+348471756086.0,
 "China"
 ],
 [
@@ -238,12 +244,6 @@
 "Merck",
 348388524032.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-347251323578.0,
-"China"
 ],
 [
 "BAC",
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-276064548887.0,
+275376113340.0,
 "China"
 ],
 [
@@ -318,16 +318,16 @@
 "United Kingdom"
 ],
 [
-"NESN.SW",
-"Nestlé",
-268244764715.0,
-"Switzerland"
-],
-[
 "RTX",
 "RTX",
 267836948480.0,
 "United States"
+],
+[
+"NESN.SW",
+"Nestlé",
+267717316625.0,
+"Switzerland"
 ],
 [
 "MS",
@@ -344,7 +344,7 @@
 [
 "OR.PA",
 "L'Oréal",
-258446371792.0,
+258389933090.0,
 "France"
 ],
 [
@@ -434,7 +434,7 @@
 [
 "0857.HK",
 "PetroChina",
-225021194698.0,
+225114893959.0,
 "China"
 ],
 [
@@ -470,13 +470,13 @@
 [
 "0941.HK",
 "China Mobile",
-214828197097.0,
+214779185378.0,
 "China"
 ],
 [
 "MC.PA",
 "LVMH",
-214804747418.0,
+214757839036.0,
 "France"
 ],
 [
@@ -488,13 +488,13 @@
 [
 "SIE.DE",
 "Siemens",
-210789110848.0,
+210743079388.0,
 "Germany"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-201764532665.0,
+202563280890.0,
 "India"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-199458549425.0,
+199414992297.0,
 "Spain"
 ],
 [
@@ -536,7 +536,7 @@
 [
 "2454.TW",
 "MediaTek",
-193742867031.0,
+193678166965.0,
 "Taiwan"
 ],
 [
@@ -560,13 +560,13 @@
 [
 "ALV.DE",
 "Allianz SE",
-189243219970.0,
+189201893633.0,
 "Germany"
 ],
 [
 "CBA.AX",
 "Commonwealth Bank",
-189137678122.0,
+188924227301.0,
 "Australia"
 ],
 [
@@ -574,12 +574,6 @@
 "TotalEnergies",
 188017000448.0,
 "France"
-],
-[
-"IHC.AE",
-"International Holding Company",
-187548412135.0,
-"United Arab Emirates"
 ],
 [
 "BHP",
@@ -592,6 +586,12 @@
 "Abbott Laboratories",
 187170930688.0,
 "United States"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186876121227.0,
+"United Arab Emirates"
 ],
 [
 "APH",

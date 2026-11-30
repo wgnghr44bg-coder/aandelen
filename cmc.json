@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-906673351861.0,
+911558380903.0,
 "South Korea"
 ],
 [
@@ -134,7 +134,7 @@
 [
 "000660.KS",
 "SK Hynix",
-631102114538.0,
+632160133072.0,
 "South Korea"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-347243595124.0,
+341551068934.0,
 "China"
 ],
 [
@@ -426,12 +426,6 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-226957979106.0,
-"China"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 225396064256.0,
@@ -447,6 +441,12 @@
 "BABA",
 "Alibaba",
 223100977152.0,
+"China"
+],
+[
+"0857.HK",
+"PetroChina",
+220994640231.0,
 "China"
 ],
 [
@@ -554,8 +554,14 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-190498064290.0,
+190864863755.0,
 "Australia"
+],
+[
+"2454.TW",
+"MediaTek",
+189840472990.0,
+"Taiwan"
 ],
 [
 "ALV.DE",
@@ -592,11 +598,5 @@
 "Amphenol",
 185540296704.0,
 "United States"
-],
-[
-"ARM",
-"Arm Holdings",
-183579901952.0,
-"United Kingdom"
 ]
 ]

@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1717731417607.0,
+1721600307330.0,
 "Saudi Arabia"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-391945425819.0,
+393464610482.0,
 "Switzerland"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-348699369656.0,
+350065051080.0,
 "China"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "NESN.SW",
 "Nestlé",
-267717316625.0,
+267533417379.0,
 "Switzerland"
 ],
 [
@@ -344,7 +344,7 @@
 [
 "OR.PA",
 "L'Oréal",
-258389933090.0,
+260602381209.0,
 "France"
 ],
 [
@@ -468,16 +468,22 @@
 "United States"
 ],
 [
+"0941.HK",
+"China Mobile",
+214502218703.0,
+"China"
+],
+[
 "MC.PA",
 "LVMH",
-214757839036.0,
+213231300989.0,
 "France"
 ],
 [
-"0941.HK",
-"China Mobile",
-214640702041.0,
-"China"
+"SIE.DE",
+"Siemens",
+213204238771.0,
+"Germany"
 ],
 [
 "AXP",
@@ -486,15 +492,9 @@
 "United States"
 ],
 [
-"SIE.DE",
-"Siemens",
-210743079388.0,
-"Germany"
-],
-[
 "RELIANCE.NS",
 "Reliance Industries",
-202870176216.0,
+202855568624.0,
 "India"
 ],
 [
@@ -504,16 +504,16 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+199891094162.0,
+"Spain"
+],
+[
 "MCD",
 "McDonald",
 199468892160.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-199414992297.0,
-"Spain"
 ],
 [
 "PEP",
@@ -560,13 +560,13 @@
 [
 "IHC.AE",
 "International Holding Company",
-189324801626.0,
+189922040748.0,
 "United Arab Emirates"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-189201893633.0,
+189651004826.0,
 "Germany"
 ],
 [

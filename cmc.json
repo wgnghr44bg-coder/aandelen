@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-916485551942.0,
+935517919007.0,
 "South Korea"
 ],
 [
@@ -126,16 +126,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+653711385744.0,
+"South Korea"
+],
+[
 "XOM",
 "Exxon Mobil",
 653409845248.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-632572782664.0,
-"South Korea"
 ],
 [
 "MA",
@@ -164,7 +164,13 @@
 [
 "601939.SS",
 "China Construction Bank",
-475780060248.0,
+478139277487.0,
+"China"
+],
+[
+"688825.SS",
+"CXMT",
+425656726305.0,
 "China"
 ],
 [
@@ -172,12 +178,6 @@
 "Coca-Cola",
 419005300736.0,
 "United States"
-],
-[
-"688825.SS",
-"CXMT",
-417673666922.0,
-"China"
 ],
 [
 "PLTR",
@@ -198,16 +198,16 @@
 "China"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+400852384616.0,
+"China"
+],
+[
 "PG",
 "Procter & Gamble",
 400651976704.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-398748179553.0,
-"China"
 ],
 [
 "RO.SW",
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-348554231000.0,
+349009268662.0,
 "China"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "601988.SS",
 "Bank of China",
-345798360978.0,
+347251323578.0,
 "China"
 ],
 [
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-274148017339.0,
+276064548887.0,
 "China"
 ],
 [
@@ -434,7 +434,7 @@
 [
 "0857.HK",
 "PetroChina",
-224203358545.0,
+225021194698.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0941.HK",
 "China Mobile",
-214966622794.0,
+214828197097.0,
 "China"
 ],
 [
@@ -492,16 +492,16 @@
 "Germany"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+201764532665.0,
+"India"
+],
+[
 "DELL",
 "Dell",
 201527197696.0,
 "United States"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-201415225375.0,
-"India"
 ],
 [
 "MCD",
@@ -576,6 +576,12 @@
 "France"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+187548412135.0,
+"United Arab Emirates"
+],
+[
 "BHP",
 "BHP Group",
 187205189632.0,
@@ -586,12 +592,6 @@
 "Abbott Laboratories",
 187170930688.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186712209023.0,
-"United Arab Emirates"
 ],
 [
 "APH",

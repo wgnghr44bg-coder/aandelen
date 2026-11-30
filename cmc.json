@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1716441974029.0,
+1715152390704.0,
 "Saudi Arabia"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-392705037675.0,
+391375785262.0,
 "Switzerland"
 ],
 [
@@ -332,7 +332,7 @@
 [
 "NESN.SW",
 "Nestlé",
-266767108693.0,
+266276678163.0,
 "Switzerland"
 ],
 [
@@ -344,7 +344,7 @@
 [
 "OR.PA",
 "L'Oréal",
-259379716277.0,
+259059494935.0,
 "France"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "SIE.DE",
 "Siemens",
-212286520142.0,
+212661939108.0,
 "Germany"
 ],
 [
@@ -488,13 +488,13 @@
 [
 "MC.PA",
 "LVMH",
-211678004794.0,
+211544088847.0,
 "France"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-202256385563.0,
+202168717361.0,
 "India"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-198394802124.0,
+197170563183.0,
 "Spain"
 ],
 [
@@ -558,9 +558,15 @@
 "Canada"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+190220660309.0,
+"United Arab Emirates"
+],
+[
 "ALV.DE",
 "Allianz SE",
-189487701421.0,
+189283545336.0,
 "Germany"
 ],
 [
@@ -568,12 +574,6 @@
 "Commonwealth Bank",
 188924227301.0,
 "Australia"
-],
-[
-"IHC.AE",
-"International Holding Company",
-188727562504.0,
-"United Arab Emirates"
 ],
 [
 "TTE",

@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1716213265855.0,
+1725239146314.0,
 "Saudi Arabia"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "1398.HK",
 "ICBC",
-355426148160.0,
+354743972658.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-224089199861.0,
+223855658535.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0941.HK",
 "China Mobile",
-217070750290.0,
+216932411802.0,
 "China"
 ],
 [
@@ -504,16 +504,16 @@
 "United States"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+202188212899.0,
+"India"
+],
+[
 "2454.TW",
 "MediaTek",
 202149877081.0,
 "Taiwan"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-202026228183.0,
-"India"
 ],
 [
 "MCD",
@@ -584,7 +584,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-186925664531.0,
+187343709148.0,
 "United Arab Emirates"
 ],
 [

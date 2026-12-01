@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1725239146314.0,
+1723949734820.0,
 "Saudi Arabia"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-390473097825.0,
+387820646782.0,
 "Switzerland"
 ],
 [
@@ -332,7 +332,7 @@
 [
 "NESN.SW",
 "Nestlé",
-265509613021.0,
+265631942735.0,
 "Switzerland"
 ],
 [
@@ -362,7 +362,7 @@
 [
 "OR.PA",
 "L'Oréal",
-259134972648.0,
+258583116841.0,
 "France"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-223855658535.0,
+224556299239.0,
 "China"
 ],
 [
@@ -462,16 +462,22 @@
 "China"
 ],
 [
+"0941.HK",
+"China Mobile",
+217209105504.0,
+"China"
+],
+[
 "GILD",
 "Gilead Sciences",
 217133662208.0,
 "United States"
 ],
 [
-"0941.HK",
-"China Mobile",
-216932411802.0,
-"China"
+"SIE.DE",
+"Siemens",
+213257631153.0,
+"Germany"
 ],
 [
 "AXP",
@@ -480,22 +486,16 @@
 "United States"
 ],
 [
-"MC.PA",
-"LVMH",
-211487745136.0,
-"France"
-],
-[
-"SIE.DE",
-"Siemens",
-210510736931.0,
-"Germany"
-],
-[
 "DELL",
 "Dell",
 208800890880.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+208067591826.0,
+"France"
 ],
 [
 "GEV",
@@ -504,28 +504,22 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-202188212899.0,
-"India"
-],
-[
 "2454.TW",
 "MediaTek",
 202149877081.0,
 "Taiwan"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+201952584244.0,
+"India"
+],
+[
 "MCD",
 "McDonald",
 196504600576.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-196244575484.0,
-"Spain"
 ],
 [
 "VZ",
@@ -540,6 +534,12 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+194615990536.0,
+"Spain"
+],
+[
 "C",
 "Citigroup",
 193857552384.0,
@@ -552,16 +552,16 @@
 "United States"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+191172513092.0,
+"Germany"
+],
+[
 "KLAC",
 "KLA",
 190193434624.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-190154138901.0,
-"Germany"
 ],
 [
 "CBA.AX",
@@ -584,7 +584,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-187343709148.0,
+187224267829.0,
 "United Arab Emirates"
 ],
 [

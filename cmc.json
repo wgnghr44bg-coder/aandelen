@@ -224,7 +224,7 @@
 [
 "1398.HK",
 "ICBC",
-354668396675.0,
+360352193230.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-224508458926.0,
+225559196082.0,
 "China"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "2454.TW",
 "MediaTek",
-201799907980.0,
+204225384926.0,
 "Taiwan"
 ],
 [
@@ -576,12 +576,6 @@
 "Germany"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-188188682480.0,
-"Australia"
-],
-[
 "TD",
 "Toronto Dominion Bank",
 188172517376.0,
@@ -591,6 +585,12 @@
 "BHP",
 "BHP Group",
 187916812288.0,
+"Australia"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+187191925816.0,
 "Australia"
 ],
 [

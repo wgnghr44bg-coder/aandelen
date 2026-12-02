@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-981634717456.0,
+973546351875.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-702832280043.0,
+695931344403.0,
 "South Korea"
 ],
 [
@@ -156,16 +156,16 @@
 "United States"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-481299380535.0,
-"China"
-],
-[
 "COST",
 "Costco",
 477276930048.0,
 "United States"
+],
+[
+"601939.SS",
+"China Construction Bank",
+476187556837.0,
+"China"
 ],
 [
 "PLTR",
@@ -176,7 +176,7 @@
 [
 "688825.SS",
 "CXMT",
-418005542329.0,
+429501493073.0,
 "China"
 ],
 [
@@ -184,12 +184,6 @@
 "Chevron",
 416807288832.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-404546882485.0,
-"China"
 ],
 [
 "KO",
@@ -201,6 +195,12 @@
 "0700.HK",
 "Tencent",
 403142790000.0,
+"China"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+401916537314.0,
 "China"
 ],
 [
@@ -220,12 +220,6 @@
 "Roche",
 388739724939.0,
 "Switzerland"
-],
-[
-"1398.HK",
-"ICBC",
-360352193230.0,
-"China"
 ],
 [
 "HD",
@@ -248,7 +242,13 @@
 [
 "601988.SS",
 "Bank of China",
-346777403573.0,
+347261752119.0,
+"China"
+],
+[
+"1398.HK",
+"ICBC",
+346938442725.0,
 "China"
 ],
 [
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-278295751942.0,
+275898104488.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-225559196082.0,
+225092212939.0,
 "China"
 ],
 [
@@ -468,16 +468,16 @@
 "China"
 ],
 [
-"0941.HK",
-"China Mobile",
-217162830464.0,
-"China"
-],
-[
 "GILD",
 "Gilead Sciences",
 216265424896.0,
 "United States"
+],
+[
+"0941.HK",
+"China Mobile",
+215502988494.0,
+"China"
 ],
 [
 "SIE.DE",
@@ -510,12 +510,6 @@
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-204225384926.0,
-"Taiwan"
-],
-[
 "RELIANCE.NS",
 "Reliance Industries",
 200316884488.0,
@@ -526,6 +520,12 @@
 "KLA",
 198910246912.0,
 "United States"
+],
+[
+"2454.TW",
+"MediaTek",
+198889332461.0,
+"Taiwan"
 ],
 [
 "C",
@@ -576,6 +576,12 @@
 "Germany"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+188288366828.0,
+"Australia"
+],
+[
 "TD",
 "Toronto Dominion Bank",
 188172517376.0,
@@ -585,12 +591,6 @@
 "BHP",
 "BHP Group",
 187916812288.0,
-"Australia"
-],
-[
-"CBA.AX",
-"Commonwealth Bank",
-187191925816.0,
 "Australia"
 ],
 [

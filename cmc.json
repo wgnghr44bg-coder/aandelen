@@ -32,7 +32,7 @@
 [
 "TSM",
 "TSMC",
-1922781151232.0,
+1922158690304.0,
 "Taiwan"
 ],
 [
@@ -74,13 +74,13 @@
 [
 "LLY",
 "Eli Lilly",
-1257625092096.0,
+1256440463360.0,
 "United States"
 ],
 [
 "BRK-B",
 "Berkshire Hathaway",
-1224827863040.0,
+1223638122496.0,
 "United States"
 ],
 [
@@ -98,7 +98,7 @@
 [
 "JPM",
 "JPMorgan Chase",
-863551094784.0,
+863338692608.0,
 "United States"
 ],
 [
@@ -110,7 +110,7 @@
 [
 "V",
 "Visa",
-808106000384.0,
+808096628736.0,
 "United States"
 ],
 [
@@ -128,25 +128,25 @@
 [
 "XOM",
 "Exxon Mobil",
-665219170304.0,
+665158025216.0,
 "United States"
 ],
 [
 "JNJ",
 "Johnson & Johnson",
-644051828736.0,
+644027711488.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-586449616896.0,
+585595879424.0,
 "United States"
 ],
 [
 "ABBV",
 "AbbVie",
-506033176576.0,
+505891782656.0,
 "United States"
 ],
 [
@@ -188,13 +188,13 @@
 [
 "KO",
 "Coca-Cola",
-406916923392.0,
+406873931776.0,
 "United States"
 ],
 [
 "PG",
 "Procter & Gamble",
-404175028224.0,
+404035960832.0,
 "United States"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "0700.HK",
 "Tencent",
-397000350000.0,
+396910020000.0,
 "China"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "HD",
 "Home Depot",
-355614588928.0,
+355564683264.0,
 "United States"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "MRK",
 "Merck",
-351913836544.0,
+351839879168.0,
 "United States"
 ],
 [
@@ -248,19 +248,19 @@
 [
 "GE",
 "General Electric",
-349396959232.0,
+349438279680.0,
 "United States"
 ],
 [
 "BAC",
 "Bank of America",
-334729150464.0,
+334660141056.0,
 "United States"
 ],
 [
 "ORCL",
 "Oracle",
-334155939840.0,
+334187134976.0,
 "United States"
 ],
 [
@@ -272,7 +272,7 @@
 [
 "UNH",
 "UnitedHealth",
-321958838272.0,
+321896120320.0,
 "United States"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "NVS",
 "Novartis",
-289771520000.0,
+289828208640.0,
 "Switzerland"
 ],
 [
@@ -296,19 +296,19 @@
 [
 "AZN",
 "AstraZeneca",
-289061339136.0,
+289107869696.0,
 "United Kingdom"
 ],
 [
 "HSBC",
 "HSBC",
-286891999232.0,
+286823677952.0,
 "United Kingdom"
 ],
 [
 "SHEL",
 "Shell",
-278656483328.0,
+278684631040.0,
 "United Kingdom"
 ],
 [
@@ -320,19 +320,19 @@
 [
 "RTX",
 "RTX",
-274955272192.0,
+274961989632.0,
 "United States"
 ],
 [
 "MS",
 "Morgan Stanley",
-273235689472.0,
+273204428800.0,
 "United States"
 ],
 [
 "CAT",
 "Caterpillar",
-268239421440.0,
+268223397888.0,
 "United States"
 ],
 [
@@ -362,14 +362,8 @@
 [
 "RY",
 "Royal Bank Of Canada",
-260757372928.0,
+260826562560.0,
 "Canada"
-],
-[
-"TMO",
-"Thermo Fisher Scientific",
-260476370944.0,
-"United States"
 ],
 [
 "TXN",
@@ -378,15 +372,21 @@
 "United States"
 ],
 [
+"TMO",
+"Thermo Fisher Scientific",
+260287397888.0,
+"United States"
+],
+[
 "ANET",
 "Arista Networks",
-251278098432.0,
+251265466368.0,
 "United States"
 ],
 [
 "TM",
 "Toyota",
-248956813312.0,
+248839438336.0,
 "Japan"
 ],
 [
@@ -416,7 +416,7 @@
 [
 "GS",
 "Goldman Sachs",
-244260831232.0,
+244289683456.0,
 "United States"
 ],
 [
@@ -428,25 +428,25 @@
 [
 "IBM",
 "IBM",
-238822588416.0,
+238794227712.0,
 "United States"
 ],
 [
 "SAP",
 "SAP",
-237281312768.0,
+237119733760.0,
 "Germany"
 ],
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-231143718912.0,
+231256145920.0,
 "Japan"
 ],
 [
 "DELL",
 "Dell",
-227194961920.0,
+227080519680.0,
 "United States"
 ],
 [
@@ -458,19 +458,19 @@
 [
 "DIS",
 "Walt Disney",
-224310067200.0,
+224349716480.0,
 "United States"
 ],
 [
 "BABA",
 "Alibaba",
-219705212928.0,
+219518615552.0,
 "China"
 ],
 [
 "GEV",
 "GE Vernova",
-216595841024.0,
+216844632064.0,
 "United States"
 ],
 [
@@ -494,7 +494,7 @@
 [
 "AXP",
 "American Express",
-214918627328.0,
+214864969728.0,
 "United States"
 ],
 [
@@ -506,7 +506,7 @@
 [
 "APH",
 "Amphenol",
-202183114752.0,
+202133733376.0,
 "United States"
 ],
 [
@@ -518,19 +518,19 @@
 [
 "VZ",
 "Verizon",
-198153256960.0,
+198194692096.0,
 "United States"
 ],
 [
 "C",
 "Citigroup",
-197259001856.0,
+197250711552.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-196716331008.0,
+196631642112.0,
 "United States"
 ],
 [
@@ -560,7 +560,7 @@
 [
 "TD",
 "Toronto Dominion Bank",
-191618170880.0,
+191569182720.0,
 "Canada"
 ],
 [
@@ -584,7 +584,7 @@
 [
 "BHP",
 "BHP Group",
-189505224704.0,
+189467115520.0,
 "Australia"
 ],
 [

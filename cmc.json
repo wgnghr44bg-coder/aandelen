@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-973546351875.0,
+975997393180.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-695931344403.0,
+694338859654.0,
 "South Korea"
 ],
 [
@@ -156,16 +156,16 @@
 "United States"
 ],
 [
+"601939.SS",
+"China Construction Bank",
+482085836167.0,
+"China"
+],
+[
 "COST",
 "Costco",
 477276930048.0,
 "United States"
-],
-[
-"601939.SS",
-"China Construction Bank",
-476187556837.0,
-"China"
 ],
 [
 "PLTR",
@@ -176,7 +176,7 @@
 [
 "688825.SS",
 "CXMT",
-429501493073.0,
+422582633829.0,
 "China"
 ],
 [
@@ -184,6 +184,12 @@
 "Chevron",
 416807288832.0,
 "United States"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+405599036315.0,
+"China"
 ],
 [
 "KO",
@@ -195,12 +201,6 @@
 "0700.HK",
 "Tencent",
 403142790000.0,
-"China"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-401916537314.0,
 "China"
 ],
 [
@@ -228,6 +228,18 @@
 "United States"
 ],
 [
+"1398.HK",
+"ICBC",
+350576048440.0,
+"China"
+],
+[
+"601988.SS",
+"Bank of China",
+350167685782.0,
+"China"
+],
+[
 "GE",
 "General Electric",
 348249948160.0,
@@ -238,18 +250,6 @@
 "Merck",
 347846180864.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-347261752119.0,
-"China"
-],
-[
-"1398.HK",
-"ICBC",
-346938442725.0,
-"China"
 ],
 [
 "ORCL",
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-275898104488.0,
+275676380662.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-225092212939.0,
+225559196082.0,
 "China"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "2454.TW",
 "MediaTek",
-198889332461.0,
+198161692562.0,
 "Taiwan"
 ],
 [
@@ -578,7 +578,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-188288366828.0,
+188421279291.0,
 "Australia"
 ],
 [

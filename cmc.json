@@ -2,43 +2,43 @@
 [
 "AAPL",
 "Apple",
-5026681454592.0,
+5021740564480.0,
 "United States"
 ],
 [
 "NVDA",
 "NVIDIA",
-3616616742912.0,
+3616858439680.0,
 "United States"
 ],
 [
 "GOOG",
 "Alphabet (Google)",
-3532496306176.0,
+3535877177344.0,
 "United States"
 ],
 [
 "MSFT",
 "Microsoft",
-3474753585152.0,
+3474122342400.0,
 "United States"
 ],
 [
 "AMZN",
 "Amazon",
-2806185459712.0,
+2795953192960.0,
 "United States"
 ],
 [
 "TSM",
 "TSMC",
-1947883667456.0,
+1944668078080.0,
 "Taiwan"
 ],
 [
 "SPCX",
 "SpaceX",
-1883901394944.0,
+1886070243328.0,
 "United States"
 ],
 [
@@ -50,43 +50,43 @@
 [
 "TSLA",
 "Tesla",
-1694389633024.0,
+1686760456192.0,
 "United States"
 ],
 [
 "AVGO",
 "Broadcom",
-1629812817920.0,
+1622198845440.0,
 "United States"
 ],
 [
 "META",
 "Meta Platforms (Facebook)",
-1609920675840.0,
+1610074030080.0,
 "United States"
 ],
 [
 "ANT",
 "Anthropic",
-1609811623936.0,
+1593437454336.0,
 "United States"
 ],
 [
 "LLY",
 "Eli Lilly",
-1234024792064.0,
+1232760078336.0,
 "United States"
 ],
 [
 "BRK-B",
 "Berkshire Hathaway",
-1213704175616.0,
+1220217667584.0,
 "United States"
 ],
 [
 "WMT",
 "Walmart",
-997885607936.0,
+999667269632.0,
 "United States"
 ],
 [
@@ -98,25 +98,25 @@
 [
 "MU",
 "Micron Technology",
-865716469760.0,
+857539870720.0,
 "United States"
 ],
 [
 "JPM",
 "JPMorgan Chase",
-853898035200.0,
-"United States"
-],
-[
-"AMD",
-"AMD",
-803699884032.0,
+855079714816.0,
 "United States"
 ],
 [
 "V",
 "Visa",
-799868518400.0,
+799775195136.0,
+"United States"
+],
+[
+"AMD",
+"AMD",
+797675421696.0,
 "United States"
 ],
 [
@@ -128,37 +128,37 @@
 [
 "XOM",
 "Exxon Mobil",
-662139437056.0,
+663036821504.0,
 "United States"
 ],
 [
 "JNJ",
 "Johnson & Johnson",
-635903082496.0,
+634639482880.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-578156036096.0,
+577920827392.0,
 "United States"
 ],
 [
 "ASML",
 "ASML",
-526153023488.0,
+524904267776.0,
 "Netherlands"
 ],
 [
 "ABBV",
 "AbbVie",
-502064873472.0,
+502736584704.0,
 "United States"
 ],
 [
 "COST",
 "Costco",
-487282769920.0,
+486349996032.0,
 "United States"
 ],
 [
@@ -170,19 +170,19 @@
 [
 "PLTR",
 "Palantir",
-441684983808.0,
+440215207936.0,
 "United States"
 ],
 [
 "CSCO",
 "Cisco",
-433866440704.0,
+432545693696.0,
 "United States"
 ],
 [
 "CVX",
 "Chevron",
-416534102016.0,
+416895107072.0,
 "United States"
 ],
 [
@@ -194,13 +194,13 @@
 [
 "KO",
 "Coca-Cola",
-407884890112.0,
+408530124800.0,
 "United States"
 ],
 [
 "PG",
 "Procter & Gamble",
-404256129024.0,
+404823998464.0,
 "United States"
 ],
 [
@@ -218,13 +218,13 @@
 [
 "0700.HK",
 "Tencent",
-390135270000.0,
+389864280000.0,
 "China"
 ],
 [
 "PANW",
 "Palo Alto Networks",
-384901218304.0,
+385459683328.0,
 "United States"
 ],
 [
@@ -236,19 +236,19 @@
 [
 "HD",
 "Home Depot",
-353370210304.0,
+353529069568.0,
 "United States"
 ],
 [
 "GE",
 "General Electric",
-351298322432.0,
+350337630208.0,
 "United States"
 ],
 [
 "MRK",
 "Merck",
-350163468288.0,
+350243618816.0,
 "United States"
 ],
 [
@@ -260,55 +260,55 @@
 [
 "ORCL",
 "Oracle",
-338676613120.0,
-"United States"
-],
-[
-"INTC",
-"Intel",
-331459330048.0,
+338988400640.0,
 "United States"
 ],
 [
 "BAC",
 "Bank of America",
-328967454720.0,
+329484992512.0,
+"United States"
+],
+[
+"INTC",
+"Intel",
+328280965120.0,
 "United States"
 ],
 [
 "UNH",
 "UnitedHealth",
-324969463808.0,
+324082401280.0,
 "United States"
 ],
 [
 "PM",
 "Philip Morris International",
-290346369024.0,
+290868527104.0,
 "United States"
 ],
 [
 "NVS",
 "Novartis",
-289601552384.0,
+289856520192.0,
 "Switzerland"
 ],
 [
 "AZN",
 "AstraZeneca",
-289216430080.0,
+288844218368.0,
 "United Kingdom"
 ],
 [
 "HSBC",
 "HSBC",
-286046650368.0,
+286064082944.0,
 "United Kingdom"
 ],
 [
 "CRWD",
 "CrowdStrike",
-283444969472.0,
+283429535744.0,
 "United States"
 ],
 [
@@ -320,37 +320,37 @@
 [
 "RTX",
 "RTX",
-277357264896.0,
+277249294336.0,
 "United States"
 ],
 [
 "SHEL",
 "Shell",
-275544670208.0,
+275488374784.0,
 "United Kingdom"
 ],
 [
 "CAT",
 "Caterpillar",
-274796756992.0,
-"United States"
-],
-[
-"AMAT",
-"Applied Materials",
-273235591168.0,
+273840373760.0,
 "United States"
 ],
 [
 "MS",
 "Morgan Stanley",
-271993077760.0,
+272250961920.0,
+"United States"
+],
+[
+"AMAT",
+"Applied Materials",
+271795208192.0,
 "United States"
 ],
 [
 "TXN",
 "Texas Instruments",
-267853496320.0,
+266839195648.0,
 "United States"
 ],
 [
@@ -368,98 +368,98 @@
 [
 "LRCX",
 "Lam Research",
-262263439360.0,
+261064245248.0,
+"United States"
+],
+[
+"IBM",
+"IBM",
+259435577344.0,
 "United States"
 ],
 [
 "AMGN",
 "Amgen",
-257770176512.0,
+257749745664.0,
 "United States"
 ],
 [
 "TMO",
 "Thermo Fisher Scientific",
-257675264000.0,
+257619673088.0,
 "United States"
 ],
 [
 "RY",
 "Royal Bank Of Canada",
-257337819136.0,
+257538555904.0,
 "Canada"
 ],
 [
 "ANET",
 "Arista Networks",
-255737790464.0,
-"United States"
-],
-[
-"IBM",
-"IBM",
-255702925312.0,
+255305187328.0,
 "United States"
 ],
 [
 "TM",
 "Toyota",
-248182226944.0,
+248416944128.0,
 "Japan"
 ],
 [
 "GS",
 "Goldman Sachs",
-243652231168.0,
+243787808768.0,
 "United States"
 ],
 [
 "WFC",
 "Wells Fargo",
-243119849472.0,
+243390038016.0,
 "United States"
 ],
 [
 "LIN",
 "Linde",
-242795626496.0,
+242871369728.0,
 "United Kingdom"
 ],
 [
 "NFLX",
 "Netflix",
-242375901184.0,
+241595695104.0,
 "United States"
 ],
 [
 "DELL",
 "Dell",
-241853628416.0,
+240624599040.0,
 "United States"
 ],
 [
 "SAP",
 "SAP",
-233380102144.0,
+233737895936.0,
 "Germany"
 ],
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-230469173248.0,
+230412976128.0,
 "Japan"
-],
-[
-"GEV",
-"GE Vernova",
-227344367616.0,
-"United States"
 ],
 [
 "0857.HK",
 "PetroChina",
 226898055546.0,
 "China"
+],
+[
+"GEV",
+"GE Vernova",
+225295777792.0,
+"United States"
 ],
 [
 "SIE.DE",
@@ -470,13 +470,13 @@
 [
 "DIS",
 "Walt Disney",
-222616059904.0,
+221651025920.0,
 "United States"
 ],
 [
 "BABA",
 "Alibaba",
-216408932352.0,
+216583077888.0,
 "China"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "GILD",
 "Gilead Sciences",
-213226602496.0,
+213099462656.0,
 "United States"
 ],
 [
@@ -500,13 +500,13 @@
 [
 "AXP",
 "American Express",
-209943117824.0,
+210184601600.0,
 "United States"
 ],
 [
 "APH",
 "Amphenol",
-206491975680.0,
+205405503488.0,
 "United States"
 ],
 [
@@ -518,25 +518,25 @@
 [
 "KLAC",
 "KLA",
-200297906176.0,
+198988431360.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-197228036096.0,
+197386829824.0,
 "United States"
 ],
 [
 "VZ",
 "Verizon",
-196474683392.0,
+196764794880.0,
 "United States"
 ],
 [
 "C",
 "Citigroup",
-195645161472.0,
+195396894720.0,
 "United States"
 ],
 [
@@ -560,25 +560,25 @@
 [
 "BHP",
 "BHP Group",
-192821854208.0,
+192720191488.0,
 "Australia"
 ],
 [
 "TTE",
 "TotalEnergies",
-191338053632.0,
+191403687936.0,
 "France"
 ],
 [
 "ARM",
 "Arm Holdings",
-190599102464.0,
+190438588416.0,
 "United Kingdom"
 ],
 [
 "PEP",
 "Pepsico",
-190041063424.0,
+190416912384.0,
 "United States"
 ],
 [
@@ -594,9 +594,9 @@
 "United Arab Emirates"
 ],
 [
-"NVO",
-"Novo Nordisk",
-184179179520.0,
-"Denmark"
+"TD",
+"Toronto Dominion Bank",
+184098144256.0,
+"Canada"
 ]
 ]

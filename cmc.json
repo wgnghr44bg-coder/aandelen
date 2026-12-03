@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-965067989938.0,
+968502360329.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-690158785143.0,
+692815259819.0,
 "South Korea"
 ],
 [
@@ -222,16 +222,16 @@
 "Switzerland"
 ],
 [
+"1398.HK",
+"ICBC",
+360236056892.0,
+"China"
+],
+[
 "HD",
 "Home Depot",
 355564683264.0,
 "United States"
-],
-[
-"1398.HK",
-"ICBC",
-354550504997.0,
-"China"
 ],
 [
 "MRK",
@@ -450,16 +450,16 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-224461004196.0,
-"China"
-],
-[
 "DIS",
 "Walt Disney",
 224349716480.0,
 "United States"
+],
+[
+"0857.HK",
+"PetroChina",
+224227440515.0,
+"China"
 ],
 [
 "BABA",
@@ -488,7 +488,7 @@
 [
 "0941.HK",
 "China Mobile",
-215707894519.0,
+215846279704.0,
 "China"
 ],
 [
@@ -540,16 +540,16 @@
 "India"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-195727515452.0,
-"Australia"
-],
-[
 "TTE",
 "TotalEnergies",
 195112517632.0,
 "France"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+194771805676.0,
+"Australia"
 ],
 [
 "PEP",
@@ -570,16 +570,16 @@
 "United States"
 ],
 [
+"2454.TW",
+"MediaTek",
+190884299659.0,
+"Taiwan"
+],
+[
 "ALV.DE",
 "Allianz SE",
 190585822486.0,
 "Germany"
-],
-[
-"2454.TW",
-"MediaTek",
-190157586798.0,
-"Taiwan"
 ],
 [
 "BHP",

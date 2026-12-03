@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1731317011448.0,
+1735184421230.0,
 "Saudi Arabia"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-394395922798.0,
+395893369387.0,
 "Switzerland"
 ],
 [
@@ -338,13 +338,13 @@
 [
 "NESN.SW",
 "Nestlé",
-264558058093.0,
+264860210975.0,
 "Switzerland"
 ],
 [
 "OR.PA",
 "L'Oréal",
-263539348967.0,
+264059038935.0,
 "France"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-226396313616.0,
+226863595478.0,
 "China"
 ],
 [
@@ -460,6 +460,12 @@
 "Walt Disney",
 224349716480.0,
 "United States"
+],
+[
+"SIE.DE",
+"Siemens",
+220096506818.0,
+"Germany"
 ],
 [
 "BABA",
@@ -480,12 +486,6 @@
 "United States"
 ],
 [
-"SIE.DE",
-"Siemens",
-215917983764.0,
-"Germany"
-],
-[
 "AXP",
 "American Express",
 214864969728.0,
@@ -494,13 +494,13 @@
 [
 "0941.HK",
 "China Mobile",
-213972291670.0,
+214249093469.0,
 "China"
 ],
 [
 "MC.PA",
 "LVMH",
-210068970383.0,
+210493932592.0,
 "France"
 ],
 [
@@ -510,16 +510,16 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+200000048206.0,
+"Spain"
+],
+[
 "VZ",
 "Verizon",
 198194692096.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-198111346987.0,
-"Spain"
 ],
 [
 "C",
@@ -542,7 +542,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-194912461108.0,
+194985262273.0,
 "India"
 ],
 [
@@ -578,7 +578,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-190317558521.0,
+190965450271.0,
 "Germany"
 ],
 [

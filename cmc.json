@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-395335769051.0,
+394772315009.0,
 "Switzerland"
 ],
 [
@@ -338,13 +338,13 @@
 [
 "OR.PA",
 "L'Oréal",
-267235413700.0,
+267033134862.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-265773914673.0,
+265501089376.0,
 "Switzerland"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "SIE.DE",
 "Siemens",
-220328703707.0,
+220080280509.0,
 "Germany"
 ],
 [
@@ -492,21 +492,21 @@
 "United States"
 ],
 [
-"MC.PA",
-"LVMH",
-214424728980.0,
-"France"
-],
-[
 "0941.HK",
 "China Mobile",
 214250462855.0,
 "China"
 ],
 [
+"MC.PA",
+"LVMH",
+213999398354.0,
+"France"
+],
+[
 "ITX.MC",
 "Inditex",
-202468847703.0,
+202333823517.0,
 "Spain"
 ],
 [
@@ -576,16 +576,16 @@
 "United States"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+189509863666.0,
+"Germany"
+],
+[
 "BHP",
 "BHP Group",
 189467115520.0,
 "Australia"
-],
-[
-"ALV.DE",
-"Allianz SE",
-189185645826.0,
-"Germany"
 ],
 [
 "IHC.AE",

@@ -338,13 +338,13 @@
 [
 "OR.PA",
 "L'Oréal",
-266801969194.0,
+267235413700.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-265864862875.0,
+265773914673.0,
 "Switzerland"
 ],
 [
@@ -462,16 +462,16 @@
 "United States"
 ],
 [
+"SIE.DE",
+"Siemens",
+220328703707.0,
+"Germany"
+],
+[
 "BABA",
 "Alibaba",
 219518615552.0,
 "China"
-],
-[
-"SIE.DE",
-"Siemens",
-218631020906.0,
-"Germany"
 ],
 [
 "GEV",
@@ -492,28 +492,28 @@
 "United States"
 ],
 [
+"MC.PA",
+"LVMH",
+214424728980.0,
+"France"
+],
+[
 "0941.HK",
 "China Mobile",
 214250462855.0,
 "China"
 ],
 [
-"MC.PA",
-"LVMH",
-213547471247.0,
-"France"
+"ITX.MC",
+"Inditex",
+202468847703.0,
+"Spain"
 ],
 [
 "APH",
 "Amphenol",
 202133733376.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-201793726770.0,
-"Spain"
 ],
 [
 "VZ",
@@ -584,7 +584,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-189145111938.0,
+189185645826.0,
 "Germany"
 ],
 [

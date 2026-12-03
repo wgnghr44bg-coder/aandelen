@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-974880549000.0,
+983711902718.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-695471785058.0,
+706363437414.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-481072507349.0,
+477138987350.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-417511236475.0,
+416765870840.0,
 "China"
 ],
 [
@@ -198,16 +198,16 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-401529331998.0,
-"China"
-],
-[
 "CSCO",
 "Cisco",
 399921938432.0,
 "United States"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+397319339844.0,
+"China"
 ],
 [
 "0700.HK",
@@ -236,13 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-350002076863.0,
-"China"
-],
-[
-"601988.SS",
-"Bank of China",
-349804285055.0,
+350229468160.0,
 "China"
 ],
 [
@@ -250,6 +244,12 @@
 "General Electric",
 349438279680.0,
 "United States"
+],
+[
+"601988.SS",
+"Bank of China",
+347866339020.0,
+"China"
 ],
 [
 "BAC",
@@ -314,7 +314,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-276262317412.0,
+276638258840.0,
 "China"
 ],
 [
@@ -450,16 +450,16 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-224928148287.0,
-"China"
-],
-[
 "DIS",
 "Walt Disney",
 224349716480.0,
 "United States"
+],
+[
+"0857.HK",
+"PetroChina",
+223409925811.0,
+"China"
 ],
 [
 "BABA",
@@ -494,7 +494,7 @@
 [
 "0941.HK",
 "China Mobile",
-214601013767.0,
+214324276852.0,
 "China"
 ],
 [
@@ -546,9 +546,15 @@
 "France"
 ],
 [
+"2454.TW",
+"MediaTek",
+194760112184.0,
+"Taiwan"
+],
+[
 "CBA.AX",
 "Commonwealth Bank",
-194293972565.0,
+192899323577.0,
 "Australia"
 ],
 [
@@ -556,12 +562,6 @@
 "Pepsico",
 192650706944.0,
 "United States"
-],
-[
-"2454.TW",
-"MediaTek",
-192579973602.0,
-"Taiwan"
 ],
 [
 "TD",

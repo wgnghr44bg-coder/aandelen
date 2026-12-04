@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-393702470624.0,
+395946821491.0,
 "Switzerland"
 ],
 [
@@ -354,22 +354,22 @@
 "United States"
 ],
 [
-"LRCX",
-"Lam Research",
-263500120064.0,
-"United States"
-],
-[
 "OR.PA",
 "L'Oréal",
-263487804905.0,
+267204975731.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-263468296490.0,
+266970354568.0,
 "Switzerland"
+],
+[
+"LRCX",
+"Lam Research",
+263500120064.0,
+"United States"
 ],
 [
 "IBM",
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-223447006382.0,
+223213420665.0,
 "China"
 ],
 [
@@ -462,16 +462,16 @@
 "United States"
 ],
 [
-"SIE.DE",
-"Siemens",
-222352315993.0,
-"Germany"
-],
-[
 "DIS",
 "Walt Disney",
 221958455296.0,
 "United States"
+],
+[
+"SIE.DE",
+"Siemens",
+218264477977.0,
+"Germany"
 ],
 [
 "BABA",
@@ -482,7 +482,7 @@
 [
 "0941.HK",
 "China Mobile",
-213667909041.0,
+213252768231.0,
 "China"
 ],
 [
@@ -494,7 +494,7 @@
 [
 "MC.PA",
 "LVMH",
-211436471787.0,
+210906284566.0,
 "France"
 ],
 [
@@ -510,16 +510,16 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+201092120045.0,
+"Spain"
+],
+[
 "KLAC",
 "KLA",
 201034072064.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-200822830402.0,
-"Spain"
 ],
 [
 "MCD",
@@ -548,7 +548,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-194281445473.0,
+194514264405.0,
 "India"
 ],
 [
@@ -578,7 +578,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-187603329273.0,
+188249960805.0,
 "Germany"
 ],
 [

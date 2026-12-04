@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-937558452069.0,
+933602520415.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-675245092235.0,
+670961232253.0,
 "South Korea"
 ],
 [
@@ -158,7 +158,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-486059229352.0,
+489985369773.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-419916385368.0,
+417471921470.0,
 "China"
 ],
 [
@@ -198,16 +198,16 @@
 "United States"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+406553902235.0,
+"China"
+],
+[
 "PG",
 "Procter & Gamble",
 405959671808.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-404452855288.0,
-"China"
 ],
 [
 "RO.SW",
@@ -228,15 +228,21 @@
 "United States"
 ],
 [
+"1398.HK",
+"ICBC",
+354167985414.0,
+"China"
+],
+[
 "HD",
 "Home Depot",
 354107817984.0,
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-353940514206.0,
+"601988.SS",
+"Bank of China",
+352533157630.0,
 "China"
 ],
 [
@@ -250,12 +256,6 @@
 "General Electric",
 350864310272.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-350598807983.0,
-"China"
 ],
 [
 "ORCL",
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-282379993624.0,
+283713926114.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224974093598.0,
+224156428634.0,
 "China"
 ],
 [
@@ -482,7 +482,7 @@
 [
 "0941.HK",
 "China Mobile",
-213537709278.0,
+213399312556.0,
 "China"
 ],
 [
@@ -542,7 +542,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-195204828164.0,
+195219415241.0,
 "India"
 ],
 [
@@ -582,16 +582,16 @@
 "Germany"
 ],
 [
-"IHC.AE",
-"International Holding Company",
-186896479263.0,
-"United Arab Emirates"
-],
-[
 "2454.TW",
 "MediaTek",
 186586237638.0,
 "Taiwan"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186358905497.0,
+"United Arab Emirates"
 ],
 [
 "WELL",

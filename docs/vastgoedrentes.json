@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T04:16:02Z",
+ "updated": "2026-12-04T05:31:56Z",
  "lenders": [
   {
    "id": "rnhb",
    "name": "RNHB",
    "url": "https://www.rnhb.nl/rente",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
@@ -15,7 +15,7 @@
    "id": "nibc",
    "name": "NIBC",
    "url": "https://nibc.nl/vastgoed-hypotheek/rentes-vastgoed-hypotheek",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [
     {
      "seg": "residentieel",
@@ -325,14 +325,14 @@
      "src": "https://nibc.nl/vastgoed-hypotheek/rentes-vastgoed-hypotheek"
     }
    ],
-   "source_date": "12 nov.",
+   "source_date": "12 nov",
    "status": "ok"
   },
   {
    "id": "domivest",
    "name": "Domivest",
    "url": "https://www.domivest.nl/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
@@ -342,7 +342,7 @@
    "id": "nestr",
    "name": "Nestr",
    "url": "https://www.nestr.nl/rente",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [
     {
      "seg": "residentieel",
@@ -377,84 +377,84 @@
        "fix": "1",
        "label": "1 jaar vast met optie",
        "rates": [
-        5.95,
-        5.95,
+        5.85,
+        5.85,
+        5.85,
+        5.9,
         5.95,
         6.0,
-        6.05,
-        6.1,
-        6.3,
-        7.05
+        6.2,
+        6.95
        ]
       },
       {
        "fix": "2",
        "label": "2 jaar vast",
        "rates": [
-        6.5,
-        6.5,
-        6.5,
-        6.5,
+        6.25,
+        6.25,
+        6.25,
+        6.25,
+        6.3,
+        6.35,
         6.55,
-        6.6,
-        6.8,
-        7.75
+        7.5
        ]
       },
       {
        "fix": "3",
        "label": "3 jaar vast",
        "rates": [
+        5.85,
+        5.85,
+        5.85,
+        5.9,
         5.95,
-        5.95,
-        5.95,
-        6.0,
-        6.05,
-        6.2,
-        6.35,
-        7.15
+        6.1,
+        6.25,
+        7.05
        ]
       },
       {
        "fix": "5",
        "label": "5 jaar vast",
        "rates": [
+        5.8,
+        5.8,
+        5.8,
+        5.85,
         5.9,
-        5.9,
-        5.9,
-        5.95,
         6.0,
-        6.15,
-        6.3,
-        7.1
+        6.2,
+        7.0
        ]
       },
       {
        "fix": "7",
        "label": "7 jaar vast",
        "rates": [
+        5.95,
+        5.95,
+        5.95,
+        5.95,
+        6.0,
         6.05,
-        6.05,
-        6.05,
-        6.05,
-        6.1,
-        6.15,
-        6.3,
-        7.2
+        6.2,
+        7.1
        ]
       },
       {
        "fix": "10",
        "label": "10 jaar vast",
        "rates": [
+        6.1,
+        6.1,
+        6.1,
+        6.15,
         6.2,
-        6.2,
-        6.2,
-        6.25,
         6.3,
-        6.4,
-        6.6,
-        7.5
+        6.5,
+        7.4
        ]
       }
      ]
@@ -488,72 +488,72 @@
        "fix": "1",
        "label": "1 jaar vast met optie",
        "rates": [
+        6.05,
+        6.05,
+        6.05,
+        6.1,
         6.15,
-        6.15,
-        6.15,
-        6.2,
-        6.25,
-        6.3
+        6.2
        ]
       },
       {
        "fix": "2",
        "label": "2 jaar vast",
        "rates": [
-        6.7,
-        6.7,
-        6.7,
-        6.7,
-        6.75,
-        6.8
+        6.45,
+        6.45,
+        6.45,
+        6.45,
+        6.5,
+        6.55
        ]
       },
       {
        "fix": "3",
        "label": "3 jaar vast",
        "rates": [
+        6.05,
+        6.05,
+        6.05,
+        6.1,
         6.15,
-        6.15,
-        6.15,
-        6.2,
-        6.25,
-        6.4
+        6.3
        ]
       },
       {
        "fix": "5",
        "label": "5 jaar vast",
        "rates": [
+        6.0,
+        6.0,
+        6.0,
+        6.05,
         6.1,
-        6.1,
-        6.1,
-        6.15,
-        6.2,
-        6.35
+        6.2
        ]
       },
       {
        "fix": "7",
        "label": "7 jaar vast",
        "rates": [
-        6.25,
-        6.25,
-        6.25,
-        6.25,
-        6.3,
-        6.35
+        6.15,
+        6.15,
+        6.15,
+        6.15,
+        6.2,
+        6.25
        ]
       },
       {
        "fix": "10",
        "label": "10 jaar vast",
        "rates": [
+        6.3,
+        6.3,
+        6.3,
+        6.35,
         6.4,
-        6.4,
-        6.4,
-        6.45,
-        6.5,
-        6.6
+        6.5
        ]
       }
      ]
@@ -622,7 +622,7 @@
    "id": "dcmf",
    "name": "DCMF",
    "url": "https://dcmf.nl/verhuurhypotheek/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [
     {
      "seg": "residentieel",
@@ -723,7 +723,7 @@
    "id": "solidbriq",
    "name": "SolidBriq",
    "url": "https://www.solidbriq.nl/actuele-rentetarieven/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [
     {
      "seg": "residentieel",
@@ -933,7 +933,7 @@
    "id": "mogelijk",
    "name": "Mogelijk",
    "url": "https://www.mogelijk.nl/verhuurhypotheek",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [
     {
      "seg": "residentieel",
@@ -1011,7 +1011,7 @@
    "id": "hyra",
    "name": "Hyra",
    "url": "https://hyra.nl/",
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "segments": [],
    "facts": [],
    "status": "aanvraag",

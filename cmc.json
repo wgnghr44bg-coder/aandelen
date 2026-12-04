@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-395759830711.0,
+396133889189.0,
 "Switzerland"
 ],
 [
@@ -354,16 +354,16 @@
 "United States"
 ],
 [
-"NESN.SW",
-"Nestlé",
-267694895763.0,
-"Switzerland"
-],
-[
 "OR.PA",
 "L'Oréal",
-267550767710.0,
+268011800076.0,
 "France"
+],
+[
+"NESN.SW",
+"Nestlé",
+267785468220.0,
+"Switzerland"
 ],
 [
 "LRCX",
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-202101965055.0,
+201563385771.0,
 "Spain"
 ],
 [
@@ -534,6 +534,12 @@
 "United States"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+195227311850.0,
+"India"
+],
+[
 "C",
 "Citigroup",
 194685157376.0,
@@ -544,12 +550,6 @@
 "Commonwealth Bank",
 194607634587.0,
 "Australia"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-194557923592.0,
-"India"
 ],
 [
 "BHP",
@@ -578,7 +578,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-189704868474.0,
+189664448471.0,
 "Germany"
 ],
 [

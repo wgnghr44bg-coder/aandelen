@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-937064037053.0,
+937558452069.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-672567698856.0,
+675245092235.0,
 "South Korea"
 ],
 [
@@ -158,7 +158,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-486844441699.0,
+486059229352.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-417471921470.0,
+419916385368.0,
 "China"
 ],
 [
@@ -228,16 +228,16 @@
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-354167985414.0,
-"China"
-],
-[
 "HD",
 "Home Depot",
 354107817984.0,
 "United States"
+],
+[
+"1398.HK",
+"ICBC",
+353940514206.0,
+"China"
 ],
 [
 "MRK",
@@ -308,7 +308,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-283425009044.0,
+282379993624.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224623668147.0,
+224974093598.0,
 "China"
 ],
 [
@@ -482,7 +482,7 @@
 [
 "0941.HK",
 "China Mobile",
-213676089269.0,
+213537709278.0,
 "China"
 ],
 [
@@ -534,16 +534,16 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-195758527411.0,
-"India"
-],
-[
 "CBA.AX",
 "Commonwealth Bank",
 195327924074.0,
 "Australia"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+195204828164.0,
+"India"
 ],
 [
 "C",
@@ -582,16 +582,16 @@
 "Germany"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+186896479263.0,
+"United Arab Emirates"
+],
+[
 "2454.TW",
 "MediaTek",
 186586237638.0,
 "Taiwan"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186358905497.0,
-"United Arab Emirates"
 ],
 [
 "WELL",

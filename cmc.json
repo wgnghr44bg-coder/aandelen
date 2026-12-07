@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-926841553741.0,
+915960790524.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-657689021649.0,
+652868831005.0,
 "South Korea"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-353771741152.0,
+353544232196.0,
 "China"
 ],
 [
@@ -444,16 +444,16 @@
 "Japan"
 ],
 [
+"0857.HK",
+"PetroChina",
+226179711972.0,
+"China"
+],
+[
 "DELL",
 "Dell",
 225821622272.0,
 "United States"
-],
-[
-"0857.HK",
-"PetroChina",
-223259009693.0,
-"China"
 ],
 [
 "DIS",
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-213296322899.0,
+213573145543.0,
 "China"
 ],
 [
@@ -546,16 +546,16 @@
 "United States"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-191324682913.0,
-"Australia"
-],
-[
 "TTE",
 "TotalEnergies",
 191283347456.0,
 "France"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+191269667007.0,
+"Australia"
 ],
 [
 "KLAC",
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-186123135754.0,
-"Taiwan"
-],
-[
 "NEE",
 "Nextera Energy",
 183388454912.0,
 "United States"
+],
+[
+"TD",
+"Toronto Dominion Bank",
+182789046272.0,
+"Canada"
 ]
 ]

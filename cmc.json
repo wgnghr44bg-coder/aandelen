@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1732467693466.0,
+1731178659888.0,
 "Saudi Arabia"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-391486181549.0,
+392606831277.0,
 "Switzerland"
 ],
 [
@@ -332,7 +332,7 @@
 [
 "OR.PA",
 "L'Oréal",
-268361465265.0,
+268679137050.0,
 "France"
 ],
 [
@@ -344,7 +344,7 @@
 [
 "NESN.SW",
 "Nestlé",
-267511856843.0,
+267300808442.0,
 "Switzerland"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "SIE.DE",
 "Siemens",
-220664631369.0,
+221492331221.0,
 "Germany"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-211385978331.0,
+211492253402.0,
 "France"
 ],
 [
@@ -504,6 +504,12 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+201279589952.0,
+"Spain"
+],
+[
 "MCD",
 "McDonald",
 200894578688.0,
@@ -516,12 +522,6 @@
 "United States"
 ],
 [
-"ITX.MC",
-"Inditex",
-200672319042.0,
-"Spain"
-],
-[
 "APH",
 "Amphenol",
 195886497792.0,
@@ -530,7 +530,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-194530899975.0,
+194516294577.0,
 "India"
 ],
 [
@@ -558,16 +558,16 @@
 "Australia"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+189893304755.0,
+"Germany"
+],
+[
 "KLAC",
 "KLA",
 189776478208.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-189447744435.0,
-"Germany"
 ],
 [
 "PEP",
@@ -578,7 +578,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-186816397314.0,
+186637225578.0,
 "United Arab Emirates"
 ],
 [

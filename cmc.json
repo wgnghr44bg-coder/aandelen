@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-915960790524.0,
+927336055117.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+662509212292.0,
+"South Korea"
+],
+[
 "XOM",
 "Exxon Mobil",
 662057844736.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-652868831005.0,
-"South Korea"
 ],
 [
 "JNJ",
@@ -156,16 +156,16 @@
 "Netherlands"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-490982268227.0,
-"China"
-],
-[
 "COST",
 "Costco",
 489675653120.0,
 "United States"
+],
+[
+"601939.SS",
+"China Construction Bank",
+485085761408.0,
+"China"
 ],
 [
 "CSCO",
@@ -180,16 +180,16 @@
 "United States"
 ],
 [
-"688825.SS",
-"CXMT",
-418199162159.0,
-"China"
-],
-[
 "CVX",
 "Chevron",
 414270652416.0,
 "United States"
+],
+[
+"688825.SS",
+"CXMT",
+413729858136.0,
+"China"
 ],
 [
 "KO",
@@ -198,16 +198,16 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-408106703180.0,
-"China"
-],
-[
 "PG",
 "Procter & Gamble",
 407651680256.0,
 "United States"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+404425310818.0,
+"China"
 ],
 [
 "RO.SW",
@@ -240,15 +240,15 @@
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-353544232196.0,
+"601988.SS",
+"Bank of China",
+351030822374.0,
 "China"
 ],
 [
-"601988.SS",
-"Bank of China",
-353451719164.0,
+"1398.HK",
+"ICBC",
+350131664790.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-284211932002.0,
+285038468717.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-226179711972.0,
+226763845735.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-213573145543.0,
+214126807563.0,
 "China"
 ],
 [
@@ -554,7 +554,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-191269667007.0,
+191060559117.0,
 "Australia"
 ],
 [

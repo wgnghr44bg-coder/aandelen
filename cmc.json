@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-926966499152.0,
+917068327006.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
-"000660.KS",
-"SK Hynix",
-663220274394.0,
-"South Korea"
-],
-[
 "XOM",
 "Exxon Mobil",
 662057844736.0,
 "United States"
+],
+[
+"000660.KS",
+"SK Hynix",
+658664830268.0,
+"South Korea"
 ],
 [
 "JNJ",
@@ -528,6 +528,12 @@
 "United States"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+194718534742.0,
+"India"
+],
+[
 "BHP",
 "BHP Group",
 193558888448.0,
@@ -540,12 +546,6 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-192957093987.0,
-"India"
-],
-[
 "TTE",
 "TotalEnergies",
 191283347456.0,
@@ -554,7 +554,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-191143864441.0,
+190582731057.0,
 "Australia"
 ],
 [
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-183803604146.0,
-"Taiwan"
-],
-[
 "NEE",
 "Nextera Energy",
 183388454912.0,
 "United States"
+],
+[
+"TD",
+"Toronto Dominion Bank",
+182789046272.0,
+"Canada"
 ]
 ]

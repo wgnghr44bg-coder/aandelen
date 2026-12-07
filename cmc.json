@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-933400336549.0,
+940329006048.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-669383540330.0,
+671527251741.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-479781164095.0,
+480565779932.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "688825.SS",
 "CXMT",
-411186956835.0,
+409487837179.0,
 "China"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "1398.HK",
 "ICBC",
-344637600249.0,
+345092606894.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-285257605138.0,
+285132005278.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224638858728.0,
+224989307877.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-215212956196.0,
+214659365335.0,
 "China"
 ],
 [
@@ -528,16 +528,16 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-195300823800.0,
-"India"
-],
-[
 "BHP",
 "BHP Group",
 193558888448.0,
 "Australia"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+193277351841.0,
+"India"
 ],
 [
 "C",
@@ -554,7 +554,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-190791754536.0,
+190846781142.0,
 "Australia"
 ],
 [
@@ -578,7 +578,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-187538197332.0,
+187543298507.0,
 "United Arab Emirates"
 ],
 [
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
+"2454.TW",
+"MediaTek",
+184530096583.0,
+"Taiwan"
+],
+[
 "NEE",
 "Nextera Energy",
 183388454912.0,
 "United States"
-],
-[
-"2454.TW",
-"MediaTek",
-182834936964.0,
-"Taiwan"
 ]
 ]

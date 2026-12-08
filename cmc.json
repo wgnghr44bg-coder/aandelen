@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-910016503371.0,
+917955555894.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+666281771718.0,
+"South Korea"
+],
+[
 "XOM",
 "Exxon Mobil",
 661445935104.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-656072621436.0,
-"South Korea"
 ],
 [
 "JNJ",
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-476294413409.0,
+475508469695.0,
 "China"
 ],
 [
@@ -200,13 +200,13 @@
 [
 "688825.SS",
 "CXMT",
-405307921724.0,
+409350362938.0,
 "China"
 ],
 [
 "601288.SS",
 "Agricultural Bank of China",
-398520561273.0,
+396417517978.0,
 "China"
 ],
 [
@@ -240,15 +240,15 @@
 "United States"
 ],
 [
-"601988.SS",
-"Bank of China",
-348989213330.0,
+"1398.HK",
+"ICBC",
+348487932436.0,
 "China"
 ],
 [
-"1398.HK",
-"ICBC",
-347578030216.0,
+"601988.SS",
+"Bank of China",
+348021137655.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-285533099218.0,
+284877719508.0,
 "China"
 ],
 [
@@ -444,16 +444,16 @@
 "United States"
 ],
 [
+"0857.HK",
+"PetroChina",
+225328842255.0,
+"China"
+],
+[
 "MUFG",
 "Mitsubishi UFJ Financial",
 225297678336.0,
 "Japan"
-],
-[
-"0857.HK",
-"PetroChina",
-224277529077.0,
-"China"
 ],
 [
 "SIE.DE",
@@ -522,16 +522,16 @@
 "India"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-193796826682.0,
-"Australia"
-],
-[
 "GEV",
 "GE Vernova",
 193590099968.0,
 "United States"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+193455577851.0,
+"Australia"
 ],
 [
 "TTE",

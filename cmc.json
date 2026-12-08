@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-903565997628.0,
+906046977109.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-645863471153.0,
+651774039917.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-481403205069.0,
+477866340217.0,
 "China"
 ],
 [
@@ -178,12 +178,6 @@
 "Palantir",
 427830378496.0,
 "United States"
-],
-[
-"688825.SS",
-"CXMT",
-414882124599.0,
-"China"
 ],
 [
 "KO",
@@ -204,9 +198,15 @@
 "United States"
 ],
 [
+"688825.SS",
+"CXMT",
+404563261500.0,
+"China"
+],
+[
 "601288.SS",
 "Agricultural Bank of China",
-402200808281.0,
+399046322097.0,
 "China"
 ],
 [
@@ -234,12 +234,6 @@
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-351672556743.0,
-"China"
-],
-[
 "HD",
 "Home Depot",
 351443550208.0,
@@ -248,7 +242,13 @@
 [
 "601988.SS",
 "Bank of China",
-350441307152.0,
+349957289004.0,
+"China"
+],
+[
+"1398.HK",
+"ICBC",
+348032981326.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-287859820252.0,
+285350947567.0,
 "China"
 ],
 [
@@ -444,22 +444,28 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-226613737827.0,
-"China"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 225297678336.0,
 "Japan"
 ],
 [
+"0857.HK",
+"PetroChina",
+224511144933.0,
+"China"
+],
+[
 "SIE.DE",
 "Siemens",
 220216478697.0,
 "Germany"
+],
+[
+"0941.HK",
+"China Mobile",
+215202515956.0,
+"China"
 ],
 [
 "BABA",
@@ -472,12 +478,6 @@
 "Gilead Sciences",
 215012704256.0,
 "United States"
-],
-[
-"0941.HK",
-"China Mobile",
-214925733953.0,
-"China"
 ],
 [
 "MC.PA",
@@ -522,6 +522,12 @@
 "India"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+193653717463.0,
+"Australia"
+],
+[
 "GEV",
 "GE Vernova",
 193590099968.0,
@@ -532,12 +538,6 @@
 "TotalEnergies",
 193252638720.0,
 "France"
-],
-[
-"CBA.AX",
-"Commonwealth Bank",
-193202386276.0,
-"Australia"
 ],
 [
 "BHP",
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
+"2454.TW",
+"MediaTek",
+185808544373.0,
+"Taiwan"
+],
+[
 "ABT",
 "Abbott Laboratories",
 184399822848.0,
 "United States"
-],
-[
-"2454.TW",
-"MediaTek",
-183628257685.0,
-"Taiwan"
 ]
 ]

@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-917955555894.0,
+921428968076.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-666281771718.0,
+671117733454.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-475508469695.0,
+473936542887.0,
 "China"
 ],
 [
@@ -200,13 +200,13 @@
 [
 "688825.SS",
 "CXMT",
-409350362938.0,
+408924842810.0,
 "China"
 ],
 [
 "601288.SS",
 "Agricultural Bank of China",
-396417517978.0,
+394314514062.0,
 "China"
 ],
 [
@@ -240,15 +240,15 @@
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-348487932436.0,
+"601988.SS",
+"Bank of China",
+346569043832.0,
 "China"
 ],
 [
-"601988.SS",
-"Bank of China",
-348021137655.0,
+"1398.HK",
+"ICBC",
+345530783683.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-284877719508.0,
+285258936470.0,
 "China"
 ],
 [
@@ -444,28 +444,22 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-225328842255.0,
-"China"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 225297678336.0,
 "Japan"
 ],
 [
+"0857.HK",
+"PetroChina",
+224627961226.0,
+"China"
+],
+[
 "SIE.DE",
 "Siemens",
 220216478697.0,
 "Germany"
-],
-[
-"0941.HK",
-"China Mobile",
-215340915323.0,
-"China"
 ],
 [
 "BABA",
@@ -478,6 +472,12 @@
 "Gilead Sciences",
 215012704256.0,
 "United States"
+],
+[
+"0941.HK",
+"China Mobile",
+214925733953.0,
+"China"
 ],
 [
 "MC.PA",
@@ -528,12 +528,6 @@
 "United States"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-193455577851.0,
-"Australia"
-],
-[
 "TTE",
 "TotalEnergies",
 193252638720.0,
@@ -543,6 +537,12 @@
 "BHP",
 "BHP Group",
 193126825984.0,
+"Australia"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+192123609393.0,
 "Australia"
 ],
 [
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-185566297366.0,
-"Taiwan"
-],
-[
 "ABT",
 "Abbott Laboratories",
 184399822848.0,
 "United States"
+],
+[
+"2454.TW",
+"MediaTek",
+184112767605.0,
+"Taiwan"
 ]
 ]

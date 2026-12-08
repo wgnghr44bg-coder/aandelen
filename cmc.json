@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-917459339544.0,
+903565997628.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
-"000660.KS",
-"SK Hynix",
-664132506526.0,
-"South Korea"
-],
-[
 "XOM",
 "Exxon Mobil",
 661445935104.0,
 "United States"
+],
+[
+"000660.KS",
+"SK Hynix",
+645863471153.0,
+"South Korea"
 ],
 [
 "JNJ",
@@ -234,6 +234,12 @@
 "United States"
 ],
 [
+"1398.HK",
+"ICBC",
+351672556743.0,
+"China"
+],
+[
 "HD",
 "Home Depot",
 351443550208.0,
@@ -243,12 +249,6 @@
 "601988.SS",
 "Bank of China",
 350441307152.0,
-"China"
-],
-[
-"1398.HK",
-"ICBC",
-346440685903.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-225328842255.0,
+226613737827.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214648951951.0,
+214925733953.0,
 "China"
 ],
 [
@@ -522,12 +522,6 @@
 "India"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-194083023549.0,
-"Australia"
-],
-[
 "GEV",
 "GE Vernova",
 193590099968.0,
@@ -538,6 +532,12 @@
 "TotalEnergies",
 193252638720.0,
 "France"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+193202386276.0,
+"Australia"
 ],
 [
 "BHP",
@@ -594,9 +594,9 @@
 "United States"
 ],
 [
-"KLAC",
-"KLA",
-182649257984.0,
-"United States"
+"2454.TW",
+"MediaTek",
+183628257685.0,
+"Taiwan"
 ]
 ]

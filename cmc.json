@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1723031280660.0,
+1721742416461.0,
 "Saudi Arabia"
 ],
 [
@@ -210,16 +210,16 @@
 "China"
 ],
 [
+"RO.SW",
+"Roche",
+392239586996.0,
+"Switzerland"
+],
+[
 "601288.SS",
 "Agricultural Bank of China",
 391795551955.0,
 "China"
-],
-[
-"RO.SW",
-"Roche",
-391492119235.0,
-"Switzerland"
 ],
 [
 "PANW",
@@ -326,13 +326,13 @@
 [
 "OR.PA",
 "L'Oréal",
-269354820130.0,
+269180786904.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-264566871225.0,
+264928846667.0,
 "Switzerland"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "SIE.DE",
 "Siemens",
-221309763583.0,
+220686355396.0,
 "Germany"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-211215390962.0,
+210948567340.0,
 "France"
 ],
 [
@@ -500,7 +500,7 @@
 [
 "ITX.MC",
 "Inditex",
-202811026025.0,
+201997884912.0,
 "Spain"
 ],
 [
@@ -546,28 +546,28 @@
 "Australia"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+190983574014.0,
+"Germany"
+],
+[
 "C",
 "Citigroup",
 190745755648.0,
 "United States"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-190739506938.0,
-"Germany"
-],
-[
-"IHC.AE",
-"International Holding Company",
-189449414629.0,
-"United Arab Emirates"
-],
-[
 "SHOP",
 "Shopify",
 189144465408.0,
 "Canada"
+],
+[
+"IHC.AE",
+"International Holding Company",
+188195178278.0,
+"United Arab Emirates"
 ],
 [
 "APH",

@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1721604873992.0,
+1722893635229.0,
 "Saudi Arabia"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "RO.SW",
 "Roche",
-391644548115.0,
+391830726455.0,
 "Switzerland"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "1398.HK",
 "ICBC",
-341160774376.0,
+341843560155.0,
 "China"
 ],
 [
@@ -332,7 +332,7 @@
 [
 "OR.PA",
 "L'Oréal",
-269176399493.0,
+270131848193.0,
 "France"
 ],
 [
@@ -348,16 +348,16 @@
 "United States"
 ],
 [
+"NESN.SW",
+"Nestlé",
+263387537911.0,
+"Switzerland"
+],
+[
 "MS",
 "Morgan Stanley",
 263372881920.0,
 "United States"
-],
-[
-"NESN.SW",
-"Nestlé",
-263207254198.0,
-"Switzerland"
 ],
 [
 "RY",
@@ -452,13 +452,13 @@
 [
 "0857.HK",
 "PetroChina",
-224512411836.0,
+224746167367.0,
 "China"
 ],
 [
 "SIE.DE",
 "Siemens",
-219846595050.0,
+222252908317.0,
 "Germany"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214484962437.0,
+215038834485.0,
 "China"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-210448903467.0,
+211540974446.0,
 "France"
 ],
 [
@@ -498,16 +498,16 @@
 "United States"
 ],
 [
+"ITX.MC",
+"Inditex",
+203676280902.0,
+"Spain"
+],
+[
 "VZ",
 "Verizon",
 203209654272.0,
 "United States"
-],
-[
-"ITX.MC",
-"Inditex",
-201511689450.0,
-"Spain"
 ],
 [
 "MCD",
@@ -542,13 +542,13 @@
 [
 "ALV.DE",
 "Allianz SE",
-190854831435.0,
+191382712884.0,
 "Germany"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-190792355058.0,
+191129664787.0,
 "India"
 ],
 [
@@ -590,7 +590,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-186343686521.0,
+186104784358.0,
 "United Arab Emirates"
 ],
 [

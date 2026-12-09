@@ -332,7 +332,7 @@
 [
 "OR.PA",
 "L'Oréal",
-270131848193.0,
+270479292170.0,
 "France"
 ],
 [
@@ -350,7 +350,7 @@
 [
 "NESN.SW",
 "Nestlé",
-263387537911.0,
+263537755199.0,
 "Switzerland"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "SIE.DE",
 "Siemens",
-222252908317.0,
+221257184508.0,
 "Germany"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-211540974446.0,
+212446595150.0,
 "France"
 ],
 [
@@ -500,7 +500,7 @@
 [
 "ITX.MC",
 "Inditex",
-203676280902.0,
+203473357681.0,
 "Spain"
 ],
 [
@@ -540,16 +540,16 @@
 "France"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-191382712884.0,
-"Germany"
-],
-[
 "RELIANCE.NS",
 "Reliance Industries",
-191129664787.0,
+192156207244.0,
 "India"
+],
+[
+"ALV.DE",
+"Allianz SE",
+191342117566.0,
+"Germany"
 ],
 [
 "CBA.AX",
@@ -590,7 +590,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-186104784358.0,
+186224235439.0,
 "United Arab Emirates"
 ],
 [

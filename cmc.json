@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-900646726140.0,
+902128835797.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+665005495777.0,
+"South Korea"
+],
+[
 "XOM",
 "Exxon Mobil",
 663852679168.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-661260508632.0,
-"South Korea"
 ],
 [
 "JNJ",
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-423474863212.0,
+420397746942.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-388060154816.0,
+387011327451.0,
 "China"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "601988.SS",
 "Bank of China",
-343267071994.0,
+342784254753.0,
 "China"
 ],
 [
 "1398.HK",
 "ICBC",
-340964969603.0,
+340054503675.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-283597094548.0,
+284016672629.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224299586023.0,
+223715159444.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214781932413.0,
+214366493829.0,
 "China"
 ],
 [
@@ -522,12 +522,6 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-194098287799.0,
-"India"
-],
-[
 "SHOP",
 "Shopify",
 194071855104.0,
@@ -538,6 +532,12 @@
 "BHP Group",
 193736785920.0,
 "Australia"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+193542522696.0,
+"India"
 ],
 [
 "TTE",
@@ -554,7 +554,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-190686975116.0,
+190438761516.0,
 "Australia"
 ],
 [
@@ -572,7 +572,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-186946026855.0,
+186951124198.0,
 "United Arab Emirates"
 ],
 [

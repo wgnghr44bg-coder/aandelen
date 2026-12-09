@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-902643387265.0,
+901655223854.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
-"000660.KS",
-"SK Hynix",
-667160655396.0,
-"South Korea"
-],
-[
 "XOM",
 "Exxon Mobil",
 663852679168.0,
 "United States"
+],
+[
+"000660.KS",
+"SK Hynix",
+661810530546.0,
+"South Korea"
 ],
 [
 "JNJ",
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-466835047176.0,
+470368687636.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-422160976196.0,
+420141575756.0,
 "China"
 ],
 [
@@ -216,16 +216,16 @@
 "Switzerland"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+387656092254.0,
+"China"
+],
+[
 "PANW",
 "Palo Alto Networks",
 386781282304.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-386080230170.0,
-"China"
 ],
 [
 "MRK",
@@ -248,13 +248,13 @@
 [
 "601988.SS",
 "Bank of China",
-341420968358.0,
+344322540699.0,
 "China"
 ],
 [
 "1398.HK",
 "ICBC",
-339757475244.0,
+341350431538.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-283925097476.0,
+284923245758.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224253749213.0,
+223669442065.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214738040587.0,
+215153377537.0,
 "China"
 ],
 [
@@ -552,16 +552,16 @@
 "Germany"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+190303094262.0,
+"Australia"
+],
+[
 "APH",
 "Amphenol",
 190009655296.0,
 "United States"
-],
-[
-"CBA.AX",
-"Commonwealth Bank",
-189819054845.0,
-"Australia"
 ],
 [
 "C",

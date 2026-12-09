@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-899658585150.0,
+901140694807.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-465666623876.0,
+464882654683.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-438011584901.0,
+433342856767.0,
 "China"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "601988.SS",
 "Bank of China",
-343267071994.0,
+343749849957.0,
 "China"
 ],
 [
 "1398.HK",
 "ICBC",
-340054503675.0,
+339826920676.0,
 "China"
 ],
 [
@@ -302,7 +302,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-285074946590.0,
+285421485405.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-224182714100.0,
+224416474687.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214643447305.0,
+214366493829.0,
 "China"
 ],
 [
@@ -542,7 +542,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-192021421713.0,
+191655777233.0,
 "India"
 ],
 [
@@ -570,12 +570,6 @@
 "United States"
 ],
 [
-"IHC.AE",
-"International Holding Company",
-186951124198.0,
-"United Arab Emirates"
-],
-[
 "PEP",
 "Pepsico",
 186831814656.0,
@@ -592,6 +586,12 @@
 "Abbott Laboratories",
 186478149632.0,
 "United States"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186473293849.0,
+"United Arab Emirates"
 ],
 [
 "TD",

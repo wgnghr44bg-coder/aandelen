@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-901503125795.0,
+946479484272.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+701667600276.0,
+"South Korea"
+],
+[
 "XOM",
 "Exxon Mobil",
 666177830912.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-657779968539.0,
-"South Korea"
 ],
 [
 "JNJ",
@@ -546,16 +546,16 @@
 "Germany"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-191345761359.0,
-"Australia"
-],
-[
 "TTE",
 "TotalEnergies",
 191205507072.0,
 "France"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+191003679277.0,
+"Australia"
 ],
 [
 "APH",

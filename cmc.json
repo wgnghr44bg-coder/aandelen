@@ -326,7 +326,7 @@
 [
 "OR.PA",
 "L'Oréal",
-268745739480.0,
+268194681785.0,
 "France"
 ],
 [
@@ -354,16 +354,16 @@
 "United States"
 ],
 [
-"NESN.SW",
-"Nestlé",
-260311456095.0,
-"Switzerland"
-],
-[
 "TXN",
 "Texas Instruments",
 259985915904.0,
 "United States"
+],
+[
+"NESN.SW",
+"Nestlé",
+259951858978.0,
+"Switzerland"
 ],
 [
 "AMAT",
@@ -486,21 +486,21 @@
 "United States"
 ],
 [
-"MC.PA",
-"LVMH",
-209267594559.0,
-"France"
-],
-[
 "AXP",
 "American Express",
 209024466944.0,
 "United States"
 ],
 [
+"MC.PA",
+"LVMH",
+208653916266.0,
+"France"
+],
+[
 "ITX.MC",
 "Inditex",
-202268931950.0,
+201794608544.0,
 "Spain"
 ],
 [
@@ -548,7 +548,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-189763238634.0,
+189600521309.0,
 "Germany"
 ],
 [

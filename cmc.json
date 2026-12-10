@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-937583046044.0,
+919790271457.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-688822458402.0,
+679188589263.0,
 "South Korea"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "1398.HK",
 "ICBC",
-341936579598.0,
+337383469271.0,
 "China"
 ],
 [
@@ -444,16 +444,16 @@
 "United States"
 ],
 [
+"0857.HK",
+"PetroChina",
+226794685519.0,
+"China"
+],
+[
 "DELL",
 "Dell",
 225084080128.0,
 "United States"
-],
-[
-"0857.HK",
-"PetroChina",
-224807323305.0,
-"China"
 ],
 [
 "MUFG",
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-215097348949.0,
+215235842081.0,
 "China"
 ],
 [
@@ -552,16 +552,16 @@
 "France"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+190987136335.0,
+"Australia"
+],
+[
 "APH",
 "Amphenol",
 190923276288.0,
 "United States"
-],
-[
-"CBA.AX",
-"Commonwealth Bank",
-190429887888.0,
-"Australia"
 ],
 [
 "KLAC",
@@ -594,9 +594,9 @@
 "United States"
 ],
 [
-"NVO",
-"Novo Nordisk",
-182811770880.0,
-"Denmark"
+"2454.TW",
+"MediaTek",
+183439051267.0,
+"Taiwan"
 ]
 ]

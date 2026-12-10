@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1720316392040.0,
+1725470878418.0,
 "Saudi Arabia"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "1398.HK",
 "ICBC",
-341602442720.0,
+341830028971.0,
 "China"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "0857.HK",
 "PetroChina",
-218543279428.0,
+218192660010.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "0941.HK",
 "China Mobile",
-214753405917.0,
+214614939201.0,
 "China"
 ],
 [
@@ -552,16 +552,16 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-189821076052.0,
-"India"
-],
-[
 "CBA.AX",
 "Commonwealth Bank",
 189525723178.0,
 "Australia"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+189339275250.0,
+"India"
 ],
 [
 "KLAC",
@@ -584,7 +584,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-185621919070.0,
+185741366895.0,
 "United Arab Emirates"
 ],
 [

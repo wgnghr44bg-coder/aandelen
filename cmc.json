@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1728048121608.0,
+1731913986391.0,
 "Saudi Arabia"
 ],
 [
@@ -110,7 +110,7 @@
 [
 "V",
 "Visa",
-820429586432.0,
+819769638912.0,
 "United States"
 ],
 [
@@ -308,13 +308,13 @@
 [
 "SHEL",
 "Shell",
-280171642880.0,
+280061378560.0,
 "United Kingdom"
 ],
 [
 "HSBC",
 "HSBC",
-279331799040.0,
+279323639808.0,
 "United Kingdom"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "OR.PA",
 "L'Oréal",
-268571724074.0,
+269006771498.0,
 "France"
 ],
 [
@@ -348,16 +348,16 @@
 "United States"
 ],
 [
+"NESN.SW",
+"Nestlé",
+260701000552.0,
+"Switzerland"
+],
+[
 "AMGN",
 "Amgen",
 260676075520.0,
 "United States"
-],
-[
-"NESN.SW",
-"Nestlé",
-260191590390.0,
-"Switzerland"
 ],
 [
 "TXN",
@@ -382,6 +382,12 @@
 "Royal Bank Of Canada",
 257731117056.0,
 "Canada"
+],
+[
+"DELL",
+"Dell",
+257531199488.0,
+"United States"
 ],
 [
 "CRWD",
@@ -444,12 +450,6 @@
 "United States"
 ],
 [
-"DELL",
-"Dell",
-225084080128.0,
-"United States"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 223836160000.0,
@@ -458,7 +458,7 @@
 [
 "SIE.DE",
 "Siemens",
-221891614787.0,
+222057842714.0,
 "Germany"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-209561113018.0,
+209534418181.0,
 "France"
 ],
 [
@@ -500,7 +500,7 @@
 [
 "ITX.MC",
 "Inditex",
-201794608544.0,
+202065655582.0,
 "Spain"
 ],
 [
@@ -548,7 +548,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-189844588385.0,
+189885272172.0,
 "Germany"
 ],
 [

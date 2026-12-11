@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-876670666353.0,
+873238545656.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-632363842451.0,
+628647193875.0,
 "South Korea"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "1398.HK",
 "ICBC",
-341503867218.0,
+338546133191.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0857.HK",
 "PetroChina",
-218012857197.0,
+217311854185.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0941.HK",
 "China Mobile",
-214691434976.0,
+213999334651.0,
 "China"
 ],
 [
@@ -552,22 +552,16 @@
 "United Arab Emirates"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-184225143884.0,
-"Australia"
-],
-[
 "WELL",
 "Welltower",
 183960010752.0,
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-183475344273.0,
-"Taiwan"
+"CBA.AX",
+"Commonwealth Bank",
+183920571160.0,
+"Australia"
 ],
 [
 "GEV",
@@ -598,5 +592,11 @@
 "Toronto Dominion Bank",
 179672498176.0,
 "Canada"
+],
+[
+"ABT",
+"Abbott Laboratories",
+178701746176.0,
+"United States"
 ]
 ]

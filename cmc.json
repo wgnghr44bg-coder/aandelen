@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-863162888158.0,
+860723278878.0,
 "South Korea"
 ],
 [
@@ -134,7 +134,7 @@
 [
 "000660.KS",
 "SK Hynix",
-618739944936.0,
+616098040575.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-470625432142.0,
+469450817948.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-422787547154.0,
+423953419056.0,
 "China"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-392862700260.0,
+391815089410.0,
 "China"
 ],
 [
@@ -240,21 +240,21 @@
 "United States"
 ],
 [
+"1398.HK",
+"ICBC",
+344289017028.0,
+"China"
+],
+[
 "MRK",
 "Merck",
 343852449792.0,
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-343378789482.0,
-"China"
-],
-[
 "601988.SS",
 "Bank of China",
-340470505019.0,
+339505993671.0,
 "China"
 ],
 [
@@ -278,7 +278,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-289993717968.0,
+289651334683.0,
 "China"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "0857.HK",
 "PetroChina",
-216528578803.0,
+216411720743.0,
 "China"
 ],
 [
@@ -534,21 +534,21 @@
 "France"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-187030487337.0,
-"India"
-],
-[
 "ALV.DE",
 "Allianz SE",
 186332227678.0,
 "Germany"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+186212614559.0,
+"India"
+],
+[
 "IHC.AE",
 "International Holding Company",
-185756548324.0,
+185876005912.0,
 "United Arab Emirates"
 ],
 [

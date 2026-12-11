@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-873238545656.0,
+868825761298.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-628647193875.0,
+630771021935.0,
 "South Korea"
 ],
 [
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-469326173797.0,
+467759143398.0,
 "China"
 ],
 [
@@ -174,16 +174,16 @@
 "United States"
 ],
 [
-"688825.SS",
-"CXMT",
-442753188346.0,
-"China"
-],
-[
 "PLTR",
 "Palantir",
 435805814784.0,
 "United States"
+],
+[
+"688825.SS",
+"CXMT",
+431936224224.0,
+"China"
 ],
 [
 "CVX",
@@ -212,7 +212,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-390989807122.0,
+391513930249.0,
 "China"
 ],
 [
@@ -234,12 +234,6 @@
 "United States"
 ],
 [
-"601988.SS",
-"Bank of China",
-345489512922.0,
-"China"
-],
-[
 "HD",
 "Home Depot",
 344408686592.0,
@@ -250,6 +244,12 @@
 "Merck",
 343852449792.0,
 "United States"
+],
+[
+"601988.SS",
+"Bank of China",
+339216680459.0,
+"China"
 ],
 [
 "1398.HK",
@@ -282,12 +282,6 @@
 "Switzerland"
 ],
 [
-"600519.SS",
-"Kweichow Moutai",
-285585332976.0,
-"China"
-],
-[
 "AZN",
 "AstraZeneca",
 285246062592.0,
@@ -298,6 +292,12 @@
 "Philip Morris International",
 283535048704.0,
 "United States"
+],
+[
+"600519.SS",
+"Kweichow Moutai",
+283241519990.0,
+"China"
 ],
 [
 "INTC",
@@ -456,21 +456,21 @@
 "Germany"
 ],
 [
-"0857.HK",
-"PetroChina",
-217311854185.0,
-"China"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 216978292736.0,
 "Japan"
 ],
 [
+"0857.HK",
+"PetroChina",
+216610851173.0,
+"China"
+],
+[
 "0941.HK",
 "China Mobile",
-213999334651.0,
+213445627617.0,
 "China"
 ],
 [
@@ -560,7 +560,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-183920571160.0,
+183670377286.0,
 "Australia"
 ],
 [

@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-372227453569.0,
+372965257018.0,
 "Switzerland"
 ],
 [
@@ -332,13 +332,13 @@
 [
 "OR.PA",
 "L'Oréal",
-261108705162.0,
+261367457539.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-257990165559.0,
+258168794252.0,
 "Switzerland"
 ],
 [
@@ -474,16 +474,16 @@
 "China"
 ],
 [
-"SIE.DE",
-"Siemens",
-210601947609.0,
-"Germany"
-],
-[
 "GILD",
 "Gilead Sciences",
 210100944896.0,
 "United States"
+],
+[
+"SIE.DE",
+"Siemens",
+209983983764.0,
+"Germany"
 ],
 [
 "AXP",
@@ -494,7 +494,7 @@
 [
 "MC.PA",
 "LVMH",
-201885712693.0,
+202256017586.0,
 "France"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-196203600234.0,
+196002099117.0,
 "Spain"
 ],
 [
@@ -520,6 +520,12 @@
 "Shopify",
 188089516032.0,
 "Canada"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+188062724712.0,
+"India"
 ],
 [
 "BHP",
@@ -532,12 +538,6 @@
 "TotalEnergies",
 187577221120.0,
 "France"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-187566400809.0,
-"India"
 ],
 [
 "IHC.AE",
@@ -564,16 +564,16 @@
 "United States"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-182178543084.0,
-"Germany"
-],
-[
 "CBA.AX",
 "Commonwealth Bank",
 181711014816.0,
 "Australia"
+],
+[
+"ALV.DE",
+"Allianz SE",
+181694671900.0,
+"Germany"
 ],
 [
 "APH",

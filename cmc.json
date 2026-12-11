@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-863162888158.0,
+864626774410.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-619796726794.0,
+621910290510.0,
 "South Korea"
 ],
 [
@@ -522,12 +522,6 @@
 "Canada"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-187819162902.0,
-"India"
-],
-[
 "BHP",
 "BHP Group",
 187662647296.0,
@@ -538,6 +532,12 @@
 "TotalEnergies",
 187577221120.0,
 "France"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+186986691518.0,
+"India"
 ],
 [
 "ALV.DE",
@@ -572,7 +572,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-181914384414.0,
+181719086201.0,
 "Australia"
 ],
 [

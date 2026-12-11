@@ -38,7 +38,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1731913986391.0,
+1731960069301.0,
 "Saudi Arabia"
 ],
 [
@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-862796074798.0,
+865070168271.0,
 "South Korea"
 ],
 [
@@ -126,16 +126,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+620437067209.0,
+"South Korea"
+],
+[
 "JNJ",
 "Johnson & Johnson",
 619136155648.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-618806064387.0,
-"South Korea"
 ],
 [
 "MA",
@@ -164,7 +164,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-471704999674.0,
+471676739025.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-421780821715.0,
+421755552108.0,
 "China"
 ],
 [
@@ -212,13 +212,13 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-391537387921.0,
+391513930249.0,
 "China"
 ],
 [
 "RO.SW",
 "Roche",
-374994254432.0,
+378163416194.0,
 "Switzerland"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "1398.HK",
 "ICBC",
-342247602846.0,
+342248040476.0,
 "China"
 ],
 [
 "601988.SS",
 "Bank of China",
-339719544110.0,
+339699190934.0,
 "China"
 ],
 [
@@ -278,7 +278,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-288687775055.0,
+288670479280.0,
 "China"
 ],
 [
@@ -324,21 +324,21 @@
 "United Kingdom"
 ],
 [
+"OR.PA",
+"L'Oréal",
+263449276335.0,
+"France"
+],
+[
 "IBM",
 "IBM",
 263102742528.0,
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-262287469916.0,
-"France"
-],
-[
 "NESN.SW",
 "Nestlé",
-258883365920.0,
+261071248145.0,
 "Switzerland"
 ],
 [
@@ -458,26 +458,26 @@
 [
 "0857.HK",
 "PetroChina",
-214078749269.0,
+214079023011.0,
 "China"
 ],
 [
 "0941.HK",
 "China Mobile",
-213622237565.0,
+213622510723.0,
 "China"
+],
+[
+"SIE.DE",
+"Siemens",
+212424551227.0,
+"Germany"
 ],
 [
 "BABA",
 "Alibaba",
 212331167744.0,
 "China"
-],
-[
-"SIE.DE",
-"Siemens",
-210931517728.0,
-"Germany"
 ],
 [
 "GILD",
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-204477723293.0,
+205191474947.0,
 "France"
 ],
 [
@@ -512,8 +512,14 @@
 [
 "ITX.MC",
 "Inditex",
-195531900402.0,
+196908018370.0,
 "Spain"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+188110442304.0,
+"India"
 ],
 [
 "SHOP",
@@ -534,15 +540,9 @@
 "France"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-187537195305.0,
-"India"
-],
-[
 "IHC.AE",
 "International Holding Company",
-185154211901.0,
+185149175709.0,
 "United Arab Emirates"
 ],
 [
@@ -566,13 +566,13 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-181711014816.0,
+182804153618.0,
 "Australia"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-181210783051.0,
+182335368032.0,
 "Germany"
 ],
 [

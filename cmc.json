@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-372596355293.0,
+374440863916.0,
 "Switzerland"
 ],
 [
@@ -332,13 +332,13 @@
 [
 "OR.PA",
 "L'Oréal",
-260907451351.0,
+261539970900.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-258317686265.0,
+257960390949.0,
 "Switzerland"
 ],
 [
@@ -482,20 +482,20 @@
 [
 "SIE.DE",
 "Siemens",
-208171268622.0,
+209283614141.0,
 "Germany"
+],
+[
+"MC.PA",
+"LVMH",
+203393323312.0,
+"France"
 ],
 [
 "AXP",
 "American Express",
 202627399680.0,
 "United States"
-],
-[
-"MC.PA",
-"LVMH",
-201647680997.0,
-"France"
 ],
 [
 "MCD",
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-194524341823.0,
+194994540537.0,
 "Spain"
 ],
 [
@@ -576,16 +576,16 @@
 "United States"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+180565615584.0,
+"Germany"
+],
+[
 "C",
 "Citigroup",
 180400734208.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-180081762064.0,
-"Germany"
 ],
 [
 "TD",

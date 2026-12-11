@@ -248,7 +248,7 @@
 [
 "1398.HK",
 "ICBC",
-342475164097.0,
+341564919092.0,
 "China"
 ],
 [
@@ -462,15 +462,15 @@
 "Japan"
 ],
 [
-"0857.HK",
-"PetroChina",
-214429330173.0,
+"0941.HK",
+"China Mobile",
+213760672333.0,
 "China"
 ],
 [
-"0941.HK",
-"China Mobile",
-213899123839.0,
+"0857.HK",
+"PetroChina",
+213377637673.0,
 "China"
 ],
 [
@@ -522,6 +522,12 @@
 "Canada"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+187683166270.0,
+"India"
+],
+[
 "BHP",
 "BHP Group",
 187662647296.0,
@@ -534,12 +540,6 @@
 "France"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-187551809368.0,
-"India"
-],
-[
 "ALV.DE",
 "Allianz SE",
 186452762098.0,
@@ -548,7 +548,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-185512574892.0,
+185154211901.0,
 "United Arab Emirates"
 ],
 [

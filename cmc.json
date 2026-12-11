@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-375732057881.0,
+372227453569.0,
 "Switzerland"
 ],
 [
@@ -248,7 +248,7 @@
 [
 "1398.HK",
 "ICBC",
-341564919092.0,
+342247602846.0,
 "China"
 ],
 [
@@ -324,21 +324,21 @@
 "United Kingdom"
 ],
 [
-"OR.PA",
-"L'Oréal",
-263207464627.0,
-"France"
-],
-[
 "IBM",
 "IBM",
 263102742528.0,
 "United States"
 ],
 [
+"OR.PA",
+"L'Oréal",
+261108705162.0,
+"France"
+],
+[
 "NESN.SW",
 "Nestlé",
-257156495452.0,
+257990165559.0,
 "Switzerland"
 ],
 [
@@ -450,27 +450,21 @@
 "United States"
 ],
 [
-"SIE.DE",
-"Siemens",
-219006224103.0,
-"Germany"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 216978292736.0,
 "Japan"
 ],
 [
-"0941.HK",
-"China Mobile",
-213760672333.0,
+"0857.HK",
+"PetroChina",
+214078749269.0,
 "China"
 ],
 [
-"0857.HK",
-"PetroChina",
-213377637673.0,
+"0941.HK",
+"China Mobile",
+213622237565.0,
 "China"
 ],
 [
@@ -480,22 +474,28 @@
 "China"
 ],
 [
+"SIE.DE",
+"Siemens",
+210601947609.0,
+"Germany"
+],
+[
 "GILD",
 "Gilead Sciences",
 210100944896.0,
 "United States"
 ],
 [
-"MC.PA",
-"LVMH",
-204557073079.0,
-"France"
-],
-[
 "AXP",
 "American Express",
 202627399680.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+201885712693.0,
+"France"
 ],
 [
 "MCD",
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-197278319964.0,
+196203600234.0,
 "Spain"
 ],
 [
@@ -520,12 +520,6 @@
 "Shopify",
 188089516032.0,
 "Canada"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-187683166270.0,
-"India"
 ],
 [
 "BHP",
@@ -540,10 +534,10 @@
 "France"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-186452762098.0,
-"Germany"
+"RELIANCE.NS",
+"Reliance Industries",
+187566400809.0,
+"India"
 ],
 [
 "IHC.AE",
@@ -568,6 +562,12 @@
 "Pepsico",
 182838968320.0,
 "United States"
+],
+[
+"ALV.DE",
+"Allianz SE",
+182178543084.0,
+"Germany"
 ],
 [
 "CBA.AX",

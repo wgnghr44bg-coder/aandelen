@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-371489612190.0,
+372411866502.0,
 "Switzerland"
 ],
 [
@@ -332,13 +332,13 @@
 [
 "OR.PA",
 "L'Oréal",
-260533701843.0,
+261166221392.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-257841292510.0,
+258287892691.0,
 "Switzerland"
 ],
 [
@@ -482,7 +482,7 @@
 [
 "SIE.DE",
 "Siemens",
-208995220415.0,
+208212480343.0,
 "Germany"
 ],
 [
@@ -494,7 +494,7 @@
 [
 "MC.PA",
 "LVMH",
-201779936530.0,
+201991524185.0,
 "France"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-195061719353.0,
+194994540537.0,
 "Spain"
 ],
 [
@@ -520,12 +520,6 @@
 "Shopify",
 188089516032.0,
 "Canada"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-187858354050.0,
-"India"
 ],
 [
 "BHP",
@@ -538,6 +532,12 @@
 "TotalEnergies",
 187577221120.0,
 "France"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+187362030147.0,
+"India"
 ],
 [
 "IHC.AE",
@@ -576,16 +576,16 @@
 "United States"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-180686601045.0,
-"Germany"
-],
-[
 "C",
 "Citigroup",
 180400734208.0,
 "United States"
+],
+[
+"ALV.DE",
+"Allianz SE",
+180243040683.0,
+"Germany"
 ],
 [
 "TD",

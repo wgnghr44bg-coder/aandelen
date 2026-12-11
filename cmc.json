@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-864626774410.0,
+862675026644.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-621910290510.0,
+619268335865.0,
 "South Korea"
 ],
 [
@@ -156,16 +156,16 @@
 "Netherlands"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-472583096310.0,
-"China"
-],
-[
 "COST",
 "Costco",
 472517672960.0,
 "United States"
+],
+[
+"601939.SS",
+"China Construction Bank",
+471408482116.0,
+"China"
 ],
 [
 "CSCO",
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-433492370985.0,
+428298941602.0,
 "China"
 ],
 [
@@ -240,16 +240,16 @@
 "United States"
 ],
 [
+"1398.HK",
+"ICBC",
+344061460142.0,
+"China"
+],
+[
 "MRK",
 "Merck",
 343852449792.0,
 "United States"
-],
-[
-"1398.HK",
-"ICBC",
-342696152296.0,
-"China"
 ],
 [
 "601988.SS",
@@ -276,16 +276,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+288831855113.0,
+"China"
+],
+[
 "NVS",
 "Novartis",
 287240749056.0,
 "Switzerland"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-286899124719.0,
-"China"
 ],
 [
 "AZN",
@@ -464,13 +464,13 @@
 [
 "0857.HK",
 "PetroChina",
-216762261448.0,
+216879119508.0,
 "China"
 ],
 [
 "0941.HK",
 "China Mobile",
-213895021245.0,
+213756572395.0,
 "China"
 ],
 [
@@ -536,7 +536,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-186986691518.0,
+187410209538.0,
 "India"
 ],
 [
@@ -572,7 +572,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-181719086201.0,
+181404440263.0,
 "Australia"
 ],
 [

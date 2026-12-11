@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-374440863916.0,
+374994254432.0,
 "Switzerland"
 ],
 [
@@ -332,13 +332,13 @@
 [
 "OR.PA",
 "L'Oréal",
-261539970900.0,
+262287469916.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-257960390949.0,
+258883365920.0,
 "Switzerland"
 ],
 [
@@ -474,21 +474,21 @@
 "China"
 ],
 [
+"SIE.DE",
+"Siemens",
+210931517728.0,
+"Germany"
+],
+[
 "GILD",
 "Gilead Sciences",
 210100944896.0,
 "United States"
 ],
 [
-"SIE.DE",
-"Siemens",
-209283614141.0,
-"Germany"
-],
-[
 "MC.PA",
 "LVMH",
-203393323312.0,
+204477723293.0,
 "France"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-194994540537.0,
+195531900402.0,
 "Spain"
 ],
 [
@@ -570,16 +570,16 @@
 "Australia"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+181210783051.0,
+"Germany"
+],
+[
 "APH",
 "Amphenol",
 180898086912.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-180565615584.0,
-"Germany"
 ],
 [
 "C",

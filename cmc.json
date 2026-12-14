@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-873414137706.0,
+873167607473.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-649230559591.0,
+646561000970.0,
 "South Korea"
 ],
 [
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-453673927900.0,
+454848243234.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-424481319639.0,
+423421705761.0,
 "China"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-385954867765.0,
+386478559529.0,
 "China"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "1398.HK",
 "ICBC",
-339975468130.0,
+339520374446.0,
 "China"
 ],
 [
 "601988.SS",
 "Bank of China",
-331705523805.0,
+331223410445.0,
 "China"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0941.HK",
 "China Mobile",
-215008901854.0,
+215147338038.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0857.HK",
 "PetroChina",
-211276397200.0,
+210224677204.0,
 "China"
 ],
 [
@@ -518,7 +518,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-188110442304.0,
+189179338598.0,
 "India"
 ],
 [
@@ -534,16 +534,16 @@
 "United States"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+185154211901.0,
+"United Arab Emirates"
+],
+[
 "KLAC",
 "KLA",
 185150963712.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-185144127773.0,
-"United Arab Emirates"
 ],
 [
 "WELL",
@@ -564,16 +564,16 @@
 "United States"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+182262033538.0,
+"Australia"
+],
+[
 "ALV.DE",
 "Allianz SE",
 182199206528.0,
 "Germany"
-],
-[
-"CBA.AX",
-"Commonwealth Bank",
-181401742856.0,
-"Australia"
 ],
 [
 "GEV",

@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-879737768254.0,
+867450937253.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-648769272002.0,
+640786032866.0,
 "South Korea"
 ],
 [
@@ -156,12 +156,6 @@
 "Netherlands"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-471486076592.0,
-"China"
-],
-[
 "COST",
 "Costco",
 465493983232.0,
@@ -174,6 +168,12 @@
 "United States"
 ],
 [
+"601939.SS",
+"China Construction Bank",
+457152775086.0,
+"China"
+],
+[
 "PLTR",
 "Palantir",
 433299947520.0,
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-422090567539.0,
+424531624379.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-391824923684.0,
+388153226065.0,
 "China"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "1398.HK",
 "ICBC",
-342313176541.0,
+338671532400.0,
 "China"
 ],
 [
 "601988.SS",
 "Bank of China",
-339969026079.0,
+334174104632.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-288899780505.0,
+288764883776.0,
 "China"
 ],
 [
@@ -450,28 +450,28 @@
 "China"
 ],
 [
+"0941.HK",
+"China Mobile",
+215186358391.0,
+"China"
+],
+[
 "SIE.DE",
 "Siemens",
 214471595326.0,
 "Germany"
 ],
 [
-"0941.HK",
-"China Mobile",
-214355540418.0,
-"China"
-],
-[
-"0857.HK",
-"PetroChina",
-214119766166.0,
-"China"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 213830352896.0,
 "Japan"
+],
+[
+"0857.HK",
+"PetroChina",
+210379687446.0,
+"China"
 ],
 [
 "SHOP",
@@ -572,7 +572,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-181353063971.0,
+181494857012.0,
 "Australia"
 ],
 [

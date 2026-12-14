@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-873840101530.0,
+879737768254.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-642914910142.0,
+648769272002.0,
 "South Korea"
 ],
 [
@@ -456,6 +456,12 @@
 "Germany"
 ],
 [
+"0941.HK",
+"China Mobile",
+214355540418.0,
+"China"
+],
+[
 "0857.HK",
 "PetroChina",
 214119766166.0,
@@ -466,12 +472,6 @@
 "Mitsubishi UFJ Financial",
 213830352896.0,
 "Japan"
-],
-[
-"0941.HK",
-"China Mobile",
-213663166995.0,
-"China"
 ],
 [
 "SHOP",
@@ -572,7 +572,7 @@
 [
 "CBA.AX",
 "Commonwealth Bank",
-181642078969.0,
+181353063971.0,
 "Australia"
 ],
 [

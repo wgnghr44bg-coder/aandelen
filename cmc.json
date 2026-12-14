@@ -42,16 +42,16 @@
 "United States"
 ],
 [
-"2222.SR",
-"Saudi Aramco",
-1719623126975.0,
-"Saudi Arabia"
-],
-[
 "TSM",
 "TSMC",
 1716567015424.0,
 "Taiwan"
+],
+[
+"2222.SR",
+"Saudi Aramco",
+1712630091419.0,
+"Saudi Arabia"
 ],
 [
 "AVGO",
@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-865279046503.0,
+865383901967.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-635882868103.0,
+635959925086.0,
 "South Korea"
 ],
 [
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-452891037935.0,
+453343571637.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-426812470171.0,
+427081924394.0,
 "China"
 ],
 [
@@ -204,21 +204,21 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-387525943057.0,
-"China"
-],
-[
 "CVX",
 "Chevron",
 387265298432.0,
 "United States"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+387054351472.0,
+"China"
+],
+[
 "RO.SW",
 "Roche",
-372823942511.0,
+373169547713.0,
 "Switzerland"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "1398.HK",
 "ICBC",
-340658158867.0,
+341052314254.0,
 "China"
 ],
 [
 "601988.SS",
 "Bank of China",
-331223410445.0,
+331268034973.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-288432898070.0,
+288060193623.0,
 "China"
 ],
 [
@@ -320,20 +320,20 @@
 [
 "OR.PA",
 "L'Oréal",
-265191388269.0,
+265391661391.0,
 "France"
+],
+[
+"NESN.SW",
+"Nestlé",
+260226318218.0,
+"Switzerland"
 ],
 [
 "IBM",
 "IBM",
 260191748096.0,
 "United States"
-],
-[
-"NESN.SW",
-"Nestlé",
-259985313640.0,
-"Switzerland"
 ],
 [
 "SHEL",
@@ -452,13 +452,13 @@
 [
 "0941.HK",
 "China Mobile",
-215701132989.0,
+215524149645.0,
 "China"
 ],
 [
 "SIE.DE",
 "Siemens",
-214286623166.0,
+214448452897.0,
 "Germany"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0857.HK",
 "PetroChina",
-211626964952.0,
+210771303959.0,
 "China"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "MC.PA",
 "LVMH",
-205222629355.0,
+205377613937.0,
 "France"
 ],
 [
@@ -512,8 +512,14 @@
 [
 "ITX.MC",
 "Inditex",
-196921226294.0,
+197069941639.0,
 "Spain"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+188151474469.0,
+"India"
 ],
 [
 "BHP",
@@ -528,22 +534,16 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-187261188763.0,
-"India"
-],
-[
-"IHC.AE",
-"International Holding Company",
-185154211901.0,
-"United Arab Emirates"
-],
-[
 "KLAC",
 "KLA",
 185150963712.0,
 "United States"
+],
+[
+"IHC.AE",
+"International Holding Company",
+185144127773.0,
+"United Arab Emirates"
 ],
 [
 "WELL",
@@ -558,21 +558,21 @@
 "United States"
 ],
 [
+"CBA.AX",
+"Commonwealth Bank",
+182666151842.0,
+"Australia"
+],
+[
 "PEP",
 "Pepsico",
 182566436864.0,
 "United States"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-182523387939.0,
-"Australia"
-],
-[
 "ALV.DE",
 "Allianz SE",
-182199206528.0,
+182336803771.0,
 "Germany"
 ],
 [

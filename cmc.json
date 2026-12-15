@@ -36,16 +36,16 @@
 "United States"
 ],
 [
-"2222.SR",
-"Saudi Aramco",
-1685882645798.0,
-"Saudi Arabia"
-],
-[
 "META",
 "Meta Platforms (Facebook)",
 1684920860672.0,
 "United States"
+],
+[
+"2222.SR",
+"Saudi Aramco",
+1684593609933.0,
+"Saudi Arabia"
 ],
 [
 "TSM",
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-365936773258.0,
+366854391992.0,
 "Switzerland"
 ],
 [
@@ -234,16 +234,16 @@
 "United States"
 ],
 [
-"1398.HK",
-"ICBC",
-342819055638.0,
-"China"
-],
-[
 "MRK",
 "Merck",
 342644523008.0,
 "United States"
+],
+[
+"1398.HK",
+"ICBC",
+342136626713.0,
+"China"
 ],
 [
 "HD",
@@ -312,28 +312,28 @@
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-265455312819.0,
-"France"
-],
-[
 "HSBC",
 "HSBC",
 264637317120.0,
 "United Kingdom"
 ],
 [
-"SHEL",
-"Shell",
-258997485568.0,
-"United Kingdom"
+"OR.PA",
+"L'Oréal",
+263766508582.0,
+"France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-258815711038.0,
+259319295641.0,
 "Switzerland"
+],
+[
+"SHEL",
+"Shell",
+258997485568.0,
+"United Kingdom"
 ],
 [
 "AMGN",
@@ -446,26 +446,26 @@
 [
 "0941.HK",
 "China Mobile",
-216044204441.0,
+215905797830.0,
 "China"
 ],
 [
 "0857.HK",
 "PetroChina",
-214126155175.0,
+213892510357.0,
 "China"
-],
-[
-"SIE.DE",
-"Siemens",
-213243499151.0,
-"Germany"
 ],
 [
 "BABA",
 "Alibaba",
 212480540672.0,
 "China"
+],
+[
+"SIE.DE",
+"Siemens",
+211356736232.0,
+"Germany"
 ],
 [
 "SHOP",
@@ -500,7 +500,7 @@
 [
 "MC.PA",
 "LVMH",
-200417901001.0,
+198205955419.0,
 "France"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-195273243961.0,
+194136370903.0,
 "Spain"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-187906939378.0,
+188229988609.0,
 "India"
 ],
 [
@@ -554,7 +554,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-181978953654.0,
+182099389072.0,
 "Germany"
 ],
 [

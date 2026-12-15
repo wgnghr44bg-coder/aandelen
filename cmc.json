@@ -38,7 +38,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1687171541992.0,
+1685882645798.0,
 "Saudi Arabia"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-343501518027.0,
+342819055638.0,
 "China"
 ],
 [
@@ -446,13 +446,13 @@
 [
 "0941.HK",
 "China Mobile",
-216182594321.0,
+216044204441.0,
 "China"
 ],
 [
 "0857.HK",
 "PetroChina",
-214476622400.0,
+214126155175.0,
 "China"
 ],
 [
@@ -524,8 +524,14 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-187172754162.0,
+187906939378.0,
 "India"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186881216386.0,
+"United Arab Emirates"
 ],
 [
 "GEV",
@@ -544,12 +550,6 @@
 "Dell",
 186192936960.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-185447803412.0,
-"United Arab Emirates"
 ],
 [
 "ALV.DE",

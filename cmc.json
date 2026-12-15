@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-855285810235.0,
+863646857916.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-623137489576.0,
+617811528559.0,
 "South Korea"
 ],
 [
@@ -558,12 +558,6 @@
 "Germany"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-180079013023.0,
-"Australia"
-],
-[
 "BHP",
 "BHP Group",
 179707822080.0,
@@ -574,6 +568,12 @@
 "Amphenol",
 179638763520.0,
 "United States"
+],
+[
+"CBA.AX",
+"Commonwealth Bank",
+179582469216.0,
+"Australia"
 ],
 [
 "ABT",

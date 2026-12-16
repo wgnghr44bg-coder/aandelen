@@ -42,16 +42,16 @@
 "United States"
 ],
 [
-"2222.SR",
-"Saudi Aramco",
-1682509035108.0,
-"Saudi Arabia"
-],
-[
 "META",
 "Meta Platforms (Facebook)",
 1681290821632.0,
 "United States"
+],
+[
+"2222.SR",
+"Saudi Aramco",
+1678820192799.0,
+"Saudi Arabia"
 ],
 [
 "AVGO",
@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-838023902156.0,
+839657165362.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-613339340268.0,
+614534705430.0,
 "South Korea"
 ],
 [
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-448286290387.0,
+448916887763.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-423250536746.0,
+424744633887.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-383834544368.0,
+382996973485.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-368495404982.0,
+368152344687.0,
 "Switzerland"
 ],
 [
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-343525209660.0,
+343315240930.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-326490401313.0,
+327626407584.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-282119201046.0,
+282177413178.0,
 "China"
 ],
 [
@@ -314,13 +314,13 @@
 [
 "OR.PA",
 "L'Oréal",
-264307576649.0,
+264222375286.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-259497669949.0,
+259256083905.0,
 "Switzerland"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0941.HK",
 "China Mobile",
-215228625006.0,
+215378041344.0,
 "China"
 ],
 [
@@ -458,13 +458,13 @@
 [
 "0857.HK",
 "PetroChina",
-212855838738.0,
+212633071256.0,
 "China"
 ],
 [
 "SIE.DE",
 "Siemens",
-206966286448.0,
+206899569444.0,
 "Germany"
 ],
 [
@@ -494,13 +494,13 @@
 [
 "ITX.MC",
 "Inditex",
-195303219913.0,
+195240262578.0,
 "Spain"
 ],
 [
 "MC.PA",
 "LVMH",
-195302973404.0,
+195240016149.0,
 "France"
 ],
 [
@@ -516,6 +516,12 @@
 "United States"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+187821474425.0,
+"United Arab Emirates"
+],
+[
 "PEP",
 "Pepsico",
 187186118656.0,
@@ -526,12 +532,6 @@
 "GE Vernova",
 186904346624.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186652480230.0,
-"United Arab Emirates"
 ],
 [
 "DELL",
@@ -548,13 +548,13 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-183875672319.0,
+183655224569.0,
 "India"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-180948106265.0,
+180889776399.0,
 "Germany"
 ],
 [

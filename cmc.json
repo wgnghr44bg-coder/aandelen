@@ -314,20 +314,20 @@
 [
 "OR.PA",
 "L'Oréal",
-261344336701.0,
+261287207702.0,
 "France"
-],
-[
-"NESN.SW",
-"Nestlé",
-257393240200.0,
-"Switzerland"
 ],
 [
 "HSBC",
 "HSBC",
 257379516416.0,
 "United Kingdom"
+],
+[
+"NESN.SW",
+"Nestlé",
+257186564318.0,
+"Switzerland"
 ],
 [
 "SHEL",
@@ -468,16 +468,16 @@
 "China"
 ],
 [
+"SIE.DE",
+"Siemens",
+203353997489.0,
+"Germany"
+],
+[
 "MUFG",
 "Mitsubishi UFJ Financial",
 203262492672.0,
 "Japan"
-],
-[
-"SIE.DE",
-"Siemens",
-202821864120.0,
-"Germany"
 ],
 [
 "MCD",
@@ -500,7 +500,7 @@
 [
 "ITX.MC",
 "Inditex",
-193674502207.0,
+193340802159.0,
 "Spain"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "MC.PA",
 "LVMH",
-191048814805.0,
+190943700958.0,
 "France"
 ],
 [
@@ -554,7 +554,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-181368178698.0,
+181608559272.0,
 "Germany"
 ],
 [

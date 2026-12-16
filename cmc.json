@@ -50,7 +50,7 @@
 [
 "TSM",
 "TSMC",
-1727614156800.0,
+1729170112512.0,
 "Taiwan"
 ],
 [
@@ -74,13 +74,13 @@
 [
 "BRK-B",
 "Berkshire Hathaway",
-1185014480896.0,
+1185842855936.0,
 "United States"
 ],
 [
 "LLY",
 "Eli Lilly",
-1181671227392.0,
+1185679540224.0,
 "United States"
 ],
 [
@@ -104,13 +104,13 @@
 [
 "V",
 "Visa",
-780954894336.0,
+781066764288.0,
 "United States"
 ],
 [
 "JPM",
 "JPMorgan Chase",
-774774128640.0,
+775464615936.0,
 "United States"
 ],
 [
@@ -128,19 +128,19 @@
 [
 "JNJ",
 "Johnson & Johnson",
-610156871680.0,
+610253144064.0,
 "United States"
 ],
 [
 "XOM",
 "Exxon Mobil",
-598340337664.0,
+599237787648.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-559539027968.0,
+559852617728.0,
 "United States"
 ],
 [
@@ -152,7 +152,7 @@
 [
 "ABBV",
 "AbbVie",
-503134322688.0,
+502886825984.0,
 "United States"
 ],
 [
@@ -188,19 +188,19 @@
 [
 "KO",
 "Coca-Cola",
-400550133760.0,
+400679174144.0,
 "United States"
 ],
 [
 "PG",
 "Procter & Gamble",
-400443375616.0,
+400466542592.0,
 "United States"
 ],
 [
 "0700.HK",
 "Tencent",
-388419000000.0,
+387877020000.0,
 "China"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "CVX",
 "Chevron",
-375830970368.0,
+376221204480.0,
 "United States"
 ],
 [
@@ -240,21 +240,21 @@
 "China"
 ],
 [
-"GE",
-"General Electric",
-330765631488.0,
+"MRK",
+"Merck",
+331008540672.0,
 "United States"
 ],
 [
-"MRK",
-"Merck",
-330761994240.0,
+"GE",
+"General Electric",
+330879303680.0,
 "United States"
 ],
 [
 "HD",
 "Home Depot",
-327784464384.0,
+327834370048.0,
 "United States"
 ],
 [
@@ -266,7 +266,7 @@
 [
 "BAC",
 "Bank of America",
-308887846912.0,
+308991361024.0,
 "United States"
 ],
 [
@@ -290,19 +290,19 @@
 [
 "NVS",
 "Novartis",
-280215060480.0,
+280233967616.0,
 "Switzerland"
 ],
 [
 "PM",
 "Philip Morris International",
-275959971840.0,
+276053491712.0,
 "United States"
 ],
 [
 "AZN",
 "AstraZeneca",
-269225000960.0,
+269209501696.0,
 "United Kingdom"
 ],
 [
@@ -314,7 +314,7 @@
 [
 "TMO",
 "Thermo Fisher Scientific",
-258660827136.0,
+258786820096.0,
 "United States"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "ANET",
 "Arista Networks",
-257885683712.0,
+257873051648.0,
 "United States"
 ],
 [
@@ -338,13 +338,13 @@
 [
 "HSBC",
 "HSBC",
-253760716800.0,
+253590011904.0,
 "United Kingdom"
 ],
 [
 "IBM",
 "IBM",
-253056106496.0,
+253074997248.0,
 "United States"
 ],
 [
@@ -362,7 +362,7 @@
 [
 "SHEL",
 "Shell",
-250641825792.0,
+250683883520.0,
 "United Kingdom"
 ],
 [
@@ -374,7 +374,7 @@
 [
 "CAT",
 "Caterpillar",
-249155452928.0,
+249219514368.0,
 "United States"
 ],
 [
@@ -386,7 +386,7 @@
 [
 "RY",
 "Royal Bank Of Canada",
-243944718336.0,
+243930939392.0,
 "Canada"
 ],
 [
@@ -404,7 +404,7 @@
 [
 "TM",
 "Toyota",
-237720240128.0,
+237696761856.0,
 "Japan"
 ],
 [
@@ -416,7 +416,7 @@
 [
 "GS",
 "Goldman Sachs",
-228771151872.0,
+228711333888.0,
 "United States"
 ],
 [
@@ -428,7 +428,7 @@
 [
 "SAP",
 "SAP",
-222917246976.0,
+222957633536.0,
 "Germany"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "DIS",
 "Walt Disney",
-215604592640.0,
+215621664768.0,
 "United States"
 ],
 [
@@ -464,25 +464,25 @@
 [
 "BABA",
 "Alibaba",
-206418558976.0,
+206431010816.0,
 "China"
 ],
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-204274319360.0,
+204386729984.0,
 "Japan"
 ],
 [
 "GEV",
 "GE Vernova",
-203013931008.0,
+203025842176.0,
 "United States"
 ],
 [
 "DELL",
 "Dell",
-201201352704.0,
+201213837312.0,
 "United States"
 ],
 [
@@ -494,19 +494,19 @@
 [
 "VZ",
 "Verizon",
-198215417856.0,
+198236143616.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-196889247744.0,
+196913954816.0,
 "United States"
 ],
 [
 "AXP",
 "American Express",
-193816363008.0,
+193836466176.0,
 "United States"
 ],
 [
@@ -536,7 +536,7 @@
 [
 "WELL",
 "Welltower",
-185735331840.0,
+185720668160.0,
 "United States"
 ],
 [
@@ -564,21 +564,21 @@
 "India"
 ],
 [
-"ABT",
-"Abbott Laboratories",
-181334278144.0,
+"APH",
+"Amphenol",
+181762326528.0,
 "United States"
 ],
 [
-"APH",
-"Amphenol",
-181095612416.0,
+"ABT",
+"Abbott Laboratories",
+181490171904.0,
 "United States"
 ],
 [
 "BHP",
 "BHP Group",
-179911147520.0,
+179936575488.0,
 "Australia"
 ],
 [
@@ -590,13 +590,13 @@
 [
 "C",
 "Citigroup",
-174541307904.0,
+174557855744.0,
 "United States"
 ],
 [
 "NVO",
 "Novo Nordisk",
-174337327104.0,
+174400733184.0,
 "Denmark"
 ]
 ]

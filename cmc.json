@@ -48,16 +48,16 @@
 "United States"
 ],
 [
+"2222.SR",
+"Saudi Aramco",
+1671083584106.0,
+"Saudi Arabia"
+],
+[
 "AVGO",
 "Broadcom",
 1670531907584.0,
 "United States"
-],
-[
-"2222.SR",
-"Saudi Aramco",
-1668504761118.0,
-"Saudi Arabia"
 ],
 [
 "TSM",
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-367602834176.0,
+366503888480.0,
 "Switzerland"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "NESN.SW",
 "Nestlé",
-256772609000.0,
+256920438250.0,
 "Switzerland"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "SIE.DE",
 "Siemens",
-204888058565.0,
+203861770319.0,
 "Germany"
 ],
 [
@@ -500,13 +500,13 @@
 [
 "ITX.MC",
 "Inditex",
-193232307315.0,
+193633898368.0,
 "Spain"
 ],
 [
 "MC.PA",
 "LVMH",
-191708426369.0,
+191787477231.0,
 "France"
 ],
 [
@@ -548,13 +548,13 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-183581665493.0,
+182389864816.0,
 "India"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-181291578677.0,
+181090686339.0,
 "Germany"
 ],
 [

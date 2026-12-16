@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-834388950259.0,
+811548939869.0,
 "South Korea"
 ],
 [
@@ -126,16 +126,16 @@
 "United States"
 ],
 [
-"000660.KS",
-"SK Hynix",
-607808220610.0,
-"South Korea"
-],
-[
 "XOM",
 "Exxon Mobil",
 598136389632.0,
 "United States"
+],
+[
+"000660.KS",
+"SK Hynix",
+581496179680.0,
+"South Korea"
 ],
 [
 "MA",
@@ -576,12 +576,6 @@
 "Denmark"
 ],
 [
-"CBA.AX",
-"Commonwealth Bank",
-174080435150.0,
-"Australia"
-],
-[
 "APH",
 "Amphenol",
 173811302400.0,
@@ -597,6 +591,12 @@
 "KLAC",
 "KLA",
 172916146176.0,
+"United States"
+],
+[
+"C",
+"Citigroup",
+172621283328.0,
 "United States"
 ]
 ]

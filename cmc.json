@@ -44,7 +44,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1683002402170.0,
+1682509035108.0,
 "Saudi Arabia"
 ],
 [
@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-835360862398.0,
+833207736159.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+615947050404.0,
+"South Korea"
+],
+[
 "JNJ",
 "Johnson & Johnson",
 615477018624.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-612807505883.0,
-"South Korea"
 ],
 [
 "XOM",
@@ -162,16 +162,16 @@
 "United States"
 ],
 [
-"601939.SS",
-"China Construction Bank",
-451972170008.0,
-"China"
-],
-[
 "COST",
 "Costco",
 449042284544.0,
 "United States"
+],
+[
+"601939.SS",
+"China Construction Bank",
+447506643510.0,
+"China"
 ],
 [
 "PLTR",
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-424198174744.0,
+426099642828.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-385504957670.0,
+381748493855.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-369200492228.0,
+368495404982.0,
 "Switzerland"
 ],
 [
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-341206655158.0,
+341932721055.0,
 "China"
 ],
 [
@@ -252,16 +252,16 @@
 "United States"
 ],
 [
-"601988.SS",
-"Bank of China",
-329874159271.0,
-"China"
-],
-[
 "HD",
 "Home Depot",
 329630515200.0,
 "United States"
+],
+[
+"601988.SS",
+"Bank of China",
+327450672829.0,
+"China"
 ],
 [
 "BAC",
@@ -276,12 +276,6 @@
 "United States"
 ],
 [
-"600519.SS",
-"Kweichow Moutai",
-283537936770.0,
-"China"
-],
-[
 "NVS",
 "Novartis",
 282254802944.0,
@@ -292,6 +286,12 @@
 "Philip Morris International",
 281337331712.0,
 "United States"
+],
+[
+"600519.SS",
+"Kweichow Moutai",
+280917699545.0,
+"China"
 ],
 [
 "AZN",
@@ -314,13 +314,13 @@
 [
 "OR.PA",
 "L'Oréal",
-264791339221.0,
+264307576649.0,
 "France"
 ],
 [
 "NESN.SW",
 "Nestlé",
-259994198521.0,
+259497669949.0,
 "Switzerland"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0941.HK",
 "China Mobile",
-215616332432.0,
+215367041164.0,
 "China"
 ],
 [
@@ -458,13 +458,13 @@
 [
 "0857.HK",
 "PetroChina",
-212127810418.0,
+211921245210.0,
 "China"
 ],
 [
 "SIE.DE",
 "Siemens",
-207345097167.0,
+206966286448.0,
 "Germany"
 ],
 [
@@ -494,13 +494,13 @@
 [
 "ITX.MC",
 "Inditex",
-195660683703.0,
+195303219913.0,
 "Spain"
 ],
 [
 "MC.PA",
 "LVMH",
-195660436743.0,
+195302973404.0,
 "France"
 ],
 [
@@ -554,7 +554,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-181279295868.0,
+180948106265.0,
 "Germany"
 ],
 [

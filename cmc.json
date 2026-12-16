@@ -48,16 +48,16 @@
 "United States"
 ],
 [
+"2222.SR",
+"Saudi Aramco",
+1671083584106.0,
+"Saudi Arabia"
+],
+[
 "AVGO",
 "Broadcom",
 1670531907584.0,
 "United States"
-],
-[
-"2222.SR",
-"Saudi Aramco",
-1669794172612.0,
-"Saudi Arabia"
 ],
 [
 "TSM",
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-367279440178.0,
+366730686564.0,
 "Switzerland"
 ],
 [
@@ -314,25 +314,25 @@
 [
 "OR.PA",
 "L'Oréal",
-261230078703.0,
+261344336701.0,
 "France"
 ],
 [
 "HSBC",
 "HSBC",
-257399128064.0,
+257379516416.0,
 "United Kingdom"
 ],
 [
 "NESN.SW",
 "Nestlé",
-256832262807.0,
+256714162303.0,
 "Switzerland"
 ],
 [
 "SHEL",
 "Shell",
-252156444672.0,
+252058025984.0,
 "United Kingdom"
 ],
 [
@@ -468,16 +468,16 @@
 "China"
 ],
 [
-"SIE.DE",
-"Siemens",
-203517732184.0,
-"Germany"
-],
-[
 "MUFG",
 "Mitsubishi UFJ Financial",
 203262492672.0,
 "Japan"
+],
+[
+"SIE.DE",
+"Siemens",
+202740005548.0,
+"Germany"
 ],
 [
 "MCD",
@@ -500,20 +500,20 @@
 [
 "ITX.MC",
 "Inditex",
-194008184703.0,
+193807978716.0,
 "Spain"
+],
+[
+"MC.PA",
+"LVMH",
+191679515443.0,
+"France"
 ],
 [
 "GILD",
 "Gilead Sciences",
 191545475072.0,
 "United States"
-],
-[
-"MC.PA",
-"LVMH",
-190891152809.0,
-"France"
 ],
 [
 "IHC.AE",
@@ -554,7 +554,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-181288057690.0,
+181247988411.0,
 "Germany"
 ],
 [
@@ -572,7 +572,7 @@
 [
 "NVO",
 "Novo Nordisk",
-175677227008.0,
+175633563648.0,
 "Denmark"
 ],
 [
@@ -582,16 +582,16 @@
 "United States"
 ],
 [
-"TTE",
-"TotalEnergies",
-172956893184.0,
-"France"
-],
-[
 "KLAC",
 "KLA",
 172916146176.0,
 "United States"
+],
+[
+"TTE",
+"TotalEnergies",
+172751503360.0,
+"France"
 ],
 [
 "C",

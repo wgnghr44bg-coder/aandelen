@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-835615769523.0,
+840913681168.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+622727176171.0,
+"South Korea"
+],
+[
 "JNJ",
 "Johnson & Johnson",
 615477018624.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-615425498450.0,
-"South Korea"
 ],
 [
 "XOM",
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-448286290387.0,
+447116839602.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-382270016249.0,
+381226971461.0,
 "China"
 ],
 [
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-342160224208.0,
+342615230514.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-327450672829.0,
+326490401313.0,
 "China"
 ],
 [
@@ -282,16 +282,16 @@
 "Switzerland"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+282208614930.0,
+"China"
+],
+[
 "PM",
 "Philip Morris International",
 281337331712.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-281087230455.0,
-"China"
 ],
 [
 "AZN",
@@ -446,7 +446,7 @@
 [
 "0941.HK",
 "China Mobile",
-215643856746.0,
+215367041164.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0857.HK",
 "PetroChina",
-211921245210.0,
+212388550340.0,
 "China"
 ],
 [
@@ -542,7 +542,7 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-184670118521.0,
+185126222844.0,
 "India"
 ],
 [

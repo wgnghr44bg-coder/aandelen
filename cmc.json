@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-835615769523.0,
+838505548535.0,
 "South Korea"
 ],
 [
@@ -120,16 +120,16 @@
 "United States"
 ],
 [
-"000660.KS",
-"SK Hynix",
-615947050404.0,
-"South Korea"
-],
-[
 "JNJ",
 "Johnson & Johnson",
 615477018624.0,
 "United States"
+],
+[
+"000660.KS",
+"SK Hynix",
+614382444176.0,
+"South Korea"
 ],
 [
 "XOM",
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-423989193879.0,
+423356059194.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-383313021974.0,
+384356066762.0,
 "China"
 ],
 [
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-343752712813.0,
+343525209660.0,
 "China"
 ],
 [
@@ -278,7 +278,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-282581172778.0,
+282709688146.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0941.HK",
 "China Mobile",
-215228625006.0,
+215505440589.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0857.HK",
 "PetroChina",
-212972669204.0,
+212855838738.0,
 "China"
 ],
 [
@@ -522,16 +522,16 @@
 "United States"
 ],
 [
-"IHC.AE",
-"International Holding Company",
-186951124198.0,
-"United Arab Emirates"
-],
-[
 "GEV",
 "GE Vernova",
 186904346624.0,
 "United States"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186652480230.0,
+"United Arab Emirates"
 ],
 [
 "DELL",
@@ -540,16 +540,16 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-185905974390.0,
-"India"
-],
-[
 "WELL",
 "Welltower",
 184414846976.0,
 "United States"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+184375872009.0,
+"India"
 ],
 [
 "ALV.DE",

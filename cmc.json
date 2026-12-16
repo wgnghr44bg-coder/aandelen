@@ -48,12 +48,6 @@
 "United States"
 ],
 [
-"2222.SR",
-"Saudi Aramco",
-1671083584106.0,
-"Saudi Arabia"
-],
-[
 "AVGO",
 "Broadcom",
 1670531907584.0,
@@ -224,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-367053361328.0,
+367786029455.0,
 "Switzerland"
 ],
 [
@@ -320,20 +314,20 @@
 [
 "OR.PA",
 "L'Oréal",
-261672698952.0,
+262188368971.0,
 "France"
+],
+[
+"NESN.SW",
+"Nestlé",
+257600415137.0,
+"Switzerland"
 ],
 [
 "HSBC",
 "HSBC",
 257399128064.0,
 "United Kingdom"
-],
-[
-"NESN.SW",
-"Nestlé",
-257097814518.0,
-"Switzerland"
 ],
 [
 "SHEL",
@@ -476,7 +470,7 @@
 [
 "SIE.DE",
 "Siemens",
-203574399049.0,
+203533351040.0,
 "Germany"
 ],
 [
@@ -506,14 +500,8 @@
 [
 "ITX.MC",
 "Inditex",
-193767762052.0,
+193633898368.0,
 "Spain"
-],
-[
-"MC.PA",
-"LVMH",
-191919263872.0,
-"France"
 ],
 [
 "GILD",
@@ -522,16 +510,22 @@
 "United States"
 ],
 [
-"PEP",
-"Pepsico",
-187186118656.0,
-"United States"
+"MC.PA",
+"LVMH",
+191418502800.0,
+"France"
 ],
 [
 "IHC.AE",
 "International Holding Company",
-187164547169.0,
+188120077723.0,
 "United Arab Emirates"
+],
+[
+"PEP",
+"Pepsico",
+187186118656.0,
+"United States"
 ],
 [
 "GEV",
@@ -554,13 +548,13 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-182389864816.0,
+182448716637.0,
 "India"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-181050500831.0,
+181291578677.0,
 "Germany"
 ],
 [

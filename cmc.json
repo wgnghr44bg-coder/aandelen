@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-839657165362.0,
+835595100802.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-614534705430.0,
+611561730565.0,
 "South Korea"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-424744633887.0,
+425188375119.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-382996973485.0,
+383397099903.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "RO.SW",
 "Roche",
-367786029455.0,
+366913629510.0,
 "Switzerland"
 ],
 [
@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-343315240930.0,
+343214447675.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-327626407584.0,
+327968687001.0,
 "China"
 ],
 [
@@ -276,16 +276,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+282472210906.0,
+"China"
+],
+[
 "NVS",
 "Novartis",
 282254802944.0,
 "Switzerland"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-282177413178.0,
-"China"
 ],
 [
 "PM",
@@ -314,20 +314,20 @@
 [
 "OR.PA",
 "L'Oréal",
-261558109526.0,
+261287207702.0,
 "France"
-],
-[
-"NESN.SW",
-"Nestlé",
-257541302268.0,
-"Switzerland"
 ],
 [
 "HSBC",
 "HSBC",
 257399128064.0,
 "United Kingdom"
+],
+[
+"NESN.SW",
+"Nestlé",
+257186564318.0,
+"Switzerland"
 ],
 [
 "SHEL",
@@ -446,7 +446,7 @@
 [
 "0941.HK",
 "China Mobile",
-215101194889.0,
+215038043747.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0857.HK",
 "PetroChina",
-212399398390.0,
+212337040463.0,
 "China"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "SIE.DE",
 "Siemens",
-203081787732.0,
+202412536159.0,
 "Germany"
 ],
 [
@@ -500,7 +500,7 @@
 [
 "ITX.MC",
 "Inditex",
-193433094041.0,
+193474278668.0,
 "Spain"
 ],
 [
@@ -512,20 +512,20 @@
 [
 "MC.PA",
 "LVMH",
-190443348546.0,
+190654633488.0,
 "France"
+],
+[
+"IHC.AE",
+"International Holding Company",
+188190047295.0,
+"United Arab Emirates"
 ],
 [
 "PEP",
 "Pepsico",
 187186118656.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186985385191.0,
-"United Arab Emirates"
 ],
 [
 "GEV",
@@ -548,13 +548,13 @@
 [
 "RELIANCE.NS",
 "Reliance Industries",
-182448716637.0,
+182235718129.0,
 "India"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-181010315322.0,
+180727157983.0,
 "Germany"
 ],
 [

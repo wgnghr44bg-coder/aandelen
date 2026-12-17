@@ -62,7 +62,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1680109464564.0,
+1681399015787.0,
 "Saudi Arabia"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "RO.SW",
 "Roche",
-365928438441.0,
+365380922792.0,
 "Switzerland"
 ],
 [
@@ -318,22 +318,16 @@
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-258769393937.0,
-"France"
-],
-[
 "ANET",
 "Arista Networks",
 257873051648.0,
 "United States"
 ],
 [
-"NESN.SW",
-"Nestlé",
-254355546244.0,
-"Switzerland"
+"OR.PA",
+"L'Oréal",
+256206480710.0,
+"France"
 ],
 [
 "HSBC",
@@ -346,6 +340,12 @@
 "IBM",
 253074997248.0,
 "United States"
+],
+[
+"NESN.SW",
+"Nestlé",
+252558509736.0,
+"Switzerland"
 ],
 [
 "AMGN",
@@ -450,16 +450,22 @@
 "United States"
 ],
 [
-"0857.HK",
-"PetroChina",
-214402776251.0,
+"0941.HK",
+"China Mobile",
+214149504296.0,
 "China"
 ],
 [
-"0941.HK",
-"China Mobile",
-214011086671.0,
+"0857.HK",
+"PetroChina",
+214052238761.0,
 "China"
+],
+[
+"SIE.DE",
+"Siemens",
+207498514212.0,
+"Germany"
 ],
 [
 "BABA",
@@ -484,12 +490,6 @@
 "Dell",
 201213837312.0,
 "United States"
-],
-[
-"SIE.DE",
-"Siemens",
-200398279275.0,
-"Germany"
 ],
 [
 "VZ",
@@ -524,14 +524,8 @@
 [
 "MC.PA",
 "LVMH",
-187418210945.0,
+189199664758.0,
 "France"
-],
-[
-"IHC.AE",
-"International Holding Company",
-186935845139.0,
-"United Arab Emirates"
 ],
 [
 "WELL",
@@ -546,6 +540,12 @@
 "United States"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+185442747334.0,
+"United Arab Emirates"
+],
+[
 "KLAC",
 "KLA",
 183600447488.0,
@@ -558,10 +558,22 @@
 "United Kingdom"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+181924794298.0,
+"Germany"
+],
+[
 "APH",
 "Amphenol",
 181762326528.0,
 "United States"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+181694846248.0,
+"India"
 ],
 [
 "ABT",
@@ -570,22 +582,10 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-181372022073.0,
-"India"
-],
-[
 "BHP",
 "BHP Group",
 179936575488.0,
 "Australia"
-],
-[
-"ALV.DE",
-"Allianz SE",
-179768051701.0,
-"Germany"
 ],
 [
 "C",

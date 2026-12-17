@@ -44,7 +44,7 @@
 [
 "TSM",
 "TSMC",
-1852141338624.0,
+1851933982720.0,
 "Taiwan"
 ],
 [
@@ -74,13 +74,13 @@
 [
 "BRK-B",
 "Berkshire Hathaway",
-1204857339904.0,
+1203795132416.0,
 "United States"
 ],
 [
 "LLY",
 "Eli Lilly",
-1180905242624.0,
+1180237168640.0,
 "United States"
 ],
 [
@@ -110,13 +110,13 @@
 [
 "JPM",
 "JPMorgan Chase",
-798993219584.0,
+799072911360.0,
 "United States"
 ],
 [
 "V",
 "Visa",
-790215786496.0,
+789791703040.0,
 "United States"
 ],
 [
@@ -128,19 +128,19 @@
 [
 "XOM",
 "Exxon Mobil",
-612332077056.0,
+612413669376.0,
 "United States"
 ],
 [
 "JNJ",
 "Johnson & Johnson",
-609073561600.0,
+608856899584.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-562962759680.0,
+562579439616.0,
 "United States"
 ],
 [
@@ -152,7 +152,7 @@
 [
 "ABBV",
 "AbbVie",
-504018141184.0,
+503558537216.0,
 "United States"
 ],
 [
@@ -188,25 +188,25 @@
 [
 "KO",
 "Coca-Cola",
-399259533312.0,
+399173517312.0,
 "United States"
 ],
 [
 "PG",
 "Procter & Gamble",
-398438498304.0,
+398426898432.0,
 "United States"
 ],
 [
 "0700.HK",
 "Tencent",
-393477480000.0,
+394109790000.0,
 "China"
 ],
 [
 "CVX",
 "Chevron",
-383909167104.0,
+383889637376.0,
 "United States"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "ORCL",
 "Oracle",
-376984797184.0,
+376765054976.0,
 "United States"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "GE",
 "General Electric",
-342969516032.0,
+342917840896.0,
 "United States"
 ],
 [
@@ -248,13 +248,13 @@
 [
 "MRK",
 "Merck",
-340031307776.0,
+339932741632.0,
 "United States"
 ],
 [
 "HD",
 "Home Depot",
-329405988864.0,
+329400975360.0,
 "United States"
 ],
 [
@@ -266,13 +266,13 @@
 [
 "BAC",
 "Bank of America",
-318375657472.0,
+318168662016.0,
 "United States"
 ],
 [
 "UNH",
 "UnitedHealth",
-312797003776.0,
+312855265280.0,
 "United States"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "NVS",
 "Novartis",
-282708082688.0,
+282726957056.0,
 "Switzerland"
 ],
 [
@@ -302,13 +302,13 @@
 [
 "ANET",
 "Arista Networks",
-277582151680.0,
+277531590656.0,
 "United States"
 ],
 [
 "AZN",
 "AstraZeneca",
-272481959936.0,
+272497459200.0,
 "United Kingdom"
 ],
 [
@@ -320,19 +320,19 @@
 [
 "RTX",
 "RTX",
-265313501184.0,
+265286500352.0,
 "United States"
 ],
 [
 "TMO",
 "Thermo Fisher Scientific",
-263851753472.0,
+263825817600.0,
 "United States"
 ],
 [
 "MS",
 "Morgan Stanley",
-262247497728.0,
+262278758400.0,
 "United States"
 ],
 [
@@ -344,13 +344,13 @@
 [
 "SHEL",
 "Shell",
-258871459840.0,
+258885468160.0,
 "United Kingdom"
 ],
 [
 "HSBC",
 "HSBC",
-258489057280.0,
+258506129408.0,
 "United Kingdom"
 ],
 [
@@ -362,7 +362,7 @@
 [
 "IBM",
 "IBM",
-255910363136.0,
+255957630976.0,
 "United States"
 ],
 [
@@ -404,7 +404,7 @@
 [
 "RY",
 "Royal Bank Of Canada",
-245802156032.0,
+245829681152.0,
 "Canada"
 ],
 [
@@ -416,7 +416,7 @@
 [
 "GS",
 "Goldman Sachs",
-234941513728.0,
+234932862976.0,
 "United States"
 ],
 [
@@ -428,7 +428,7 @@
 [
 "SAP",
 "SAP",
-226275983360.0,
+226258665472.0,
 "Germany"
 ],
 [
@@ -440,13 +440,13 @@
 [
 "DELL",
 "Dell",
-218011795456.0,
+218086621184.0,
 "United States"
 ],
 [
 "DIS",
 "Walt Disney",
-215877877760.0,
+215843717120.0,
 "United States"
 ],
 [
@@ -470,13 +470,13 @@
 [
 "GEV",
 "GE Vernova",
-213110030336.0,
+213117976576.0,
 "United States"
 ],
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-210288984064.0,
+210232786944.0,
 "Japan"
 ],
 [
@@ -488,7 +488,7 @@
 [
 "BABA",
 "Alibaba",
-208049192960.0,
+208074096640.0,
 "China"
 ],
 [
@@ -500,19 +500,19 @@
 [
 "VZ",
 "Verizon",
-200909389824.0,
+200888680448.0,
 "United States"
 ],
 [
 "AXP",
 "American Express",
-199938506752.0,
+199904952320.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-197404475392.0,
+197393874944.0,
 "United States"
 ],
 [
@@ -536,7 +536,7 @@
 [
 "APH",
 "Amphenol",
-191318376448.0,
+191120834560.0,
 "United States"
 ],
 [
@@ -548,13 +548,13 @@
 [
 "BHP",
 "BHP Group",
-187256012800.0,
+187205189632.0,
 "Australia"
 ],
 [
 "WELL",
 "Welltower",
-186652344320.0,
+186667024384.0,
 "United States"
 ],
 [
@@ -590,13 +590,13 @@
 [
 "ABT",
 "Abbott Laboratories",
-179602341888.0,
+179585024000.0,
 "United States"
 ],
 [
 "C",
 "Citigroup",
-179192446976.0,
+179208978432.0,
 "United States"
 ]
 ]

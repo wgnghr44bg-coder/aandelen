@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-343115319323.0,
+342432753580.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0941.HK",
 "China Mobile",
-214149504296.0,
+214011086671.0,
 "China"
 ],
 [
@@ -522,16 +522,16 @@
 "Spain"
 ],
 [
-"IHC.AE",
-"International Holding Company",
-187533084260.0,
-"United Arab Emirates"
-],
-[
 "MC.PA",
 "LVMH",
 187418210945.0,
 "France"
+],
+[
+"IHC.AE",
+"International Holding Company",
+186935845139.0,
+"United Arab Emirates"
 ],
 [
 "WELL",
@@ -558,12 +558,6 @@
 "United Kingdom"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-182105669970.0,
-"India"
-],
-[
 "APH",
 "Amphenol",
 181762326528.0,
@@ -574,6 +568,12 @@
 "Abbott Laboratories",
 181490171904.0,
 "United States"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+181372022073.0,
+"India"
 ],
 [
 "BHP",

@@ -224,7 +224,7 @@
 [
 "RO.SW",
 "Roche",
-366293448874.0,
+365198417575.0,
 "Switzerland"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "OR.PA",
 "L'Oréal",
-255437601493.0,
+254497866060.0,
 "France"
 ],
 [
@@ -356,7 +356,7 @@
 [
 "NESN.SW",
 "Nestlé",
-251556870218.0,
+251114962152.0,
 "Switzerland"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "SIE.DE",
 "Siemens",
-206845621257.0,
+207355687863.0,
 "Germany"
 ],
 [
@@ -512,7 +512,7 @@
 [
 "ITX.MC",
 "Inditex",
-193074697734.0,
+192675490829.0,
 "Spain"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "MC.PA",
 "LVMH",
-187863574398.0,
+188544724679.0,
 "France"
 ],
 [
@@ -542,7 +542,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-185144127773.0,
+185024679949.0,
 "United Arab Emirates"
 ],
 [
@@ -558,18 +558,6 @@
 "United Kingdom"
 ],
 [
-"ALV.DE",
-"Allianz SE",
-182004684670.0,
-"Germany"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-182002969725.0,
-"India"
-],
-[
 "APH",
 "Amphenol",
 181762326528.0,
@@ -580,6 +568,18 @@
 "Abbott Laboratories",
 181490171904.0,
 "United States"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+181445389136.0,
+"India"
+],
+[
+"ALV.DE",
+"Allianz SE",
+181245813620.0,
+"Germany"
 ],
 [
 "BHP",

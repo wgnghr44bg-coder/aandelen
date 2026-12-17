@@ -62,7 +62,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1676241369810.0,
+1676688192132.0,
 "Saudi Arabia"
 ],
 [
@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-866108623720.0,
+866610823898.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-641338176542.0,
+641710046926.0,
 "South Korea"
 ],
 [
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-445008607433.0,
+445512984646.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-427424073272.0,
+427908519999.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-381611996397.0,
+382044519256.0,
 "China"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "RO.SW",
 "Roche",
-366110981187.0,
+367855197535.0,
 "Switzerland"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-342432753580.0,
+342370241203.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-324453825060.0,
+324821564276.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-281549081618.0,
+281868192168.0,
 "China"
 ],
 [
@@ -326,7 +326,7 @@
 [
 "OR.PA",
 "L'Oréal",
-254326992347.0,
+254412130018.0,
 "France"
 ],
 [
@@ -348,16 +348,16 @@
 "United States"
 ],
 [
+"NESN.SW",
+"Nestlé",
+252340937225.0,
+"Switzerland"
+],
+[
 "MS",
 "Morgan Stanley",
 252212756480.0,
 "United States"
-],
-[
-"NESN.SW",
-"Nestlé",
-251085520379.0,
-"Switzerland"
 ],
 [
 "SHEL",
@@ -452,19 +452,19 @@
 [
 "0941.HK",
 "China Mobile",
-214149504296.0,
+214110410505.0,
 "China"
 ],
 [
 "0857.HK",
 "PetroChina",
-214052238761.0,
+214013162726.0,
 "China"
 ],
 [
 "SIE.DE",
 "Siemens",
-207824951940.0,
+207578144513.0,
 "Germany"
 ],
 [
@@ -506,7 +506,7 @@
 [
 "ITX.MC",
 "Inditex",
-194072662505.0,
+194396320164.0,
 "Spain"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "MC.PA",
 "LVMH",
-187837381694.0,
+188568565318.0,
 "France"
 ],
 [
@@ -542,7 +542,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-185024679949.0,
+185134044743.0,
 "United Arab Emirates"
 ],
 [
@@ -552,16 +552,16 @@
 "United States"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+182803741636.0,
+"India"
+],
+[
 "ARM",
 "Arm Holdings",
 182745300992.0,
 "United Kingdom"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-182531194392.0,
-"India"
 ],
 [
 "APH",
@@ -570,16 +570,16 @@
 "United States"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+181592580032.0,
+"Germany"
+],
+[
 "ABT",
 "Abbott Laboratories",
 181490171904.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-181445522053.0,
-"Germany"
 ],
 [
 "BHP",

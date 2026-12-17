@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-860324446367.0,
+865632072561.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-638249831905.0,
+639556127134.0,
 "South Korea"
 ],
 [
@@ -170,7 +170,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-444302044110.0,
+443522587327.0,
 "China"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-427177617843.0,
+426861111828.0,
 "China"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-380631735168.0,
+381153117474.0,
 "China"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-343512056532.0,
+343284562089.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-324506999838.0,
+324026937568.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-280634221458.0,
+280682629950.0,
 "China"
 ],
 [
@@ -452,13 +452,13 @@
 [
 "0857.HK",
 "PetroChina",
-214483202467.0,
+214950472972.0,
 "China"
 ],
 [
 "0941.HK",
 "China Mobile",
-213974753392.0,
+213836325802.0,
 "China"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-188205428865.0,
+187847056103.0,
 "United Arab Emirates"
 ],
 [
@@ -564,16 +564,16 @@
 "United States"
 ],
 [
+"RELIANCE.NS",
+"Reliance Industries",
+181677255764.0,
+"India"
+],
+[
 "ABT",
 "Abbott Laboratories",
 181490171904.0,
 "United States"
-],
-[
-"RELIANCE.NS",
-"Reliance Industries",
-180604424063.0,
-"India"
 ],
 [
 "BHP",

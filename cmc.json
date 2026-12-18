@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-643411117233.0,
+644986832740.0,
 "South Korea"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "688825.SS",
 "CXMT",
-437710139751.0,
+439294133019.0,
 "China"
 ],
 [
@@ -212,7 +212,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-383593103343.0,
+383071238971.0,
 "China"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-349644059543.0,
+349416571789.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-326728963202.0,
+326248457070.0,
 "China"
 ],
 [
@@ -290,7 +290,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-280796748013.0,
+280737114747.0,
 "China"
 ],
 [
@@ -438,21 +438,15 @@
 "United Kingdom"
 ],
 [
-"0857.HK",
-"PetroChina",
-218448696210.0,
-"China"
-],
-[
 "DELL",
 "Dell",
 218086621184.0,
 "United States"
 ],
 [
-"0941.HK",
-"China Mobile",
-216044480607.0,
+"0857.HK",
+"PetroChina",
+217397326653.0,
 "China"
 ],
 [
@@ -460,6 +454,12 @@
 "Walt Disney",
 215843717120.0,
 "United States"
+],
+[
+"0941.HK",
+"China Mobile",
+215629260240.0,
+"China"
 ],
 [
 "SHOP",
@@ -566,13 +566,13 @@
 [
 "IHC.AE",
 "International Holding Company",
-185149175709.0,
+185154211901.0,
 "United Arab Emirates"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-182609398744.0,
+182389203252.0,
 "India"
 ],
 [

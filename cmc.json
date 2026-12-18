@@ -230,13 +230,13 @@
 [
 "RO.SW",
 "Roche",
-374194703626.0,
+374378889672.0,
 "Switzerland"
 ],
 [
 "1398.HK",
 "ICBC",
-348263572964.0,
+347581140193.0,
 "China"
 ],
 [
@@ -360,12 +360,6 @@
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-256146988464.0,
-"France"
-],
-[
 "IBM",
 "IBM",
 255957630976.0,
@@ -378,9 +372,15 @@
 "United States"
 ],
 [
+"OR.PA",
+"L'Oréal",
+255144627638.0,
+"France"
+],
+[
 "NESN.SW",
 "Nestlé",
-251175938492.0,
+250967858245.0,
 "Switzerland"
 ],
 [
@@ -446,7 +446,13 @@
 [
 "0857.HK",
 "PetroChina",
-216102673469.0,
+217504431338.0,
+"China"
+],
+[
+"0941.HK",
+"China Mobile",
+215896427789.0,
 "China"
 ],
 [
@@ -454,12 +460,6 @@
 "Walt Disney",
 215843717120.0,
 "United States"
-],
-[
-"0941.HK",
-"China Mobile",
-215481225974.0,
-"China"
 ],
 [
 "SHOP",
@@ -482,7 +482,7 @@
 [
 "SIE.DE",
 "Siemens",
-209007928205.0,
+208843789068.0,
 "Germany"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "ITX.MC",
 "Inditex",
-194842815725.0,
+194106793876.0,
 "Spain"
 ],
 [
@@ -534,16 +534,16 @@
 "United States"
 ],
 [
-"MC.PA",
-"LVMH",
-191251445079.0,
-"France"
-],
-[
 "APH",
 "Amphenol",
 191120834560.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+190302964402.0,
+"France"
 ],
 [
 "BHP",
@@ -566,19 +566,19 @@
 [
 "IHC.AE",
 "International Holding Company",
-185034757571.0,
+184975030406.0,
 "United Arab Emirates"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-183736923873.0,
+184015517812.0,
 "India"
 ],
 [
 "ALV.DE",
 "Allianz SE",
-182357841866.0,
+183000514860.0,
 "Germany"
 ],
 [

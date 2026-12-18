@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-854132975552.0,
+863833592855.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-636057828185.0,
+643411117233.0,
 "South Korea"
 ],
 [
@@ -176,13 +176,13 @@
 [
 "601939.SS",
 "China Construction Bank",
-448613846798.0,
+450564329547.0,
 "China"
 ],
 [
 "688825.SS",
 "CXMT",
-437710139751.0,
+434225354561.0,
 "China"
 ],
 [
@@ -204,6 +204,12 @@
 "China"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+384636910269.0,
+"China"
+],
+[
 "CVX",
 "Chevron",
 383889637376.0,
@@ -214,12 +220,6 @@
 "Palo Alto Networks",
 382577770496.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-382549335509.0,
-"China"
 ],
 [
 "ORCL",
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-348961596281.0,
+348506620774.0,
 "China"
 ],
 [
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-326248457070.0,
+327209430243.0,
 "China"
 ],
 [
@@ -282,16 +282,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+283002025666.0,
+"China"
+],
+[
 "NVS",
 "Novartis",
 282726957056.0,
 "Switzerland"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-281182634466.0,
-"China"
 ],
 [
 "PM",
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-216462796386.0,
+216112328712.0,
 "China"
 ],
 [
@@ -566,13 +566,13 @@
 [
 "IHC.AE",
 "International Holding Company",
-185452847727.0,
+185213939067.0,
 "United Arab Emirates"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-184385578682.0,
+184561732801.0,
 "India"
 ],
 [

@@ -98,7 +98,7 @@
 [
 "005930.KS",
 "Samsung",
-859468335063.0,
+854132975552.0,
 "South Korea"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-640259736204.0,
+636057828185.0,
 "South Korea"
 ],
 [
@@ -176,13 +176,13 @@
 [
 "601939.SS",
 "China Construction Bank",
-449394063352.0,
+448613846798.0,
 "China"
 ],
 [
 "688825.SS",
 "CXMT",
-437498940648.0,
+437710139751.0,
 "China"
 ],
 [
@@ -210,16 +210,16 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-383593103343.0,
-"China"
-],
-[
 "PANW",
 "Palo Alto Networks",
 382577770496.0,
 "United States"
+],
+[
+"601288.SS",
+"Agricultural Bank of China",
+382549335509.0,
+"China"
 ],
 [
 "ORCL",
@@ -260,7 +260,7 @@
 [
 "601988.SS",
 "Bank of China",
-327209430243.0,
+326248457070.0,
 "China"
 ],
 [
@@ -290,7 +290,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-280683032398.0,
+281182634466.0,
 "China"
 ],
 [
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-216345973828.0,
+216462796386.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0941.HK",
 "China Mobile",
-215075649818.0,
+215490853452.0,
 "China"
 ],
 [
@@ -566,13 +566,13 @@
 [
 "IHC.AE",
 "International Holding Company",
-185154211901.0,
+185452847727.0,
 "United Arab Emirates"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-184488345678.0,
+184385578682.0,
 "India"
 ],
 [

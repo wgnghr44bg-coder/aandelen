@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-348263572964.0,
+348036095374.0,
 "China"
 ],
 [
@@ -446,7 +446,13 @@
 [
 "0857.HK",
 "PetroChina",
-215869038791.0,
+216453125484.0,
+"China"
+],
+[
+"0941.HK",
+"China Mobile",
+215896427789.0,
 "China"
 ],
 [
@@ -454,12 +460,6 @@
 "Walt Disney",
 215843717120.0,
 "United States"
-],
-[
-"0941.HK",
-"China Mobile",
-215342842100.0,
-"China"
 ],
 [
 "SHOP",
@@ -566,13 +566,13 @@
 [
 "IHC.AE",
 "International Holding Company",
-185094484736.0,
+185154211901.0,
 "United Arab Emirates"
 ],
 [
 "RELIANCE.NS",
 "Reliance Industries",
-184220796361.0,
+183634295959.0,
 "India"
 ],
 [

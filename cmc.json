@@ -50,7 +50,7 @@
 [
 "TSM",
 "TSMC",
-1858572648448.0,
+1856964788224.0,
 "Taiwan"
 ],
 [
@@ -74,13 +74,13 @@
 [
 "BRK-B",
 "Berkshire Hathaway",
-1227186110464.0,
+1227419811840.0,
 "United States"
 ],
 [
 "LLY",
 "Eli Lilly",
-1170180669440.0,
+1170857525248.0,
 "United States"
 ],
 [
@@ -110,13 +110,13 @@
 [
 "JPM",
 "JPMorgan Chase",
-812404113408.0,
+812430655488.0,
 "United States"
 ],
 [
 "V",
 "Visa",
-806365298688.0,
+806682230784.0,
 "United States"
 ],
 [
@@ -128,19 +128,19 @@
 [
 "XOM",
 "Exxon Mobil",
-636073148416.0,
+635950792704.0,
 "United States"
 ],
 [
 "JNJ",
 "Johnson & Johnson",
-612299374592.0,
+612491919360.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-573930799104.0,
+574096343040.0,
 "United States"
 ],
 [
@@ -158,7 +158,7 @@
 [
 "ABBV",
 "AbbVie",
-507765456896.0,
+507889156096.0,
 "United States"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "0700.HK",
 "Tencent",
-402600810000.0,
+401878170000.0,
 "China"
 ],
 [
@@ -206,13 +206,13 @@
 [
 "KO",
 "Coca-Cola",
-399044476928.0,
+399130492928.0,
 "United States"
 ],
 [
 "CVX",
 "Chevron",
-398543552512.0,
+398621605888.0,
 "United States"
 ],
 [
@@ -224,7 +224,7 @@
 [
 "ORCL",
 "Oracle",
-379904491520.0,
+379810316288.0,
 "United States"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "GE",
 "General Electric",
-360825815040.0,
+360867168256.0,
 "United States"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "HD",
 "Home Depot",
-326866468864.0,
+326856474624.0,
 "United States"
 ],
 [
@@ -266,7 +266,7 @@
 [
 "BAC",
 "Bank of America",
-323723329536.0,
+323619815424.0,
 "United States"
 ],
 [
@@ -278,19 +278,19 @@
 [
 "UNH",
 "UnitedHealth",
-312111529984.0,
+312469979136.0,
 "United States"
 ],
 [
 "ANET",
 "Arista Networks",
-291454287872.0,
+291429023744.0,
 "United States"
 ],
 [
 "PM",
 "Philip Morris International",
-281633488896.0,
+281617891328.0,
 "United States"
 ],
 [
@@ -302,13 +302,13 @@
 [
 "NVS",
 "Novartis",
-277231042560.0,
+277287731200.0,
 "Switzerland"
 ],
 [
 "RTX",
 "RTX",
-277202075648.0,
+277188575232.0,
 "United States"
 ],
 [
@@ -320,31 +320,31 @@
 [
 "AZN",
 "AstraZeneca",
-269690290176.0,
+269628260352.0,
 "United Kingdom"
 ],
 [
 "TMO",
 "Thermo Fisher Scientific",
-267304976384.0,
+267353145344.0,
 "United States"
 ],
 [
 "SHEL",
 "Shell",
-266818076672.0,
+266888101888.0,
 "United Kingdom"
 ],
 [
 "CAT",
 "Caterpillar",
-266086432768.0,
+266063560704.0,
 "United States"
 ],
 [
 "IBM",
 "IBM",
-266075144192.0,
+265994813440.0,
 "United States"
 ],
 [
@@ -356,13 +356,13 @@
 [
 "MS",
 "Morgan Stanley",
-263138443264.0,
+263216578560.0,
 "United States"
 ],
 [
 "HSBC",
 "HSBC",
-262782484480.0,
+262731284480.0,
 "United Kingdom"
 ],
 [
@@ -380,7 +380,7 @@
 [
 "TM",
 "Toyota",
-255155322880.0,
+255260917760.0,
 "Japan"
 ],
 [
@@ -404,7 +404,7 @@
 [
 "RY",
 "Royal Bank Of Canada",
-247742152704.0,
+247604576256.0,
 "Canada"
 ],
 [
@@ -416,19 +416,19 @@
 [
 "GS",
 "Goldman Sachs",
-236915851264.0,
+236718276608.0,
 "United States"
 ],
 [
 "WFC",
 "Wells Fargo",
-234864771072.0,
+234894786560.0,
 "United States"
 ],
 [
 "SAP",
 "SAP",
-232150876160.0,
+232168177664.0,
 "Germany"
 ],
 [
@@ -446,13 +446,13 @@
 [
 "DIS",
 "Walt Disney",
-223171166208.0,
+223290720256.0,
 "United States"
 ],
 [
 "DELL",
 "Dell",
-221631397888.0,
+221777920000.0,
 "United States"
 ],
 [
@@ -464,7 +464,7 @@
 [
 "GEV",
 "GE Vernova",
-217556598784.0,
+217609551872.0,
 "United States"
 ],
 [
@@ -476,7 +476,7 @@
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-212537475072.0,
+212481261568.0,
 "Japan"
 ],
 [
@@ -500,19 +500,19 @@
 [
 "VZ",
 "Verizon",
-207934488576.0,
+207975940096.0,
 "United States"
 ],
 [
 "AXP",
 "American Express",
-200883961856.0,
+200850440192.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-198720749568.0,
+198706642944.0,
 "United States"
 ],
 [
@@ -524,7 +524,7 @@
 [
 "APH",
 "Amphenol",
-195516104704.0,
+195590193152.0,
 "United States"
 ],
 [
@@ -554,7 +554,7 @@
 [
 "WELL",
 "Welltower",
-187444658176.0,
+187481325568.0,
 "United States"
 ],
 [
@@ -590,13 +590,13 @@
 [
 "ABT",
 "Abbott Laboratories",
-182789128192.0,
+182806446080.0,
 "United States"
 ],
 [
 "TTE",
 "TotalEnergies",
-181582036992.0,
+181494824960.0,
 "France"
 ]
 ]

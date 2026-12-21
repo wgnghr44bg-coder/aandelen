@@ -122,7 +122,7 @@
 [
 "000660.KS",
 "SK Hynix",
-654256256459.0,
+652674689159.0,
 "South Korea"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-348289372889.0,
+348516867331.0,
 "China"
 ],
 [
@@ -566,7 +566,7 @@
 [
 "2454.TW",
 "MediaTek",
-185572285313.0,
+185813925147.0,
 "Taiwan"
 ],
 [
@@ -578,7 +578,7 @@
 [
 "IHC.AE",
 "International Holding Company",
-184551920304.0,
+184561972451.0,
 "United Arab Emirates"
 ],
 [
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
-"RELIANCE.NS",
-"Reliance Industries",
-181856097468.0,
-"India"
-],
-[
 "ABT",
 "Abbott Laboratories",
 181732638720.0,
 "United States"
+],
+[
+"RELIANCE.NS",
+"Reliance Industries",
+181240278467.0,
+"India"
 ]
 ]

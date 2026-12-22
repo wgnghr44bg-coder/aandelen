@@ -62,7 +62,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1695015817998.0,
+1693725856515.0,
 "Saudi Arabia"
 ],
 [
@@ -222,16 +222,16 @@
 "China"
 ],
 [
+"RO.SW",
+"Roche",
+382403488812.0,
+"Switzerland"
+],
+[
 "ORCL",
 "Oracle",
 379810316288.0,
 "United States"
-],
-[
-"RO.SW",
-"Roche",
-379644410714.0,
-"Switzerland"
 ],
 [
 "GE",
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-358239527157.0,
+358694440526.0,
 "China"
 ],
 [
@@ -366,16 +366,22 @@
 "United Kingdom"
 ],
 [
+"OR.PA",
+"L'Oréal",
+259107094187.0,
+"France"
+],
+[
 "NFLX",
 "Netflix",
 258985984000.0,
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-256856224174.0,
-"France"
+"NESN.SW",
+"Nestlé",
+255871086296.0,
+"Switzerland"
 ],
 [
 "TM",
@@ -388,12 +394,6 @@
 "Amgen",
 254298718208.0,
 "United States"
-],
-[
-"NESN.SW",
-"Nestlé",
-251981666321.0,
-"Switzerland"
 ],
 [
 "AMAT",
@@ -458,7 +458,7 @@
 [
 "0857.HK",
 "PetroChina",
-220638069970.0,
+221105279652.0,
 "China"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "0941.HK",
 "China Mobile",
-216531352577.0,
+216392814124.0,
 "China"
 ],
 [
@@ -478,6 +478,12 @@
 "Mitsubishi UFJ Financial",
 212481261568.0,
 "Japan"
+],
+[
+"SIE.DE",
+"Siemens",
+211773823605.0,
+"Germany"
 ],
 [
 "ARM",
@@ -490,12 +496,6 @@
 "Alibaba",
 210912149504.0,
 "China"
-],
-[
-"SIE.DE",
-"Siemens",
-210630637368.0,
-"Germany"
 ],
 [
 "VZ",
@@ -518,7 +518,7 @@
 [
 "ITX.MC",
 "Inditex",
-196173363138.0,
+198370069141.0,
 "Spain"
 ],
 [
@@ -530,7 +530,7 @@
 [
 "MC.PA",
 "LVMH",
-193861571743.0,
+195512908831.0,
 "France"
 ],
 [
@@ -552,6 +552,12 @@
 "United States"
 ],
 [
+"ALV.DE",
+"Allianz SE",
+189608226400.0,
+"Germany"
+],
+[
 "WELL",
 "Welltower",
 187481325568.0,
@@ -562,12 +568,6 @@
 "Pepsico",
 186463862784.0,
 "United States"
-],
-[
-"ALV.DE",
-"Allianz SE",
-186260071261.0,
-"Germany"
 ],
 [
 "IHC.AE",

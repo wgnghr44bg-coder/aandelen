@@ -56,7 +56,7 @@
 [
 "TSM",
 "TSMC",
-1813916942336.0,
+1814487629824.0,
 "Taiwan"
 ],
 [
@@ -74,13 +74,13 @@
 [
 "BRK-B",
 "Berkshire Hathaway",
-1243566178304.0,
+1243736047616.0,
 "United States"
 ],
 [
 "LLY",
 "Eli Lilly",
-1183915966464.0,
+1184004964352.0,
 "United States"
 ],
 [
@@ -104,13 +104,13 @@
 [
 "V",
 "Visa",
-821167849472.0,
+821708521472.0,
 "United States"
 ],
 [
 "JPM",
 "JPMorgan Chase",
-820198309888.0,
+820556791808.0,
 "United States"
 ],
 [
@@ -122,7 +122,7 @@
 [
 "XOM",
 "Exxon Mobil",
-649534570496.0,
+649330622464.0,
 "United States"
 ],
 [
@@ -134,13 +134,13 @@
 [
 "JNJ",
 "Johnson & Johnson",
-616632549376.0,
+616680718336.0,
 "United States"
 ],
 [
 "MA",
 "Mastercard",
-586523672576.0,
+586623877120.0,
 "United States"
 ],
 [
@@ -158,7 +158,7 @@
 [
 "ABBV",
 "AbbVie",
-513881407488.0,
+513916731392.0,
 "United States"
 ],
 [
@@ -182,7 +182,7 @@
 [
 "0700.HK",
 "Tencent",
-410730510000.0,
+413440410000.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "CVX",
 "Chevron",
-406894903296.0,
+406836379648.0,
 "United States"
 ],
 [
@@ -206,7 +206,7 @@
 [
 "KO",
 "Coca-Cola",
-402528993280.0,
+402615009280.0,
 "United States"
 ],
 [
@@ -230,13 +230,13 @@
 [
 "ORCL",
 "Oracle",
-369921064960.0,
+369889640448.0,
 "United States"
 ],
 [
 "GE",
 "General Electric",
-367914647552.0,
+367945646080.0,
 "United States"
 ],
 [
@@ -248,7 +248,7 @@
 [
 "MRK",
 "Merck",
-339932741632.0,
+339908100096.0,
 "United States"
 ],
 [
@@ -260,19 +260,19 @@
 [
 "HD",
 "Home Depot",
-330598416384.0,
+330698194944.0,
 "United States"
 ],
 [
 "BAC",
 "Bank of America",
-323619815424.0,
+323550806016.0,
 "United States"
 ],
 [
 "UNH",
 "UnitedHealth",
-310095478784.0,
+310301589504.0,
 "United States"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "ANET",
 "Arista Networks",
-292881956864.0,
+292894572544.0,
 "United States"
 ],
 [
@@ -296,7 +296,7 @@
 [
 "PM",
 "Philip Morris International",
-286652366848.0,
+286590009344.0,
 "United States"
 ],
 [
@@ -308,13 +308,13 @@
 [
 "RTX",
 "RTX",
-282478379008.0,
+282559348736.0,
 "United States"
 ],
 [
 "AZN",
 "AstraZeneca",
-273854513152.0,
+274001854464.0,
 "United Kingdom"
 ],
 [
@@ -332,20 +332,20 @@
 [
 "CAT",
 "Caterpillar",
-268168478720.0,
+268333236224.0,
 "United States"
-],
-[
-"HSBC",
-"HSBC",
-266724982784.0,
-"United Kingdom"
 ],
 [
 "TMO",
 "Thermo Fisher Scientific",
-266641752064.0,
+266689921024.0,
 "United States"
+],
+[
+"HSBC",
+"HSBC",
+266656727040.0,
+"United Kingdom"
 ],
 [
 "NFLX",
@@ -368,13 +368,13 @@
 [
 "MS",
 "Morgan Stanley",
-262106824704.0,
+262153715712.0,
 "United States"
 ],
 [
 "TM",
 "Toyota",
-260482039808.0,
+260528979968.0,
 "Japan"
 ],
 [
@@ -398,13 +398,13 @@
 [
 "RY",
 "Royal Bank Of Canada",
-251174993920.0,
+251126857728.0,
 "Canada"
 ],
 [
 "WFC",
 "Wells Fargo",
-238391951360.0,
+238376943616.0,
 "United States"
 ],
 [
@@ -416,13 +416,13 @@
 [
 "GS",
 "Goldman Sachs",
-235186683904.0,
+235250139136.0,
 "United States"
 ],
 [
 "SAP",
 "SAP",
-233697525760.0,
+233749463040.0,
 "Germany"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "DELL",
 "Dell",
-224914276352.0,
+224951697408.0,
 "United States"
 ],
 [
@@ -470,7 +470,7 @@
 [
 "GEV",
 "GE Vernova",
-215592697856.0,
+215650942976.0,
 "United States"
 ],
 [
@@ -482,31 +482,31 @@
 [
 "MUFG",
 "Mitsubishi UFJ Financial",
-213493071872.0,
+213380644864.0,
 "Japan"
 ],
 [
 "BABA",
 "Alibaba",
-211932839936.0,
+211907952640.0,
 "China"
 ],
 [
 "VZ",
 "Verizon",
-210711379968.0,
+210794266624.0,
 "United States"
 ],
 [
 "AXP",
 "American Express",
-202848698368.0,
+202868801536.0,
 "United States"
 ],
 [
 "MCD",
 "McDonald",
-201007497216.0,
+201035726848.0,
 "United States"
 ],
 [
@@ -542,13 +542,13 @@
 [
 "APH",
 "Amphenol",
-193343160320.0,
+193367851008.0,
 "United States"
 ],
 [
 "WELL",
 "Welltower",
-192741326848.0,
+192799997952.0,
 "United States"
 ],
 [
@@ -566,7 +566,7 @@
 [
 "ABT",
 "Abbott Laboratories",
-184936726528.0,
+184919408640.0,
 "United States"
 ],
 [
@@ -578,13 +578,13 @@
 [
 "C",
 "Citigroup",
-184530468864.0,
+184522194944.0,
 "United States"
 ],
 [
 "TTE",
 "TotalEnergies",
-183762419712.0,
+183697014784.0,
 "France"
 ],
 [

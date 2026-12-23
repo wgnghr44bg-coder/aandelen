@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-877015780460.0,
+879937484567.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-621191228374.0,
+622245842112.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-455717168509.0,
+456887644105.0,
 "China"
 ],
 [
@@ -210,15 +210,15 @@
 "China"
 ],
 [
-"688825.SS",
-"CXMT",
-394801753557.0,
+"601288.SS",
+"Agricultural Bank of China",
+393057567509.0,
 "China"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-392535570659.0,
+"688825.SS",
+"CXMT",
+391738818604.0,
 "China"
 ],
 [
@@ -236,7 +236,7 @@
 [
 "1398.HK",
 "ICBC",
-363148490719.0,
+362466299159.0,
 "China"
 ],
 [
@@ -252,16 +252,16 @@
 "United States"
 ],
 [
+"601988.SS",
+"Bank of China",
+330631967793.0,
+"China"
+],
+[
 "HD",
 "Home Depot",
 329730293760.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-329670822669.0,
-"China"
 ],
 [
 "BAC",
@@ -282,16 +282,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+286671571664.0,
+"China"
+],
+[
 "ANET",
 "Arista Networks",
 285907943424.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-285586446912.0,
-"China"
 ],
 [
 "PM",
@@ -434,7 +434,7 @@
 [
 "0857.HK",
 "PetroChina",
-227820169832.0,
+227703393783.0,
 "China"
 ],
 [
@@ -458,7 +458,7 @@
 [
 "0941.HK",
 "China Mobile",
-218829200163.0,
+219383192295.0,
 "China"
 ],
 [

@@ -380,7 +380,7 @@
 [
 "OR.PA",
 "L'Oréal",
-258616716449.0,
+259015910027.0,
 "France"
 ],
 [
@@ -524,13 +524,13 @@
 [
 "ITX.MC",
 "Inditex",
-197852397214.0,
+198252098850.0,
 "Spain"
 ],
 [
 "MC.PA",
 "LVMH",
-196315030674.0,
+196131411439.0,
 "France"
 ],
 [
@@ -570,16 +570,16 @@
 "United States"
 ],
 [
-"IHC.AE",
-"International Holding Company",
-184561972451.0,
-"United Arab Emirates"
-],
-[
 "C",
 "Citigroup",
 184522194944.0,
 "United States"
+],
+[
+"IHC.AE",
+"International Holding Company",
+184024413308.0,
+"United Arab Emirates"
 ],
 [
 "TTE",

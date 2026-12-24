@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-890790495328.0,
+892738637396.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-620761361107.0,
+620497653723.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-455171184961.0,
+452045549620.0,
 "China"
 ],
 [
@@ -210,15 +210,15 @@
 "United States"
 ],
 [
-"601288.SS",
-"Agricultural Bank of China",
-394643076864.0,
+"688825.SS",
+"CXMT",
+394392359168.0,
 "China"
 ],
 [
-"688825.SS",
-"CXMT",
-392065560589.0,
+"601288.SS",
+"Agricultural Bank of China",
+389938689118.0,
 "China"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-361823394882.0,
+361595973023.0,
 "China"
 ],
 [
@@ -252,16 +252,16 @@
 "United States"
 ],
 [
-"601988.SS",
-"Bank of China",
-331567486307.0,
-"China"
-],
-[
 "HD",
 "Home Depot",
 330698194944.0,
 "United States"
+],
+[
+"601988.SS",
+"Bank of China",
+328680128099.0,
+"China"
 ],
 [
 "BAC",
@@ -288,12 +288,6 @@
 "United States"
 ],
 [
-"600519.SS",
-"Kweichow Moutai",
-286699522266.0,
-"China"
-],
-[
 "PM",
 "Philip Morris International",
 286590009344.0,
@@ -304,6 +298,12 @@
 "Novartis",
 285673193472.0,
 "Switzerland"
+],
+[
+"600519.SS",
+"Kweichow Moutai",
+284567399994.0,
+"China"
 ],
 [
 "RTX",
@@ -446,7 +446,7 @@
 [
 "0857.HK",
 "PetroChina",
-226910612182.0,
+227377733604.0,
 "China"
 ],
 [

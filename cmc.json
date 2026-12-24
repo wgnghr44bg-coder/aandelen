@@ -62,7 +62,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1692029966779.0,
+1689450662605.0,
 "Saudi Arabia"
 ],
 [
@@ -380,7 +380,7 @@
 [
 "OR.PA",
 "L'Oréal",
-259015910027.0,
+258759270567.0,
 "France"
 ],
 [
@@ -524,13 +524,13 @@
 [
 "ITX.MC",
 "Inditex",
-198252098850.0,
+198318707030.0,
 "Spain"
 ],
 [
 "MC.PA",
 "LVMH",
-196131411439.0,
+196210107899.0,
 "France"
 ],
 [
@@ -570,16 +570,16 @@
 "United States"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+184561972451.0,
+"United Arab Emirates"
+],
+[
 "C",
 "Citigroup",
 184522194944.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-184024413308.0,
-"United Arab Emirates"
 ],
 [
 "TTE",

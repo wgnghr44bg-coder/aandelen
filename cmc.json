@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-892251576783.0,
+890790495328.0,
 "South Korea"
 ],
 [
@@ -128,7 +128,7 @@
 [
 "000660.KS",
 "SK Hynix",
-626035458608.0,
+620761361107.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-454780529483.0,
+455171184961.0,
 "China"
 ],
 [
@@ -212,13 +212,13 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-393074934565.0,
+394643076864.0,
 "China"
 ],
 [
 "688825.SS",
 "CXMT",
-393017432735.0,
+392065560589.0,
 "China"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-362278238602.0,
+361823394882.0,
 "China"
 ],
 [
@@ -252,16 +252,16 @@
 "United States"
 ],
 [
+"601988.SS",
+"Bank of China",
+331567486307.0,
+"China"
+],
+[
 "HD",
 "Home Depot",
 330698194944.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-329161380568.0,
-"China"
 ],
 [
 "BAC",
@@ -288,16 +288,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+286699522266.0,
+"China"
+],
+[
 "PM",
 "Philip Morris International",
 286590009344.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-286507228782.0,
-"China"
 ],
 [
 "NVS",
@@ -444,16 +444,16 @@
 "Canada"
 ],
 [
+"0857.HK",
+"PetroChina",
+226910612182.0,
+"China"
+],
+[
 "LRCX",
 "Lam Research",
 226449702912.0,
 "United States"
-],
-[
-"0857.HK",
-"PetroChina",
-226209913322.0,
-"China"
 ],
 [
 "DELL",
@@ -464,7 +464,7 @@
 [
 "0941.HK",
 "China Mobile",
-218714426044.0,
+218437391560.0,
 "China"
 ],
 [

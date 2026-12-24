@@ -378,16 +378,16 @@
 "Japan"
 ],
 [
-"OR.PA",
-"L'Oréal",
-258759270567.0,
-"France"
-],
-[
 "NESN.SW",
 "Nestlé",
 258451579792.0,
 "Switzerland"
+],
+[
+"OR.PA",
+"L'Oréal",
+258331573174.0,
+"France"
 ],
 [
 "AMGN",
@@ -530,7 +530,7 @@
 [
 "MC.PA",
 "LVMH",
-195318238039.0,
+195737946655.0,
 "France"
 ],
 [
@@ -570,16 +570,16 @@
 "United States"
 ],
 [
+"IHC.AE",
+"International Holding Company",
+184561972451.0,
+"United Arab Emirates"
+],
+[
 "C",
 "Citigroup",
 184522194944.0,
 "United States"
-],
-[
-"IHC.AE",
-"International Holding Company",
-184024413308.0,
-"United Arab Emirates"
 ],
 [
 "TTE",

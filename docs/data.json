@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:48:39Z",
+ "updated": "2026-12-26T02:41:07Z",
  "asof": "2026-12-25",
  "rows": [
   {
@@ -45,7 +45,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 15.2,
+   "pe": 15.3,
    "ai": true,
    "pd": "2026-12-24",
    "price": 292.91,
@@ -214,7 +214,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 646.5,
+   "pe": 674.6,
    "ai": false,
    "pd": "2026-12-24",
    "price": 155.15,
@@ -365,29 +365,29 @@
    "name": "Saudi Aramco",
    "country": "Saudi Arabia",
    "sector": "Energy",
-   "marketCap": 1694609270953,
+   "marketCap": 1694564039303,
    "currency": "SAR",
    "beurs": "Saoedi-Arabië",
-   "usd": 0.26656005,
+   "usd": 0.27491084,
    "pe": 14.1,
    "ai": false,
    "pd": "2026-12-24",
-   "price": 26.22,
+   "price": 26.28,
    "jaren": {
     "2022": 1.18,
     "2023": 18.48,
     "2024": -9.2,
     "2025": -10.48
    },
-   "d1": -0.3,
-   "w1": 0.69,
-   "m1": -0.3,
-   "m3": 3.01,
-   "ytd": 15.75,
-   "y1": 16.14,
-   "y5": 13.74,
+   "d1": -0.08,
+   "w1": 0.92,
+   "m1": -0.08,
+   "m3": 3.25,
+   "ytd": 16.01,
+   "y1": 16.41,
+   "y5": 14.0,
    "high52": 27.0,
-   "fromHigh": 2.89,
+   "fromHigh": 2.67,
    "w": true,
    "rank": 12,
    "rating": "NO RATING"
@@ -531,10 +531,10 @@
    "name": "Samsung",
    "country": "South Korea",
    "sector": "Technology",
-   "marketCap": 897418580696,
+   "marketCap": 893270430874,
    "currency": "KRW",
    "beurs": "Seoel",
-   "usd": 0.00075018,
+   "usd": 0.00074836,
    "pe": null,
    "ai": true,
    "pd": "2026-12-24",
@@ -726,38 +726,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "000660.KS",
-   "name": "SK Hynix",
-   "country": "South Korea",
-   "sector": "Technology",
-   "marketCap": 623185794456,
-   "currency": "KRW",
-   "beurs": "Seoel",
-   "usd": 0.00075018,
-   "pe": null,
-   "ai": true,
-   "pd": "2026-12-24",
-   "price": 1178000.0,
-   "jaren": {
-    "2022": -41.98,
-    "2023": 90.71,
-    "2024": 23.46,
-    "2025": 278.27
-   },
-   "d1": 0.08,
-   "w1": -3.76,
-   "m1": 3.7,
-   "m3": -35.51,
-   "ytd": 84.87,
-   "y1": 104.67,
-   "y5": 889.61,
-   "high52": 2929631.58,
-   "fromHigh": 59.79,
-   "w": true,
-   "rank": 23,
-   "rating": "HOLD"
-  },
-  {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "country": "United States",
@@ -787,6 +755,38 @@
    "fromHigh": 10.75,
    "w": true,
    "sp": true,
+   "rank": 23,
+   "rating": "HOLD"
+  },
+  {
+   "ticker": "000660.KS",
+   "name": "SK Hynix",
+   "country": "South Korea",
+   "sector": "Technology",
+   "marketCap": 620305234483,
+   "currency": "KRW",
+   "beurs": "Seoel",
+   "usd": 0.00074836,
+   "pe": null,
+   "ai": true,
+   "pd": "2026-12-24",
+   "price": 1178000.0,
+   "jaren": {
+    "2022": -41.98,
+    "2023": 90.71,
+    "2024": 23.46,
+    "2025": 278.27
+   },
+   "d1": 0.08,
+   "w1": -3.76,
+   "m1": 3.7,
+   "m3": -35.51,
+   "ytd": 84.87,
+   "y1": 104.67,
+   "y5": 889.61,
+   "high52": 2929631.58,
+   "fromHigh": 59.79,
+   "w": true,
    "rank": 24,
    "rating": "HOLD"
   },
@@ -865,8 +865,8 @@
    "marketCap": 518209568768,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 36.4,
+   "usd": 1.06746376,
+   "pe": 36.6,
    "ai": false,
    "pd": "2026-12-24",
    "price": 1271.8,
@@ -899,7 +899,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 33.5,
+   "pe": 33.1,
    "ai": true,
    "pd": "2026-12-24",
    "price": 1344.54,
@@ -1028,29 +1028,29 @@
    "name": "China Construction Bank",
    "country": "China",
    "sector": "Financial Services",
-   "marketCap": 461673104016,
+   "marketCap": 459181923348,
    "currency": "CNY",
    "beurs": "Shanghai",
-   "usd": 0.14968939,
-   "pe": 8.9,
+   "usd": 0.14989582,
+   "pe": 8.8,
    "ai": false,
    "pd": "2026-12-25",
-   "price": 11.78,
+   "price": 11.71,
    "jaren": {
     "2022": 2.18,
     "2023": 23.14,
     "2024": 42.43,
     "2025": 12.73
    },
-   "d1": 1.55,
-   "w1": 1.99,
-   "m1": -4.85,
-   "m3": 9.11,
-   "ytd": 31.76,
-   "y1": 32.91,
-   "y5": 165.73,
+   "d1": 0.95,
+   "w1": 1.39,
+   "m1": -5.41,
+   "m3": 8.46,
+   "ytd": 30.98,
+   "y1": 32.12,
+   "y5": 164.15,
    "high52": 12.57,
-   "fromHigh": 6.26,
+   "fromHigh": 6.82,
    "w": true,
    "rank": 32,
    "rating": "HOLD"
@@ -1060,10 +1060,10 @@
    "name": "Tencent",
    "country": "China",
    "sector": "Communication Services",
-   "marketCap": 414705030000,
+   "marketCap": 413982390000,
    "currency": "HKD",
    "beurs": "Hongkong",
-   "usd": 0.12758519,
+   "usd": 0.12758845,
    "pe": 12.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -1225,29 +1225,29 @@
    "name": "Agricultural Bank of China",
    "country": "China",
    "sector": "Financial Services",
-   "marketCap": 395149775532,
+   "marketCap": 402881523055,
    "currency": "CNY",
    "beurs": "Shanghai",
-   "usd": 0.14968939,
-   "pe": 9.1,
+   "usd": 0.14989582,
+   "pe": 8.9,
    "ai": false,
    "pd": "2026-12-25",
-   "price": 7.68,
+   "price": 7.69,
    "jaren": {
     "2022": 6.44,
     "2023": 33.27,
     "2024": 54.77,
     "2025": 52.43
    },
-   "d1": 1.99,
-   "w1": 4.07,
-   "m1": -3.52,
-   "m3": 13.78,
-   "ytd": 3.77,
-   "y1": 5.14,
-   "y5": 247.26,
+   "d1": 2.12,
+   "w1": 4.2,
+   "m1": -3.39,
+   "m3": 13.93,
+   "ytd": 3.91,
+   "y1": 5.28,
+   "y5": 247.72,
    "high52": 8.06,
-   "fromHigh": 4.71,
+   "fromHigh": 4.59,
    "w": true,
    "rank": 38,
    "rating": "HOLD"
@@ -1257,24 +1257,24 @@
    "name": "CXMT",
    "country": "China",
    "sector": "Technology",
-   "marketCap": 392125116756,
+   "marketCap": 392538313510,
    "currency": "CNY",
    "beurs": "Shanghai",
-   "usd": 0.14968939,
+   "usd": 0.14989582,
    "pe": 16.0,
    "ai": false,
    "pd": "2026-12-25",
-   "price": 36.91,
+   "price": 36.98,
    "jaren": null,
-   "d1": -1.34,
-   "w1": -10.8,
-   "m1": 9.85,
-   "m3": -34.32,
+   "d1": -1.15,
+   "w1": -10.63,
+   "m1": 10.06,
+   "m3": -34.2,
    "ytd": null,
    "y1": null,
    "y5": null,
    "high52": 61.8,
-   "fromHigh": 40.28,
+   "fromHigh": 40.16,
    "w": true,
    "rank": 39,
    "rating": "NO RATING"
@@ -1284,10 +1284,10 @@
    "name": "Roche",
    "country": "Switzerland",
    "sector": "Healthcare",
-   "marketCap": 386854026810,
+   "marketCap": 387325743160,
    "currency": "CHF",
    "beurs": "Zürich",
-   "usd": 1.15942025,
+   "usd": 1.15550828,
    "pe": 27.3,
    "ai": false,
    "pd": "2026-12-24",
@@ -1382,10 +1382,10 @@
    "name": "ICBC",
    "country": "China",
    "sector": "Financial Services",
-   "marketCap": 364259921719,
+   "marketCap": 364255267693,
    "currency": "HKD",
    "beurs": "Hongkong",
-   "usd": 0.12758519,
+   "usd": 0.12758845,
    "pe": 6.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -1447,10 +1447,10 @@
    "name": "Bank of China",
    "country": "China",
    "sector": "Financial Services",
-   "marketCap": 337223157025,
+   "marketCap": 337122067666,
    "currency": "CNY",
    "beurs": "Shanghai",
-   "usd": 0.14968939,
+   "usd": 0.14989582,
    "pe": 9.4,
    "ai": false,
    "pd": "2026-12-25",
@@ -1710,29 +1710,29 @@
    "name": "Kweichow Moutai",
    "country": "China",
    "sector": "Consumer Defensive",
-   "marketCap": 286171288714,
+   "marketCap": 286587054903,
    "currency": "CNY",
    "beurs": "Shanghai",
-   "usd": 0.14968939,
-   "pe": 23.5,
+   "usd": 0.14989582,
+   "pe": 23.3,
    "ai": false,
    "pd": "2026-12-25",
-   "price": 1532.5,
+   "price": 1531.49,
    "jaren": {
     "2022": -13.76,
     "2023": 2.65,
-    "2024": -8.47,
+    "2024": -8.46,
     "2025": -6.29
    },
-   "d1": 0.38,
-   "w1": 1.06,
-   "m1": 5.7,
-   "m3": 26.02,
-   "ytd": 15.87,
-   "y1": 12.84,
-   "y5": -15.39,
+   "d1": 0.31,
+   "w1": 0.99,
+   "m1": 5.63,
+   "m3": 25.94,
+   "ytd": 15.8,
+   "y1": 12.77,
+   "y5": -15.45,
    "high52": 1539.75,
-   "fromHigh": 0.47,
+   "fromHigh": 0.54,
    "w": true,
    "rank": 53,
    "rating": "HOLD"
@@ -1746,7 +1746,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 33.5,
+   "pe": 34.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 211.38,
@@ -1810,8 +1810,8 @@
    "marketCap": 274647138304,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 9.2,
+   "usd": 1.06746376,
+   "pe": 9.3,
    "ai": false,
    "pd": "2026-12-24",
    "price": 45.81,
@@ -2106,10 +2106,10 @@
    "name": "L'Oréal",
    "country": "France",
    "sector": "Consumer Defensive",
-   "marketCap": 260209318337,
+   "marketCap": 260599686379,
    "currency": "EUR",
    "beurs": "Parijs",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 38.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -2170,10 +2170,10 @@
    "name": "Nestlé",
    "country": "Switzerland",
    "sector": "Consumer Defensive",
-   "marketCap": 258997161948,
+   "marketCap": 259312974082,
    "currency": "CHF",
    "beurs": "Zürich",
-   "usd": 1.15942025,
+   "usd": 1.15550828,
    "pe": 30.1,
    "ai": false,
    "pd": "2026-12-24",
@@ -2370,7 +2370,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 23.7,
+   "pe": 23.6,
    "ai": true,
    "pd": "2026-12-24",
    "price": 297.52,
@@ -2504,7 +2504,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 15.9,
+   "pe": 15.4,
    "ai": true,
    "pd": "2026-12-24",
    "price": 369.71,
@@ -2533,10 +2533,10 @@
    "name": "PetroChina",
    "country": "China",
    "sector": "Energy",
-   "marketCap": 228504745022,
+   "marketCap": 228501825494,
    "currency": "HKD",
    "beurs": "Hongkong",
-   "usd": 0.12758519,
+   "usd": 0.12758845,
    "pe": 8.4,
    "ai": false,
    "pd": "2026-12-24",
@@ -2599,10 +2599,10 @@
    "name": "China Mobile",
    "country": "China",
    "sector": "Communication Services",
-   "marketCap": 219367802377,
+   "marketCap": 219364999589,
    "currency": "HKD",
    "beurs": "Hongkong",
-   "usd": 0.12758519,
+   "usd": 0.12758845,
    "pe": 11.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -2631,10 +2631,10 @@
    "name": "Siemens",
    "country": "Germany",
    "sector": "Industrials",
-   "marketCap": 215502665818,
+   "marketCap": 215825964592,
    "currency": "EUR",
    "beurs": "Xetra",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 24.6,
    "ai": false,
    "pd": "2026-12-24",
@@ -2729,7 +2729,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 13.1,
+   "pe": 13.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 51.29,
@@ -2890,10 +2890,10 @@
    "name": "Inditex",
    "country": "Spain",
    "sector": "Consumer Cyclical",
-   "marketCap": 198979298310,
+   "marketCap": 199277808600,
    "currency": "EUR",
    "beurs": "Madrid",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 28.3,
    "ai": false,
    "pd": "2026-12-24",
@@ -2953,10 +2953,10 @@
    "name": "LVMH",
    "country": "France",
    "sector": "Consumer Cyclical",
-   "marketCap": 195916107369,
+   "marketCap": 196210022237,
    "currency": "EUR",
    "beurs": "Parijs",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 17.0,
    "ai": false,
    "pd": "2026-12-24",
@@ -3117,10 +3117,10 @@
    "name": "Allianz SE",
    "country": "Germany",
    "sector": "Financial Services",
-   "marketCap": 192626036770,
+   "marketCap": 192915015847,
    "currency": "EUR",
    "beurs": "Xetra",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 15.8,
    "ai": false,
    "pd": "2026-12-24",
@@ -3186,7 +3186,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 10.9,
+   "pe": 11.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 112.22,
@@ -3219,7 +3219,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 8.4,
+   "pe": 8.5,
    "ai": false,
    "pd": "2026-12-24",
    "price": 84.92,
@@ -3481,7 +3481,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 22.6,
+   "pe": 22.5,
    "ai": false,
    "pd": "2026-12-24",
    "price": 290.1,
@@ -3929,11 +3929,11 @@
    "name": "UNILEVER PLC",
    "country": "United Kingdom",
    "sector": "Consumer Defensive",
-   "marketCap": 141144726044,
+   "marketCap": 140722869839,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 14.6,
+   "usd": 1.06746376,
+   "pe": 14.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 61.22,
@@ -4128,7 +4128,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 15.4,
+   "pe": 16.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 225.76,
@@ -4344,7 +4344,7 @@
    "rating": "BUY",
    "why": {
     "why": [
-     "Berekende waarde $294,26 per aandeel tegen een koers van $90,13: veiligheidsmarge 69% (voorzichtig scenario: $220,73).",
+     "Berekende waarde $294,67 per aandeel tegen een koers van $90,13: veiligheidsmarge 69% (voorzichtig scenario: $221,03).",
      "Waardering: koers/winst 9,9, verwachte koers/winst 7,1, koers/vrije kasstroom 8,1; ongeveer 64% goedkoper dan vergelijkbare bedrijven.",
      "Goedkoper dan zijn eigen gemiddelde van de afgelopen jaren (±54% lager).",
      "Winstgevendheid: rendement op eigen vermogen 27%, bedrijfsmarge 23%, vrije-kasstroommarge 28%.",
@@ -4500,7 +4500,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 18.3,
+   "pe": 18.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 219.4,
@@ -4790,7 +4790,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 34.4,
+   "pe": 34.8,
    "ai": false,
    "pd": "2026-12-24",
    "price": 184.62,
@@ -5334,7 +5334,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 49.1,
+   "pe": 49.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 249.84,
@@ -5623,7 +5623,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 45.2,
+   "pe": 45.8,
    "ai": false,
    "pd": "2026-12-24",
    "price": 568.7,
@@ -6194,38 +6194,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "INGA.AS",
-   "name": "ING GROEP N.V.",
-   "country": "Netherlands",
-   "sector": "Financial Services",
-   "marketCap": 82961373584,
-   "currency": "EUR",
-   "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 11.7,
-   "ai": false,
-   "pd": "2026-12-24",
-   "price": 27.43,
-   "jaren": {
-    "2022": 1.81,
-    "2023": 27.06,
-    "2024": 20.24,
-    "2025": 70.24
-   },
-   "d1": 0.55,
-   "w1": 5.26,
-   "m1": 0.81,
-   "m3": -12.95,
-   "ytd": 20.12,
-   "y1": 20.5,
-   "y5": 218.88,
-   "high52": 32.4,
-   "fromHigh": 15.31,
-   "aex": true,
-   "rank": 191,
-   "rating": "HOLD"
-  },
-  {
    "ticker": "RCL",
    "name": "Royal Caribbean Cruises Ltd.",
    "country": "United States",
@@ -6254,7 +6222,7 @@
    "high52": 348.89,
    "fromHigh": 11.31,
    "sp": true,
-   "rank": 192,
+   "rank": 191,
    "rating": "HOLD"
   },
   {
@@ -6286,6 +6254,38 @@
    "high52": 763.74,
    "fromHigh": 23.77,
    "sp": true,
+   "rank": 192,
+   "rating": "HOLD"
+  },
+  {
+   "ticker": "INGA.AS",
+   "name": "ING GROEP N.V.",
+   "country": "Netherlands",
+   "sector": "Financial Services",
+   "marketCap": 82713414433,
+   "currency": "EUR",
+   "beurs": "Amsterdam",
+   "usd": 1.06746376,
+   "pe": 11.7,
+   "ai": false,
+   "pd": "2026-12-24",
+   "price": 27.43,
+   "jaren": {
+    "2022": 1.81,
+    "2023": 27.06,
+    "2024": 20.24,
+    "2025": 70.24
+   },
+   "d1": 0.55,
+   "w1": 5.26,
+   "m1": 0.81,
+   "m3": -12.95,
+   "ytd": 20.12,
+   "y1": 20.5,
+   "y5": 218.88,
+   "high52": 32.4,
+   "fromHigh": 15.31,
+   "aex": true,
    "rank": 193,
    "rating": "HOLD"
   },
@@ -6632,10 +6632,10 @@
    "name": "PROSUS",
    "country": "Netherlands",
    "sector": "Consumer Cyclical",
-   "marketCap": 77159868993,
+   "marketCap": 76929249672,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 8.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -6923,10 +6923,10 @@
    "name": "RELX",
    "country": "United Kingdom",
    "sector": "Industrials",
-   "marketCap": 74042612861,
+   "marketCap": 73821308965,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 27.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -8473,7 +8473,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 16.5,
+   "pe": 16.8,
    "ai": false,
    "pd": "2026-12-24",
    "price": 84.25,
@@ -8593,7 +8593,7 @@
    "name": "Vivmark Residential",
    "country": "United States",
    "sector": "Real Estate",
-   "marketCap": 53244152621,
+   "marketCap": 53244153856,
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
@@ -8951,7 +8951,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 22.2,
+   "pe": 22.5,
    "ai": false,
    "pd": "2026-12-24",
    "price": 116.32,
@@ -9103,38 +9103,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "HEIA.AS",
-   "name": "HEINEKEN",
-   "country": "Netherlands",
-   "sector": "Consumer Defensive",
-   "marketCap": 49563757553,
-   "currency": "EUR",
-   "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 20.2,
-   "ai": false,
-   "pd": "2026-12-24",
-   "price": 82.98,
-   "jaren": {
-    "2022": -9.72,
-    "2023": 6.71,
-    "2024": -23.78,
-    "2025": 4.12
-   },
-   "d1": 0.58,
-   "w1": 0.39,
-   "m1": -1.14,
-   "m3": 16.54,
-   "ytd": 20.15,
-   "y1": 22.14,
-   "y5": -7.43,
-   "high52": 88.56,
-   "fromHigh": 6.3,
-   "aex": true,
-   "rank": 281,
-   "rating": "HOLD"
-  },
-  {
    "ticker": "NKE",
    "name": "Nike, Inc.",
    "country": "United States",
@@ -9163,6 +9131,38 @@
    "high52": 65.97,
    "fromHigh": 49.54,
    "sp": true,
+   "rank": 281,
+   "rating": "HOLD"
+  },
+  {
+   "ticker": "HEIA.AS",
+   "name": "HEINEKEN",
+   "country": "Netherlands",
+   "sector": "Consumer Defensive",
+   "marketCap": 49415618886,
+   "currency": "EUR",
+   "beurs": "Amsterdam",
+   "usd": 1.06746376,
+   "pe": 20.2,
+   "ai": false,
+   "pd": "2026-12-24",
+   "price": 82.98,
+   "jaren": {
+    "2022": -9.72,
+    "2023": 6.71,
+    "2024": -23.78,
+    "2025": 4.12
+   },
+   "d1": 0.58,
+   "w1": 0.39,
+   "m1": -1.14,
+   "m3": 16.54,
+   "ytd": 20.15,
+   "y1": 22.14,
+   "y5": -7.43,
+   "high52": 88.56,
+   "fromHigh": 6.3,
+   "aex": true,
    "rank": 282,
    "rating": "HOLD"
   },
@@ -9572,11 +9572,11 @@
    "name": "ARCELORMITTAL SA",
    "country": "Luxembourg",
    "sector": "Basic Materials",
-   "marketCap": 46178789624,
+   "marketCap": 46040769200,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 48.6,
+   "usd": 1.06746376,
+   "pe": 49.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 57.36,
@@ -9673,7 +9673,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 24.8,
+   "pe": 24.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 218.67,
@@ -9922,7 +9922,7 @@
    "name": "Rocket Companies, Inc.",
    "country": "United States",
    "sector": "Financial Services",
-   "marketCap": 44384697610,
+   "marketCap": 44384702464,
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
@@ -9990,7 +9990,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 31.3,
+   "pe": 31.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 102.19,
@@ -10118,12 +10118,12 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 20.9,
+   "pe": 21.5,
    "ai": false,
    "pd": "2026-12-24",
    "price": 98.54,
    "jaren": {
-    "2022": -36.46,
+    "2022": -36.47,
     "2023": 7.65,
     "2024": 44.78,
     "2025": 42.75
@@ -10604,7 +10604,7 @@
    "pd": "2026-12-24",
    "price": 77.43,
    "jaren": {
-    "2022": 13.76,
+    "2022": 13.77,
     "2023": 9.79,
     "2024": 9.75,
     "2025": 20.03
@@ -10744,7 +10744,7 @@
    "m1": 3.25,
    "m3": 39.88,
    "ytd": 50.22,
-   "y1": 47.3,
+   "y1": 47.31,
    "y5": 204.99,
    "high52": 391.37,
    "fromHigh": 4.6,
@@ -10853,7 +10853,7 @@
    "name": "Rocket Lab Corporation",
    "country": "United States",
    "sector": "Industrials",
-   "marketCap": 37982550595,
+   "marketCap": 37982547968,
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
@@ -10953,7 +10953,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 21.1,
+   "pe": 21.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 75.58,
@@ -11046,7 +11046,7 @@
    "name": "Astera Labs, Inc.",
    "country": "United States",
    "sector": "Technology",
-   "marketCap": 36188629732,
+   "marketCap": 36188631040,
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
@@ -11140,10 +11140,10 @@
    "name": "UNIVERSAL MUSIC GROUP",
    "country": "Netherlands",
    "sector": "Communication Services",
-   "marketCap": 35656166367,
+   "marketCap": 35549595413,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 102.9,
    "ai": false,
    "pd": "2026-12-24",
@@ -11365,7 +11365,7 @@
    "name": "SharkNinja, Inc.",
    "country": "United States",
    "sector": "Consumer Cyclical",
-   "marketCap": 34654367022,
+   "marketCap": 34654363648,
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
@@ -11556,10 +11556,10 @@
    "name": "KONINKLIJKE AHOLD DELHAIZE N.V.",
    "country": "Netherlands",
    "sector": "Consumer Defensive",
-   "marketCap": 34135329382,
+   "marketCap": 34033303982,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 14.2,
    "ai": false,
    "pd": "2026-12-24",
@@ -11652,10 +11652,10 @@
    "name": "ABN AMRO BANK N.V.",
    "country": "Netherlands",
    "sector": "Financial Services",
-   "marketCap": 33522304374,
+   "marketCap": 33422108872,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 12.1,
    "ai": false,
    "pd": "2026-12-24",
@@ -11812,10 +11812,10 @@
    "name": "ASM International N.V.",
    "country": "Netherlands",
    "sector": "Technology",
-   "marketCap": 32546813752,
+   "marketCap": 32449536189,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 30.7,
    "ai": true,
    "pd": "2026-12-24",
@@ -11999,10 +11999,10 @@
    "name": "DSM FIRMENICH AG",
    "country": "Switzerland",
    "sector": "Basic Materials",
-   "marketCap": 31068412236,
+   "marketCap": 30975555454,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": null,
    "ai": false,
    "pd": "2026-12-24",
@@ -12699,38 +12699,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "ADYEN.AS",
-   "name": "ADYEN",
-   "country": "Netherlands",
-   "sector": "Technology",
-   "marketCap": 28606034179,
-   "currency": "EUR",
-   "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 23.8,
-   "ai": false,
-   "pd": "2026-12-24",
-   "price": 846.4,
-   "jaren": {
-    "2022": -44.26,
-    "2023": -9.45,
-    "2024": 23.18,
-    "2025": -4.31
-   },
-   "d1": 0.21,
-   "w1": 5.21,
-   "m1": 1.1,
-   "m3": 0.34,
-   "ytd": -38.44,
-   "y1": -38.13,
-   "y5": -62.52,
-   "high52": 1485.0,
-   "fromHigh": 43.0,
-   "aex": true,
-   "rank": 393,
-   "rating": "HOLD"
-  },
-  {
    "ticker": "VLTO",
    "name": "Veralto Corp",
    "country": "United States",
@@ -12757,6 +12725,38 @@
    "high52": 122.0,
    "fromHigh": 3.57,
    "sp": true,
+   "rank": 393,
+   "rating": "HOLD"
+  },
+  {
+   "ticker": "ADYEN.AS",
+   "name": "ADYEN",
+   "country": "Netherlands",
+   "sector": "Technology",
+   "marketCap": 28520535016,
+   "currency": "EUR",
+   "beurs": "Amsterdam",
+   "usd": 1.06746376,
+   "pe": 23.8,
+   "ai": false,
+   "pd": "2026-12-24",
+   "price": 846.4,
+   "jaren": {
+    "2022": -44.26,
+    "2023": -9.45,
+    "2024": 23.18,
+    "2025": -4.31
+   },
+   "d1": 0.21,
+   "w1": 5.21,
+   "m1": 1.1,
+   "m3": 0.34,
+   "ytd": -38.44,
+   "y1": -38.13,
+   "y5": -62.52,
+   "high52": 1485.0,
+   "fromHigh": 43.0,
+   "aex": true,
    "rank": 394,
    "rating": "HOLD"
   },
@@ -12793,38 +12793,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "PHIA.AS",
-   "name": "KON.PHILIPS N.V.",
-   "country": "Netherlands",
-   "sector": "Healthcare",
-   "marketCap": 28375926972,
-   "currency": "EUR",
-   "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 26.8,
-   "ai": false,
-   "pd": "2026-12-24",
-   "price": 27.11,
-   "jaren": {
-    "2022": -55.66,
-    "2023": 57.29,
-    "2024": 19.68,
-    "2025": -0.9
-   },
-   "d1": 0.48,
-   "w1": 3.08,
-   "m1": 1.12,
-   "m3": 26.33,
-   "ytd": 21.15,
-   "y1": 23.81,
-   "y5": 3.53,
-   "high52": 28.18,
-   "fromHigh": 3.8,
-   "aex": true,
-   "rank": 396,
-   "rating": "NO RATING"
-  },
-  {
    "ticker": "NTRS",
    "name": "Northern Trust Corporation",
    "country": "United States",
@@ -12853,8 +12821,40 @@
    "high52": 193.85,
    "fromHigh": 19.25,
    "sp": true,
-   "rank": 397,
+   "rank": 396,
    "rating": "HOLD"
+  },
+  {
+   "ticker": "PHIA.AS",
+   "name": "KON.PHILIPS N.V.",
+   "country": "Netherlands",
+   "sector": "Healthcare",
+   "marketCap": 28291116594,
+   "currency": "EUR",
+   "beurs": "Amsterdam",
+   "usd": 1.06746376,
+   "pe": 27.4,
+   "ai": false,
+   "pd": "2026-12-24",
+   "price": 27.11,
+   "jaren": {
+    "2022": -55.66,
+    "2023": 57.29,
+    "2024": 19.68,
+    "2025": -0.9
+   },
+   "d1": 0.48,
+   "w1": 3.08,
+   "m1": 1.12,
+   "m3": 26.33,
+   "ytd": 21.15,
+   "y1": 23.81,
+   "y5": 3.53,
+   "high52": 28.18,
+   "fromHigh": 3.8,
+   "aex": true,
+   "rank": 397,
+   "rating": "NO RATING"
   },
   {
    "ticker": "EXPE",
@@ -12925,7 +12925,7 @@
    "name": "Nebius Group N.V.",
    "country": "Netherlands",
    "sector": "Communication Services",
-   "marketCap": 27875521280,
+   "marketCap": 27875520512,
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
@@ -13150,7 +13150,7 @@
    "currency": "USD",
    "beurs": "Nasdaq",
    "usd": 1.0,
-   "pe": 17.8,
+   "pe": 17.9,
    "ai": false,
    "pd": "2026-12-24",
    "price": 147.31,
@@ -13786,10 +13786,10 @@
    "name": "EXOR",
    "country": "Netherlands",
    "sector": "Financial Services",
-   "marketCap": 25458885517,
+   "marketCap": 25382790311,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": null,
    "ai": false,
    "pd": "2026-12-24",
@@ -14137,10 +14137,10 @@
    "name": "NN GROUP",
    "country": "Netherlands",
    "sector": "Financial Services",
-   "marketCap": 23286099096,
+   "marketCap": 23216501159,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 12.4,
    "ai": false,
    "pd": "2026-12-24",
@@ -14158,8 +14158,8 @@
    "ytd": 35.24,
    "y1": 35.19,
    "y5": 147.49,
-   "high52": 84.32,
-   "fromHigh": 0.0,
+   "high52": 84.74,
+   "fromHigh": 0.5,
    "aex": true,
    "rank": 438,
    "rating": "HOLD"
@@ -14169,10 +14169,10 @@
    "name": "WOLTERS KLUWER",
    "country": "Netherlands",
    "sector": "Industrials",
-   "marketCap": 23267045100,
+   "marketCap": 23197503378,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 16.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -15217,10 +15217,10 @@
    "name": "KPN KON",
    "country": "Netherlands",
    "sector": "Communication Services",
-   "marketCap": 19547182617,
+   "marketCap": 19488757464,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 22.0,
    "ai": false,
    "pd": "2026-12-24",
@@ -15541,7 +15541,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 36.5,
+   "pe": 36.6,
    "ai": false,
    "pd": "2026-12-24",
    "price": 124.74,
@@ -15600,7 +15600,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 35.8,
+   "pe": 35.2,
    "ai": false,
    "pd": "2026-12-24",
    "price": 38.67,
@@ -15756,11 +15756,11 @@
    "name": "ASR NEDERLAND",
    "country": "Netherlands",
    "sector": "Financial Services",
-   "marketCap": 17789878047,
+   "marketCap": 17736707225,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 16.1,
+   "usd": 1.06746376,
+   "pe": 15.9,
    "ai": false,
    "pd": "2026-12-24",
    "price": 82.44,
@@ -15792,7 +15792,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 70.2,
+   "pe": 70.5,
    "ai": false,
    "pd": "2026-12-24",
    "price": 158.55,
@@ -16364,11 +16364,11 @@
    "name": "Franklin Templeton, Inc.",
    "country": "United States",
    "sector": "Financial Services",
-   "marketCap": 16087375594,
+   "marketCap": 16087374848,
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 15.9,
+   "pe": 16.0,
    "ai": false,
    "pd": "2026-12-24",
    "price": 31.39,
@@ -16432,7 +16432,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 23.0,
+   "pe": 22.6,
    "ai": false,
    "pd": "2026-12-24",
    "price": 182.76,
@@ -17413,38 +17413,6 @@
    "rating": "HOLD"
   },
   {
-   "ticker": "AGN.AS",
-   "name": "AEGON",
-   "country": "Netherlands",
-   "sector": "Financial Services",
-   "marketCap": 12710211624,
-   "currency": "EUR",
-   "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 13.6,
-   "ai": false,
-   "pd": "2026-12-24",
-   "price": 8.15,
-   "jaren": {
-    "2022": 12.54,
-    "2023": 17.34,
-    "2024": 15.44,
-    "2025": 23.42
-   },
-   "d1": 1.24,
-   "w1": 6.29,
-   "m1": 7.67,
-   "m3": 4.87,
-   "ytd": 29.72,
-   "y1": 31.34,
-   "y5": 144.34,
-   "high52": 8.16,
-   "fromHigh": 0.17,
-   "aex": true,
-   "rank": 541,
-   "rating": "NO RATING"
-  },
-  {
    "ticker": "HII",
    "name": "Huntington Ingalls Industries, ",
    "country": "United States",
@@ -17473,8 +17441,40 @@
    "high52": 453.75,
    "fromHigh": 29.0,
    "sp": true,
-   "rank": 542,
+   "rank": 541,
    "rating": "HOLD"
+  },
+  {
+   "ticker": "AGN.AS",
+   "name": "AEGON",
+   "country": "Netherlands",
+   "sector": "Financial Services",
+   "marketCap": 12672222335,
+   "currency": "EUR",
+   "beurs": "Amsterdam",
+   "usd": 1.06746376,
+   "pe": 13.8,
+   "ai": false,
+   "pd": "2026-12-24",
+   "price": 8.15,
+   "jaren": {
+    "2022": 12.54,
+    "2023": 17.34,
+    "2024": 15.44,
+    "2025": 23.42
+   },
+   "d1": 1.24,
+   "w1": 6.29,
+   "m1": 7.67,
+   "m3": 4.87,
+   "ytd": 29.72,
+   "y1": 31.34,
+   "y5": 144.34,
+   "high52": 8.16,
+   "fromHigh": 0.17,
+   "aex": true,
+   "rank": 542,
+   "rating": "NO RATING"
   },
   {
    "ticker": "DPZ",
@@ -17545,10 +17545,10 @@
    "name": "AKZO NOBEL",
    "country": "Netherlands",
    "sector": "Basic Materials",
-   "marketCap": 12287948416,
+   "marketCap": 12251221608,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
+   "usd": 1.06746376,
    "pe": 17.7,
    "ai": false,
    "pd": "2026-12-24",
@@ -17673,11 +17673,11 @@
    "name": "BE Semiconductor Industries N.V",
    "country": "Netherlands",
    "sector": "Technology",
-   "marketCap": 11888893734,
+   "marketCap": 11853360206,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 38.7,
+   "usd": 1.06746376,
+   "pe": 39.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 140.5,
@@ -17749,7 +17749,7 @@
     "2022": 9.37,
     "2023": 8.83,
     "2024": 18.19,
-    "2025": 22.02
+    "2025": 22.01
    },
    "d1": 1.31,
    "w1": 8.51,
@@ -18217,7 +18217,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 19.8,
+   "pe": 21.1,
    "ai": false,
    "pd": "2026-12-24",
    "price": 82.71,
@@ -18409,7 +18409,7 @@
    "currency": "USD",
    "beurs": "NYSE",
    "usd": 1.0,
-   "pe": 17.5,
+   "pe": 17.2,
    "ai": false,
    "pd": "2026-12-24",
    "price": 61.64,
@@ -18437,11 +18437,11 @@
    "name": "Randstad N.V.",
    "country": "Netherlands",
    "sector": "Industrials",
-   "marketCap": 8085006864,
+   "marketCap": 8060841909,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 22.3,
+   "usd": 1.06746376,
+   "pe": 22.4,
    "ai": false,
    "pd": "2026-12-24",
    "price": 43.04,
@@ -18501,11 +18501,11 @@
    "name": "IMCD",
    "country": "Netherlands",
    "sector": "Basic Materials",
-   "marketCap": 6306526550,
+   "marketCap": 6288969308,
    "currency": "EUR",
    "beurs": "Amsterdam",
-   "usd": 1.07066381,
-   "pe": 25.3,
+   "usd": 1.06746376,
+   "pe": 25.7,
    "ai": false,
    "pd": "2026-12-24",
    "price": 99.78,
@@ -18526,7 +18526,7 @@
    "fromHigh": 9.54,
    "aex": true,
    "rank": 574,
-   "rating": "HOLD"
+   "rating": "SELL"
   }
  ],
  "extras": [
@@ -23357,7 +23357,6 @@
    "name": "Bitcoin",
    "currency": "EUR",
    "spark": [
-    55164.0,
     54740.0,
     54277.0,
     54830.0,
@@ -23386,7 +23385,8 @@
     44825.0,
     44057.0,
     45968.0,
-    46255.0
+    46626.0,
+    46685.0
    ],
    "h": [
     [
@@ -29347,1279 +29347,1187 @@
     ],
     [
      "2026-12-25",
-     46255.0
+     46626.0
+    ],
+    [
+     "2026-12-26",
+     46685.0
     ]
    ],
-   "price": 46255.0,
+   "price": 46685.0,
    "jaren": {
     "2024": 134.51,
     "2025": -17.4
    },
-   "d1": 0.62,
-   "w1": 7.96,
-   "m1": -15.97,
-   "m3": -37.35,
-   "ytd": -37.89,
-   "y1": -37.54,
+   "d1": 0.13,
+   "w1": 5.84,
+   "m1": -15.37,
+   "m3": -37.08,
+   "ytd": -37.31,
+   "y1": -37.08,
    "y5": null,
    "high52": 84147.0,
-   "fromHigh": 45.03,
+   "fromHigh": 44.52,
    "i": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "pts": [
      [
-      "24-12 03:50",
-      44102.0
+      "25-12 03:45",
+      46149.0
      ],
      [
-      "24-12 03:55",
-      44094.0
+      "25-12 03:50",
+      46127.0
      ],
      [
-      "24-12 04:00",
-      44048.0
+      "25-12 03:55",
+      46111.0
      ],
      [
-      "24-12 04:05",
-      44028.0
+      "25-12 04:00",
+      46030.0
      ],
      [
-      "24-12 04:10",
-      44093.0
-     ],
-     [
-      "24-12 04:15",
-      44047.0
-     ],
-     [
-      "24-12 04:20",
-      44034.0
-     ],
-     [
-      "24-12 04:25",
-      44012.0
-     ],
-     [
-      "24-12 04:30",
-      43960.0
-     ],
-     [
-      "24-12 04:35",
-      43980.0
-     ],
-     [
-      "24-12 04:40",
-      43993.0
-     ],
-     [
-      "24-12 04:45",
-      44017.0
-     ],
-     [
-      "24-12 04:50",
-      44055.0
-     ],
-     [
-      "24-12 04:55",
-      44054.0
-     ],
-     [
-      "24-12 05:00",
-      44082.0
-     ],
-     [
-      "24-12 05:05",
-      44076.0
-     ],
-     [
-      "24-12 05:10",
-      44148.0
-     ],
-     [
-      "24-12 05:15",
-      44144.0
-     ],
-     [
-      "24-12 05:20",
-      44145.0
-     ],
-     [
-      "24-12 05:25",
-      44116.0
-     ],
-     [
-      "24-12 05:30",
-      44138.0
-     ],
-     [
-      "24-12 05:35",
-      44119.0
-     ],
-     [
-      "24-12 05:40",
-      44123.0
-     ],
-     [
-      "24-12 05:45",
-      44106.0
-     ],
-     [
-      "24-12 05:50",
-      44205.0
-     ],
-     [
-      "24-12 05:55",
-      44158.0
-     ],
-     [
-      "24-12 06:00",
-      44165.0
-     ],
-     [
-      "24-12 06:05",
-      44136.0
-     ],
-     [
-      "24-12 06:10",
-      44165.0
-     ],
-     [
-      "24-12 06:15",
-      44202.0
-     ],
-     [
-      "24-12 06:20",
-      44311.0
-     ],
-     [
-      "24-12 06:25",
-      44345.0
-     ],
-     [
-      "24-12 06:30",
-      44438.0
-     ],
-     [
-      "24-12 06:35",
-      44348.0
-     ],
-     [
-      "24-12 06:40",
-      44462.0
-     ],
-     [
-      "24-12 06:45",
-      44473.0
-     ],
-     [
-      "24-12 06:50",
-      44710.0
-     ],
-     [
-      "24-12 06:55",
-      44635.0
-     ],
-     [
-      "24-12 07:00",
-      44590.0
-     ],
-     [
-      "24-12 07:05",
-      44597.0
-     ],
-     [
-      "24-12 07:10",
-      44696.0
-     ],
-     [
-      "24-12 07:15",
-      44758.0
-     ],
-     [
-      "24-12 07:20",
-      44822.0
-     ],
-     [
-      "24-12 07:25",
-      44730.0
-     ],
-     [
-      "24-12 07:30",
-      44710.0
-     ],
-     [
-      "24-12 07:35",
-      44722.0
-     ],
-     [
-      "24-12 07:40",
-      44695.0
-     ],
-     [
-      "24-12 07:45",
-      44536.0
-     ],
-     [
-      "24-12 07:50",
-      44462.0
-     ],
-     [
-      "24-12 07:55",
-      44524.0
-     ],
-     [
-      "24-12 08:00",
-      44571.0
-     ],
-     [
-      "24-12 08:05",
-      44651.0
-     ],
-     [
-      "24-12 08:10",
-      44652.0
-     ],
-     [
-      "24-12 08:15",
-      44624.0
-     ],
-     [
-      "24-12 08:20",
-      44702.0
-     ],
-     [
-      "24-12 08:25",
-      44731.0
-     ],
-     [
-      "24-12 08:30",
-      44650.0
-     ],
-     [
-      "24-12 08:35",
-      44752.0
-     ],
-     [
-      "24-12 08:40",
-      44702.0
-     ],
-     [
-      "24-12 08:45",
-      44728.0
-     ],
-     [
-      "24-12 08:50",
-      44722.0
-     ],
-     [
-      "24-12 08:55",
-      44695.0
-     ],
-     [
-      "24-12 09:00",
-      44822.0
-     ],
-     [
-      "24-12 09:05",
-      44799.0
-     ],
-     [
-      "24-12 09:10",
-      44859.0
-     ],
-     [
-      "24-12 09:15",
-      44891.0
-     ],
-     [
-      "24-12 09:20",
-      44971.0
-     ],
-     [
-      "24-12 09:25",
-      44955.0
-     ],
-     [
-      "24-12 09:30",
-      45117.0
-     ],
-     [
-      "24-12 09:35",
-      45085.0
-     ],
-     [
-      "24-12 09:40",
-      44952.0
-     ],
-     [
-      "24-12 09:45",
-      44898.0
-     ],
-     [
-      "24-12 09:50",
-      44974.0
-     ],
-     [
-      "24-12 09:55",
-      45003.0
-     ],
-     [
-      "24-12 10:00",
-      44972.0
-     ],
-     [
-      "24-12 10:05",
-      45014.0
-     ],
-     [
-      "24-12 10:10",
-      45049.0
-     ],
-     [
-      "24-12 10:15",
-      45120.0
-     ],
-     [
-      "24-12 10:20",
-      45068.0
-     ],
-     [
-      "24-12 10:25",
-      45105.0
-     ],
-     [
-      "24-12 10:30",
-      45173.0
-     ],
-     [
-      "24-12 10:35",
-      45138.0
-     ],
-     [
-      "24-12 10:40",
-      45137.0
-     ],
-     [
-      "24-12 10:45",
-      45123.0
-     ],
-     [
-      "24-12 10:50",
-      45174.0
-     ],
-     [
-      "24-12 10:55",
-      45138.0
-     ],
-     [
-      "24-12 11:00",
-      45136.0
-     ],
-     [
-      "24-12 11:05",
-      45105.0
-     ],
-     [
-      "24-12 11:10",
-      45168.0
-     ],
-     [
-      "24-12 11:15",
-      45075.0
-     ],
-     [
-      "24-12 11:20",
-      45112.0
-     ],
-     [
-      "24-12 11:25",
-      45173.0
-     ],
-     [
-      "24-12 11:30",
-      45192.0
-     ],
-     [
-      "24-12 11:35",
-      45257.0
-     ],
-     [
-      "24-12 11:40",
-      45194.0
-     ],
-     [
-      "24-12 11:45",
-      45232.0
-     ],
-     [
-      "24-12 11:50",
-      45126.0
-     ],
-     [
-      "24-12 11:55",
-      45113.0
-     ],
-     [
-      "24-12 12:00",
-      45007.0
-     ],
-     [
-      "24-12 12:05",
-      45133.0
-     ],
-     [
-      "24-12 12:10",
-      45106.0
-     ],
-     [
-      "24-12 12:15",
-      45178.0
-     ],
-     [
-      "24-12 12:20",
-      45088.0
-     ],
-     [
-      "24-12 12:25",
-      45117.0
-     ],
-     [
-      "24-12 12:30",
-      45196.0
-     ],
-     [
-      "24-12 12:35",
-      45212.0
-     ],
-     [
-      "24-12 12:40",
-      45162.0
-     ],
-     [
-      "24-12 12:45",
-      45078.0
-     ],
-     [
-      "24-12 12:50",
-      45122.0
-     ],
-     [
-      "24-12 12:55",
-      45164.0
-     ],
-     [
-      "24-12 13:00",
-      45131.0
-     ],
-     [
-      "24-12 13:05",
-      45160.0
-     ],
-     [
-      "24-12 13:10",
-      45134.0
-     ],
-     [
-      "24-12 13:15",
-      45087.0
-     ],
-     [
-      "24-12 13:20",
-      45193.0
-     ],
-     [
-      "24-12 13:25",
-      45217.0
-     ],
-     [
-      "24-12 13:30",
-      45244.0
-     ],
-     [
-      "24-12 13:35",
-      45286.0
-     ],
-     [
-      "24-12 13:40",
-      45309.0
-     ],
-     [
-      "24-12 13:45",
-      45270.0
-     ],
-     [
-      "24-12 13:50",
-      45309.0
-     ],
-     [
-      "24-12 13:55",
-      45335.0
-     ],
-     [
-      "24-12 14:00",
-      45525.0
-     ],
-     [
-      "24-12 14:05",
-      45387.0
-     ],
-     [
-      "24-12 14:10",
-      45364.0
-     ],
-     [
-      "24-12 14:15",
-      45398.0
-     ],
-     [
-      "24-12 14:20",
-      45292.0
-     ],
-     [
-      "24-12 14:25",
-      45432.0
-     ],
-     [
-      "24-12 14:30",
-      45401.0
-     ],
-     [
-      "24-12 14:35",
-      45447.0
-     ],
-     [
-      "24-12 14:40",
-      45492.0
-     ],
-     [
-      "24-12 14:45",
-      45422.0
-     ],
-     [
-      "24-12 14:50",
-      45462.0
-     ],
-     [
-      "24-12 14:55",
-      45369.0
-     ],
-     [
-      "24-12 15:00",
-      45285.0
-     ],
-     [
-      "24-12 15:05",
-      45263.0
-     ],
-     [
-      "24-12 15:10",
-      45357.0
-     ],
-     [
-      "24-12 15:15",
-      45299.0
-     ],
-     [
-      "24-12 15:20",
-      45241.0
-     ],
-     [
-      "24-12 15:25",
-      45163.0
-     ],
-     [
-      "24-12 15:30",
-      45090.0
-     ],
-     [
-      "24-12 15:35",
-      45127.0
-     ],
-     [
-      "24-12 15:40",
-      45244.0
-     ],
-     [
-      "24-12 15:45",
-      45558.0
-     ],
-     [
-      "24-12 15:50",
-      45652.0
-     ],
-     [
-      "24-12 15:55",
-      45723.0
-     ],
-     [
-      "24-12 16:00",
-      45749.0
-     ],
-     [
-      "24-12 16:05",
-      46176.0
-     ],
-     [
-      "24-12 16:10",
-      46530.0
-     ],
-     [
-      "24-12 16:15",
-      45920.0
-     ],
-     [
-      "24-12 16:20",
-      46142.0
-     ],
-     [
-      "24-12 16:25",
-      46234.0
-     ],
-     [
-      "24-12 16:30",
-      46160.0
-     ],
-     [
-      "24-12 16:35",
-      45969.0
-     ],
-     [
-      "24-12 16:40",
-      46018.0
-     ],
-     [
-      "24-12 16:45",
-      45938.0
-     ],
-     [
-      "24-12 16:50",
-      46207.0
-     ],
-     [
-      "24-12 16:55",
+      "25-12 04:05",
       46084.0
      ],
      [
-      "24-12 17:00",
-      46143.0
+      "25-12 04:10",
+      46026.0
      ],
      [
-      "24-12 17:05",
-      46390.0
+      "25-12 04:15",
+      46127.0
      ],
      [
-      "24-12 17:10",
-      46322.0
+      "25-12 04:20",
+      46082.0
      ],
      [
-      "24-12 17:15",
-      46521.0
+      "25-12 04:25",
+      46012.0
      ],
      [
-      "24-12 17:20",
-      46444.0
+      "25-12 04:30",
+      46008.0
      ],
      [
-      "24-12 17:25",
-      46347.0
+      "25-12 04:35",
+      46102.0
      ],
      [
-      "24-12 17:30",
-      46468.0
+      "25-12 04:40",
+      46187.0
      ],
      [
-      "24-12 17:35",
-      46541.0
+      "25-12 04:45",
+      46153.0
      ],
      [
-      "24-12 17:40",
-      46516.0
+      "25-12 04:50",
+      46133.0
      ],
      [
-      "24-12 17:45",
-      46513.0
+      "25-12 04:55",
+      46134.0
      ],
      [
-      "24-12 17:50",
-      46494.0
+      "25-12 05:00",
+      46131.0
      ],
      [
-      "24-12 17:55",
-      46465.0
+      "25-12 05:05",
+      46069.0
      ],
      [
-      "24-12 18:00",
-      46311.0
+      "25-12 05:10",
+      46075.0
      ],
      [
-      "24-12 18:05",
-      46500.0
+      "25-12 05:15",
+      46076.0
      ],
      [
-      "24-12 18:10",
-      46437.0
+      "25-12 05:20",
+      46036.0
      ],
      [
-      "24-12 18:15",
-      46543.0
+      "25-12 05:25",
+      46031.0
      ],
      [
-      "24-12 18:20",
-      46426.0
+      "25-12 05:30",
+      46083.0
      ],
      [
-      "24-12 18:25",
-      46382.0
+      "25-12 05:35",
+      46096.0
      ],
      [
-      "24-12 18:30",
-      46330.0
+      "25-12 05:40",
+      46093.0
      ],
      [
-      "24-12 18:35",
-      46528.0
+      "25-12 05:45",
+      46131.0
      ],
      [
-      "24-12 18:40",
-      46473.0
+      "25-12 05:50",
+      46096.0
      ],
      [
-      "24-12 18:45",
-      46349.0
+      "25-12 05:55",
+      46102.0
      ],
      [
-      "24-12 18:50",
-      46202.0
+      "25-12 06:00",
+      46229.0
      ],
      [
-      "24-12 18:55",
-      46270.0
-     ],
-     [
-      "24-12 19:00",
-      46003.0
-     ],
-     [
-      "24-12 19:05",
-      45988.0
-     ],
-     [
-      "24-12 19:10",
-      45920.0
-     ],
-     [
-      "24-12 19:15",
-      45707.0
-     ],
-     [
-      "24-12 19:20",
-      45580.0
-     ],
-     [
-      "24-12 19:25",
-      45654.0
-     ],
-     [
-      "24-12 19:30",
-      45600.0
-     ],
-     [
-      "24-12 19:35",
-      45406.0
-     ],
-     [
-      "24-12 19:40",
-      45372.0
-     ],
-     [
-      "24-12 19:45",
-      45451.0
-     ],
-     [
-      "24-12 19:50",
-      45377.0
-     ],
-     [
-      "24-12 19:55",
-      45442.0
-     ],
-     [
-      "24-12 20:00",
-      45339.0
-     ],
-     [
-      "24-12 20:05",
-      45170.0
-     ],
-     [
-      "24-12 20:10",
-      45200.0
-     ],
-     [
-      "24-12 20:15",
-      45208.0
-     ],
-     [
-      "24-12 20:20",
-      45255.0
-     ],
-     [
-      "24-12 20:25",
-      45227.0
-     ],
-     [
-      "24-12 20:30",
-      45220.0
-     ],
-     [
-      "24-12 20:35",
-      45280.0
-     ],
-     [
-      "24-12 20:40",
-      45137.0
-     ],
-     [
-      "24-12 20:45",
-      45100.0
-     ],
-     [
-      "24-12 20:50",
-      45128.0
-     ],
-     [
-      "24-12 20:55",
-      45146.0
-     ],
-     [
-      "24-12 21:00",
-      45130.0
-     ],
-     [
-      "24-12 21:05",
-      45130.0
-     ],
-     [
-      "24-12 21:10",
-      45030.0
-     ],
-     [
-      "24-12 21:15",
-      45210.0
-     ],
-     [
-      "24-12 21:20",
-      45194.0
-     ],
-     [
-      "24-12 21:25",
-      45144.0
-     ],
-     [
-      "24-12 21:30",
-      45151.0
-     ],
-     [
-      "24-12 21:35",
-      45209.0
-     ],
-     [
-      "24-12 21:40",
-      45230.0
-     ],
-     [
-      "24-12 21:45",
-      45170.0
-     ],
-     [
-      "24-12 21:50",
-      45243.0
-     ],
-     [
-      "24-12 21:55",
-      45370.0
-     ],
-     [
-      "24-12 22:00",
-      45357.0
-     ],
-     [
-      "24-12 22:05",
-      45228.0
-     ],
-     [
-      "24-12 22:10",
-      45336.0
-     ],
-     [
-      "24-12 22:15",
-      45272.0
-     ],
-     [
-      "24-12 22:20",
-      45271.0
-     ],
-     [
-      "24-12 22:25",
-      45300.0
-     ],
-     [
-      "24-12 22:30",
-      45295.0
-     ],
-     [
-      "24-12 22:35",
-      45235.0
-     ],
-     [
-      "24-12 22:40",
-      45244.0
-     ],
-     [
-      "24-12 22:45",
-      45318.0
-     ],
-     [
-      "24-12 22:50",
-      45364.0
-     ],
-     [
-      "24-12 22:55",
-      45376.0
-     ],
-     [
-      "24-12 23:00",
-      45416.0
-     ],
-     [
-      "24-12 23:05",
-      45503.0
-     ],
-     [
-      "24-12 23:10",
-      45627.0
-     ],
-     [
-      "24-12 23:15",
-      45837.0
-     ],
-     [
-      "24-12 23:20",
-      46079.0
-     ],
-     [
-      "24-12 23:25",
-      46155.0
-     ],
-     [
-      "24-12 23:30",
-      46047.0
-     ],
-     [
-      "24-12 23:35",
-      45846.0
-     ],
-     [
-      "24-12 23:40",
-      45709.0
-     ],
-     [
-      "24-12 23:45",
-      45647.0
-     ],
-     [
-      "24-12 23:50",
-      45958.0
-     ],
-     [
-      "24-12 23:55",
-      45825.0
-     ],
-     [
-      "25-12 00:00",
-      45894.0
-     ],
-     [
-      "25-12 00:05",
-      45916.0
-     ],
-     [
-      "25-12 00:10",
-      45893.0
-     ],
-     [
-      "25-12 00:15",
-      45880.0
-     ],
-     [
-      "25-12 00:20",
-      45828.0
-     ],
-     [
-      "25-12 00:25",
-      45894.0
-     ],
-     [
-      "25-12 00:30",
-      46052.0
-     ],
-     [
-      "25-12 00:35",
-      46019.0
-     ],
-     [
-      "25-12 00:40",
-      46081.0
-     ],
-     [
-      "25-12 00:45",
-      46051.0
-     ],
-     [
-      "25-12 00:50",
-      46065.0
-     ],
-     [
-      "25-12 00:55",
-      45968.0
-     ],
-     [
-      "25-12 01:00",
-      45943.0
-     ],
-     [
-      "25-12 01:05",
-      45888.0
-     ],
-     [
-      "25-12 01:10",
-      45883.0
-     ],
-     [
-      "25-12 01:15",
-      46035.0
-     ],
-     [
-      "25-12 01:20",
-      45968.0
-     ],
-     [
-      "25-12 01:25",
-      45945.0
-     ],
-     [
-      "25-12 01:30",
-      46019.0
-     ],
-     [
-      "25-12 01:35",
-      45954.0
-     ],
-     [
-      "25-12 01:40",
-      46037.0
-     ],
-     [
-      "25-12 01:45",
-      46146.0
-     ],
-     [
-      "25-12 01:50",
-      46106.0
-     ],
-     [
-      "25-12 01:55",
-      46079.0
-     ],
-     [
-      "25-12 02:00",
-      46156.0
-     ],
-     [
-      "25-12 02:05",
-      46250.0
-     ],
-     [
-      "25-12 02:10",
-      46247.0
-     ],
-     [
-      "25-12 02:15",
-      46219.0
-     ],
-     [
-      "25-12 02:20",
-      46176.0
-     ],
-     [
-      "25-12 02:25",
-      46065.0
-     ],
-     [
-      "25-12 02:30",
-      46119.0
-     ],
-     [
-      "25-12 02:35",
-      46195.0
-     ],
-     [
-      "25-12 02:40",
-      46196.0
-     ],
-     [
-      "25-12 02:45",
-      46236.0
-     ],
-     [
-      "25-12 02:50",
-      46270.0
-     ],
-     [
-      "25-12 02:55",
-      46275.0
-     ],
-     [
-      "25-12 03:00",
+      "25-12 06:05",
       46284.0
      ],
      [
-      "25-12 03:05",
-      46310.0
-     ],
-     [
-      "25-12 03:10",
-      46230.0
-     ],
-     [
-      "25-12 03:15",
-      46211.0
-     ],
-     [
-      "25-12 03:20",
-      46180.0
-     ],
-     [
-      "25-12 03:25",
-      46240.0
-     ],
-     [
-      "25-12 03:30",
+      "25-12 06:10",
       46299.0
      ],
      [
-      "25-12 03:35",
-      46283.0
+      "25-12 06:15",
+      46412.0
      ],
      [
-      "25-12 03:40",
-      46236.0
+      "25-12 06:20",
+      46361.0
      ],
      [
-      "25-12 03:45",
-      46169.0
+      "25-12 06:25",
+      46445.0
+     ],
+     [
+      "25-12 06:30",
+      46491.0
+     ],
+     [
+      "25-12 06:35",
+      46475.0
+     ],
+     [
+      "25-12 06:40",
+      46453.0
+     ],
+     [
+      "25-12 06:45",
+      46507.0
+     ],
+     [
+      "25-12 06:50",
+      46391.0
+     ],
+     [
+      "25-12 06:55",
+      46429.0
+     ],
+     [
+      "25-12 07:00",
+      46521.0
+     ],
+     [
+      "25-12 07:05",
+      46498.0
+     ],
+     [
+      "25-12 07:10",
+      46435.0
+     ],
+     [
+      "25-12 07:15",
+      46494.0
+     ],
+     [
+      "25-12 07:20",
+      46463.0
+     ],
+     [
+      "25-12 07:25",
+      46466.0
+     ],
+     [
+      "25-12 07:30",
+      46499.0
+     ],
+     [
+      "25-12 07:35",
+      46452.0
+     ],
+     [
+      "25-12 07:40",
+      46417.0
+     ],
+     [
+      "25-12 07:45",
+      46450.0
+     ],
+     [
+      "25-12 07:50",
+      46455.0
+     ],
+     [
+      "25-12 07:55",
+      46460.0
+     ],
+     [
+      "25-12 08:00",
+      46449.0
+     ],
+     [
+      "25-12 08:05",
+      46530.0
+     ],
+     [
+      "25-12 08:10",
+      46506.0
+     ],
+     [
+      "25-12 08:15",
+      46499.0
+     ],
+     [
+      "25-12 08:20",
+      46433.0
+     ],
+     [
+      "25-12 08:25",
+      46229.0
+     ],
+     [
+      "25-12 08:30",
+      46356.0
+     ],
+     [
+      "25-12 08:35",
+      46347.0
+     ],
+     [
+      "25-12 08:40",
+      46267.0
+     ],
+     [
+      "25-12 08:45",
+      46505.0
+     ],
+     [
+      "25-12 08:50",
+      46852.0
+     ],
+     [
+      "25-12 08:55",
+      46539.0
+     ],
+     [
+      "25-12 09:00",
+      46630.0
+     ],
+     [
+      "25-12 09:05",
+      46624.0
+     ],
+     [
+      "25-12 09:10",
+      46440.0
+     ],
+     [
+      "25-12 09:15",
+      46402.0
+     ],
+     [
+      "25-12 09:20",
+      46424.0
+     ],
+     [
+      "25-12 09:25",
+      46541.0
+     ],
+     [
+      "25-12 09:30",
+      46541.0
+     ],
+     [
+      "25-12 09:35",
+      46528.0
+     ],
+     [
+      "25-12 09:40",
+      46582.0
+     ],
+     [
+      "25-12 09:45",
+      46643.0
+     ],
+     [
+      "25-12 09:50",
+      46713.0
+     ],
+     [
+      "25-12 09:55",
+      46767.0
+     ],
+     [
+      "25-12 10:00",
+      46686.0
+     ],
+     [
+      "25-12 10:05",
+      46690.0
+     ],
+     [
+      "25-12 10:10",
+      46708.0
+     ],
+     [
+      "25-12 10:15",
+      46735.0
+     ],
+     [
+      "25-12 10:20",
+      46751.0
+     ],
+     [
+      "25-12 10:25",
+      46801.0
+     ],
+     [
+      "25-12 10:30",
+      46835.0
+     ],
+     [
+      "25-12 10:35",
+      46876.0
+     ],
+     [
+      "25-12 10:40",
+      46952.0
+     ],
+     [
+      "25-12 10:45",
+      47100.0
+     ],
+     [
+      "25-12 10:50",
+      46931.0
+     ],
+     [
+      "25-12 10:55",
+      47060.0
+     ],
+     [
+      "25-12 11:00",
+      47039.0
+     ],
+     [
+      "25-12 11:05",
+      46961.0
+     ],
+     [
+      "25-12 11:10",
+      47096.0
+     ],
+     [
+      "25-12 11:15",
+      47098.0
+     ],
+     [
+      "25-12 11:20",
+      47127.0
+     ],
+     [
+      "25-12 11:25",
+      47185.0
+     ],
+     [
+      "25-12 11:30",
+      47233.0
+     ],
+     [
+      "25-12 11:35",
+      47301.0
+     ],
+     [
+      "25-12 11:40",
+      47231.0
+     ],
+     [
+      "25-12 11:45",
+      47226.0
+     ],
+     [
+      "25-12 11:50",
+      47211.0
+     ],
+     [
+      "25-12 11:55",
+      47118.0
+     ],
+     [
+      "25-12 12:00",
+      46971.0
+     ],
+     [
+      "25-12 12:05",
+      46931.0
+     ],
+     [
+      "25-12 12:10",
+      46879.0
+     ],
+     [
+      "25-12 12:15",
+      46937.0
+     ],
+     [
+      "25-12 12:20",
+      47011.0
+     ],
+     [
+      "25-12 12:25",
+      46955.0
+     ],
+     [
+      "25-12 12:30",
+      47000.0
+     ],
+     [
+      "25-12 12:35",
+      46989.0
+     ],
+     [
+      "25-12 12:40",
+      47052.0
+     ],
+     [
+      "25-12 12:45",
+      47004.0
+     ],
+     [
+      "25-12 12:50",
+      47100.0
+     ],
+     [
+      "25-12 12:55",
+      47056.0
+     ],
+     [
+      "25-12 13:00",
+      47040.0
+     ],
+     [
+      "25-12 13:05",
+      47093.0
+     ],
+     [
+      "25-12 13:10",
+      47023.0
+     ],
+     [
+      "25-12 13:15",
+      46939.0
+     ],
+     [
+      "25-12 13:20",
+      46982.0
+     ],
+     [
+      "25-12 13:25",
+      47098.0
+     ],
+     [
+      "25-12 13:30",
+      47117.0
+     ],
+     [
+      "25-12 13:35",
+      47075.0
+     ],
+     [
+      "25-12 13:40",
+      47050.0
+     ],
+     [
+      "25-12 13:45",
+      46953.0
+     ],
+     [
+      "25-12 13:50",
+      46992.0
+     ],
+     [
+      "25-12 13:55",
+      46995.0
+     ],
+     [
+      "25-12 14:00",
+      46721.0
+     ],
+     [
+      "25-12 14:05",
+      46410.0
+     ],
+     [
+      "25-12 14:10",
+      46423.0
+     ],
+     [
+      "25-12 14:15",
+      46300.0
+     ],
+     [
+      "25-12 14:20",
+      46286.0
+     ],
+     [
+      "25-12 14:25",
+      46342.0
+     ],
+     [
+      "25-12 14:30",
+      46414.0
+     ],
+     [
+      "25-12 14:35",
+      46391.0
+     ],
+     [
+      "25-12 14:40",
+      46390.0
+     ],
+     [
+      "25-12 14:45",
+      46575.0
+     ],
+     [
+      "25-12 14:50",
+      46533.0
+     ],
+     [
+      "25-12 14:55",
+      46515.0
+     ],
+     [
+      "25-12 15:00",
+      46520.0
+     ],
+     [
+      "25-12 15:05",
+      46576.0
+     ],
+     [
+      "25-12 15:10",
+      46592.0
+     ],
+     [
+      "25-12 15:15",
+      46588.0
+     ],
+     [
+      "25-12 15:20",
+      46401.0
+     ],
+     [
+      "25-12 15:25",
+      46419.0
+     ],
+     [
+      "25-12 15:30",
+      46370.0
+     ],
+     [
+      "25-12 15:35",
+      46295.0
+     ],
+     [
+      "25-12 15:40",
+      46323.0
+     ],
+     [
+      "25-12 15:45",
+      46235.0
+     ],
+     [
+      "25-12 15:50",
+      46365.0
+     ],
+     [
+      "25-12 15:55",
+      46263.0
+     ],
+     [
+      "25-12 16:00",
+      46310.0
+     ],
+     [
+      "25-12 16:05",
+      46096.0
+     ],
+     [
+      "25-12 16:10",
+      46002.0
+     ],
+     [
+      "25-12 16:15",
+      46091.0
+     ],
+     [
+      "25-12 16:20",
+      46147.0
+     ],
+     [
+      "25-12 16:25",
+      46093.0
+     ],
+     [
+      "25-12 16:30",
+      46109.0
+     ],
+     [
+      "25-12 16:35",
+      46090.0
+     ],
+     [
+      "25-12 16:40",
+      46043.0
+     ],
+     [
+      "25-12 16:45",
+      46108.0
+     ],
+     [
+      "25-12 16:50",
+      46143.0
+     ],
+     [
+      "25-12 16:55",
+      46249.0
+     ],
+     [
+      "25-12 17:00",
+      46187.0
+     ],
+     [
+      "25-12 17:05",
+      46150.0
+     ],
+     [
+      "25-12 17:10",
+      46170.0
+     ],
+     [
+      "25-12 17:15",
+      46275.0
+     ],
+     [
+      "25-12 17:20",
+      46222.0
+     ],
+     [
+      "25-12 17:25",
+      46214.0
+     ],
+     [
+      "25-12 17:30",
+      46217.0
+     ],
+     [
+      "25-12 17:35",
+      46183.0
+     ],
+     [
+      "25-12 17:40",
+      46156.0
+     ],
+     [
+      "25-12 17:45",
+      46239.0
+     ],
+     [
+      "25-12 17:50",
+      46237.0
+     ],
+     [
+      "25-12 17:55",
+      46341.0
+     ],
+     [
+      "25-12 18:00",
+      46334.0
+     ],
+     [
+      "25-12 18:05",
+      46351.0
+     ],
+     [
+      "25-12 18:10",
+      46322.0
+     ],
+     [
+      "25-12 18:15",
+      46254.0
+     ],
+     [
+      "25-12 18:20",
+      46310.0
+     ],
+     [
+      "25-12 18:25",
+      46258.0
+     ],
+     [
+      "25-12 18:30",
+      46181.0
+     ],
+     [
+      "25-12 18:35",
+      46172.0
+     ],
+     [
+      "25-12 18:40",
+      46174.0
+     ],
+     [
+      "25-12 18:45",
+      46230.0
+     ],
+     [
+      "25-12 18:50",
+      46217.0
+     ],
+     [
+      "25-12 18:55",
+      46214.0
+     ],
+     [
+      "25-12 19:00",
+      46175.0
+     ],
+     [
+      "25-12 19:05",
+      46186.0
+     ],
+     [
+      "25-12 19:10",
+      46174.0
+     ],
+     [
+      "25-12 19:15",
+      46311.0
+     ],
+     [
+      "25-12 19:20",
+      46279.0
+     ],
+     [
+      "25-12 19:25",
+      46281.0
+     ],
+     [
+      "25-12 19:30",
+      46296.0
+     ],
+     [
+      "25-12 19:35",
+      46250.0
+     ],
+     [
+      "25-12 19:40",
+      46254.0
+     ],
+     [
+      "25-12 19:45",
+      46256.0
+     ],
+     [
+      "25-12 19:50",
+      46290.0
+     ],
+     [
+      "25-12 19:55",
+      46300.0
+     ],
+     [
+      "25-12 20:00",
+      46276.0
+     ],
+     [
+      "25-12 20:05",
+      46257.0
+     ],
+     [
+      "25-12 20:10",
+      46206.0
+     ],
+     [
+      "25-12 20:15",
+      46214.0
+     ],
+     [
+      "25-12 20:20",
+      46188.0
+     ],
+     [
+      "25-12 20:25",
+      46212.0
+     ],
+     [
+      "25-12 20:30",
+      46302.0
+     ],
+     [
+      "25-12 20:35",
+      46269.0
+     ],
+     [
+      "25-12 20:40",
+      46261.0
+     ],
+     [
+      "25-12 20:45",
+      46284.0
+     ],
+     [
+      "25-12 20:50",
+      46292.0
+     ],
+     [
+      "25-12 20:55",
+      46270.0
+     ],
+     [
+      "25-12 21:00",
+      46277.0
+     ],
+     [
+      "25-12 21:05",
+      46262.0
+     ],
+     [
+      "25-12 21:10",
+      46171.0
+     ],
+     [
+      "25-12 21:15",
+      46144.0
+     ],
+     [
+      "25-12 21:20",
+      46211.0
+     ],
+     [
+      "25-12 21:25",
+      46182.0
+     ],
+     [
+      "25-12 21:30",
+      46095.0
+     ],
+     [
+      "25-12 21:35",
+      46198.0
+     ],
+     [
+      "25-12 21:40",
+      46239.0
+     ],
+     [
+      "25-12 21:45",
+      46193.0
+     ],
+     [
+      "25-12 21:50",
+      46200.0
+     ],
+     [
+      "25-12 21:55",
+      46216.0
+     ],
+     [
+      "25-12 22:00",
+      46218.0
+     ],
+     [
+      "25-12 22:05",
+      46265.0
+     ],
+     [
+      "25-12 22:10",
+      46293.0
+     ],
+     [
+      "25-12 22:15",
+      46251.0
+     ],
+     [
+      "25-12 22:20",
+      46290.0
+     ],
+     [
+      "25-12 22:25",
+      46498.0
+     ],
+     [
+      "25-12 22:30",
+      46537.0
+     ],
+     [
+      "25-12 22:35",
+      46710.0
+     ],
+     [
+      "25-12 22:40",
+      46545.0
+     ],
+     [
+      "25-12 22:45",
+      46522.0
+     ],
+     [
+      "25-12 22:50",
+      46489.0
+     ],
+     [
+      "25-12 22:55",
+      46554.0
+     ],
+     [
+      "25-12 23:00",
+      46784.0
+     ],
+     [
+      "25-12 23:05",
+      46919.0
+     ],
+     [
+      "25-12 23:10",
+      46841.0
+     ],
+     [
+      "25-12 23:15",
+      46846.0
+     ],
+     [
+      "25-12 23:20",
+      46815.0
+     ],
+     [
+      "25-12 23:25",
+      46570.0
+     ],
+     [
+      "25-12 23:30",
+      46616.0
+     ],
+     [
+      "25-12 23:35",
+      46608.0
+     ],
+     [
+      "25-12 23:40",
+      46577.0
+     ],
+     [
+      "25-12 23:45",
+      46464.0
+     ],
+     [
+      "25-12 23:50",
+      46607.0
+     ],
+     [
+      "25-12 23:55",
+      46661.0
+     ],
+     [
+      "26-12 00:00",
+      46725.0
+     ],
+     [
+      "26-12 00:05",
+      46725.0
+     ],
+     [
+      "26-12 00:10",
+      46710.0
+     ],
+     [
+      "26-12 00:15",
+      46660.0
+     ],
+     [
+      "26-12 00:20",
+      46605.0
+     ],
+     [
+      "26-12 00:25",
+      46585.0
+     ],
+     [
+      "26-12 00:30",
+      46625.0
+     ],
+     [
+      "26-12 00:35",
+      46609.0
+     ],
+     [
+      "26-12 00:40",
+      46688.0
+     ],
+     [
+      "26-12 00:45",
+      46654.0
+     ],
+     [
+      "26-12 00:50",
+      46657.0
+     ],
+     [
+      "26-12 00:55",
+      46626.0
+     ],
+     [
+      "26-12 01:00",
+      46614.0
+     ],
+     [
+      "26-12 01:05",
+      46548.0
+     ],
+     [
+      "26-12 01:10",
+      46516.0
+     ],
+     [
+      "26-12 01:15",
+      46549.0
+     ],
+     [
+      "26-12 01:20",
+      46537.0
+     ],
+     [
+      "26-12 01:25",
+      46553.0
+     ],
+     [
+      "26-12 01:30",
+      46677.0
+     ],
+     [
+      "26-12 01:35",
+      46659.0
+     ],
+     [
+      "26-12 01:40",
+      46672.0
+     ],
+     [
+      "26-12 01:45",
+      46688.0
+     ],
+     [
+      "26-12 01:50",
+      46710.0
+     ],
+     [
+      "26-12 01:55",
+      46657.0
+     ],
+     [
+      "26-12 02:00",
+      46629.0
+     ],
+     [
+      "26-12 02:05",
+      46573.0
+     ],
+     [
+      "26-12 02:10",
+      46595.0
+     ],
+     [
+      "26-12 02:15",
+      46673.0
+     ],
+     [
+      "26-12 02:20",
+      46761.0
+     ],
+     [
+      "26-12 02:25",
+      46750.0
+     ],
+     [
+      "26-12 02:30",
+      46749.0
+     ],
+     [
+      "26-12 02:35",
+      46805.0
+     ],
+     [
+      "26-12 02:40",
+      46738.0
+     ],
+     [
+      "26-12 02:45",
+      46773.0
+     ],
+     [
+      "26-12 02:50",
+      46746.0
+     ],
+     [
+      "26-12 02:55",
+      46735.0
+     ],
+     [
+      "26-12 03:00",
+      46751.0
+     ],
+     [
+      "26-12 03:05",
+      46713.0
+     ],
+     [
+      "26-12 03:10",
+      46701.0
+     ],
+     [
+      "26-12 03:15",
+      46791.0
+     ],
+     [
+      "26-12 03:20",
+      46771.0
+     ],
+     [
+      "26-12 03:25",
+      46787.0
+     ],
+     [
+      "26-12 03:30",
+      46800.0
+     ],
+     [
+      "26-12 03:35",
+      46708.0
+     ],
+     [
+      "26-12 03:40",
+      46675.0
      ]
     ],
     "h24": true
    },
    "w": {
     "pts": [
-     [
-      "18-12 04:00",
-      41647.0
-     ],
-     [
-      "18-12 05:00",
-      41552.0
-     ],
-     [
-      "18-12 06:00",
-      41718.0
-     ],
-     [
-      "18-12 07:00",
-      41716.0
-     ],
-     [
-      "18-12 08:00",
-      41767.0
-     ],
-     [
-      "18-12 09:00",
-      41679.0
-     ],
-     [
-      "18-12 10:00",
-      41368.0
-     ],
-     [
-      "18-12 11:00",
-      41601.0
-     ],
-     [
-      "18-12 12:00",
-      41530.0
-     ],
-     [
-      "18-12 13:00",
-      41364.0
-     ],
-     [
-      "18-12 14:00",
-      41216.0
-     ],
-     [
-      "18-12 15:00",
-      41925.0
-     ],
-     [
-      "18-12 16:00",
-      42457.0
-     ],
-     [
-      "18-12 17:00",
-      42505.0
-     ],
-     [
-      "18-12 18:00",
-      42683.0
-     ],
-     [
-      "18-12 19:00",
-      42835.0
-     ],
-     [
-      "18-12 20:00",
-      42806.0
-     ],
-     [
-      "18-12 21:00",
-      42792.0
-     ],
-     [
-      "18-12 22:00",
-      43113.0
-     ],
-     [
-      "18-12 23:00",
-      42831.0
-     ],
-     [
-      "19-12 00:00",
-      42845.0
-     ],
-     [
-      "19-12 01:00",
-      43331.0
-     ],
-     [
-      "19-12 02:00",
-      44052.0
-     ],
-     [
-      "19-12 03:00",
-      43807.0
-     ],
      [
       "19-12 04:00",
       43948.0
@@ -31194,7 +31102,103 @@
      ],
      [
       "25-12 03:00",
-      46169.0
+      46111.0
+     ],
+     [
+      "25-12 04:00",
+      46134.0
+     ],
+     [
+      "25-12 05:00",
+      46102.0
+     ],
+     [
+      "25-12 06:00",
+      46429.0
+     ],
+     [
+      "25-12 07:00",
+      46460.0
+     ],
+     [
+      "25-12 08:00",
+      46539.0
+     ],
+     [
+      "25-12 09:00",
+      46767.0
+     ],
+     [
+      "25-12 10:00",
+      47060.0
+     ],
+     [
+      "25-12 11:00",
+      47118.0
+     ],
+     [
+      "25-12 12:00",
+      47056.0
+     ],
+     [
+      "25-12 13:00",
+      46995.0
+     ],
+     [
+      "25-12 14:00",
+      46515.0
+     ],
+     [
+      "25-12 15:00",
+      46263.0
+     ],
+     [
+      "25-12 16:00",
+      46249.0
+     ],
+     [
+      "25-12 17:00",
+      46341.0
+     ],
+     [
+      "25-12 18:00",
+      46214.0
+     ],
+     [
+      "25-12 19:00",
+      46300.0
+     ],
+     [
+      "25-12 20:00",
+      46270.0
+     ],
+     [
+      "25-12 21:00",
+      46216.0
+     ],
+     [
+      "25-12 22:00",
+      46554.0
+     ],
+     [
+      "25-12 23:00",
+      46661.0
+     ],
+     [
+      "26-12 00:00",
+      46626.0
+     ],
+     [
+      "26-12 01:00",
+      46657.0
+     ],
+     [
+      "26-12 02:00",
+      46735.0
+     ],
+     [
+      "26-12 03:00",
+      46675.0
      ]
     ]
    }
@@ -31223,8 +31227,8 @@
    "JPM",
    "AMD",
    "XOM",
-   "000660.KS",
    "JNJ",
+   "000660.KS",
    "MA",
    "CSCO",
    "ASML.AS",
@@ -49700,69 +49704,69 @@
    "name": "Zilver",
    "kind": "metaal",
    "icon": "🥈",
-   "marketCap": 2406652174429,
-   "price": 42.75,
+   "marketCap": 2388074508521,
+   "price": 42.42,
    "jaren": {
     "2022": 2.29,
     "2023": -0.04,
     "2024": 21.33,
     "2025": 142.34
    },
-   "d1": 3.12,
-   "w1": -1.31,
-   "m1": 4.89,
-   "m3": -32.63,
-   "ytd": -39.04,
-   "y1": -39.81,
-   "y5": 86.05,
+   "d1": 2.32,
+   "w1": -2.07,
+   "m1": 4.08,
+   "m3": -33.15,
+   "ytd": -39.51,
+   "y1": -40.27,
+   "y5": 84.62,
    "high52": 121.3,
-   "fromHigh": 64.75
+   "fromHigh": 65.03
   },
   {
    "ticker": "BTC-USD",
    "name": "Bitcoin",
    "kind": "crypto",
    "icon": "₿",
-   "marketCap": 994574981422,
-   "price": 49358.2,
+   "marketCap": 1007369977856,
+   "price": 49884.85,
    "jaren": {
     "2022": -64.27,
     "2023": 155.42,
     "2024": 121.05,
     "2025": -6.34
    },
-   "d1": 5.02,
-   "w1": 8.0,
-   "m1": -18.25,
-   "m3": -41.26,
-   "ytd": -43.6,
-   "y1": -43.42,
-   "y5": -2.13,
+   "d1": 1.42,
+   "w1": 6.03,
+   "m1": -17.54,
+   "m3": -40.9,
+   "ytd": -42.99,
+   "y1": -42.86,
+   "y5": -1.82,
    "high52": 97860.6,
-   "fromHigh": 49.56
+   "fromHigh": 49.02
   },
   {
    "ticker": "ETH-USD",
    "name": "Ethereum",
    "kind": "crypto",
    "icon": "Ξ",
-   "marketCap": 191323365897,
-   "price": 1562.55,
+   "marketCap": 194403876864,
+   "price": 1585.1,
    "jaren": {
     "2022": -67.5,
     "2023": 90.64,
     "2024": 46.07,
     "2025": -10.97
    },
-   "d1": 2.52,
-   "w1": 3.15,
-   "m1": -7.58,
-   "m3": -41.92,
-   "ytd": -47.34,
-   "y1": -46.19,
-   "y5": -61.83,
+   "d1": 1.61,
+   "w1": 1.39,
+   "m1": -6.08,
+   "m3": -41.19,
+   "ytd": -46.58,
+   "y1": -45.82,
+   "y5": -61.03,
    "high52": 3397.9,
-   "fromHigh": 54.01
+   "fromHigh": 53.35
   }
  ],
  "commodities": [
@@ -49835,21 +49839,21 @@
      "unit": "$/troy ounce",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/SI=F/",
-     "price": 42.753,
+     "price": 42.424,
      "jaren": {
       "2022": 2.29,
       "2023": -0.04,
       "2024": 21.33,
       "2025": 142.34
      },
-     "d1": 3.12,
-     "w1": -1.31,
-     "m1": 4.89,
-     "m3": -32.63,
-     "ytd": -39.04,
-     "y1": -39.81,
-     "y5": 86.05,
-     "fromHigh": 64.75,
+     "d1": 2.32,
+     "w1": -2.07,
+     "m1": 4.08,
+     "m3": -33.15,
+     "ytd": -39.51,
+     "y1": -40.27,
+     "y5": 84.62,
+     "fromHigh": 65.03,
      "date": "2026-12-24",
      "spark": [
       49.972,
@@ -49881,7 +49885,7 @@
       41.925,
       40.977,
       41.461,
-      42.753
+      42.424
      ]
     },
     {
@@ -49892,21 +49896,21 @@
      "unit": "$/troy ounce",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/PL=F/",
-     "price": 1378.4,
+     "price": 1378.9,
      "jaren": {
       "2022": 11.33,
       "2023": -7.33,
       "2024": -10.15,
       "2025": 127.57
      },
-     "d1": 2.57,
-     "w1": 4.44,
-     "m1": 9.51,
-     "m3": -21.19,
-     "ytd": -32.25,
-     "y1": -38.53,
-     "y5": 42.26,
-     "fromHigh": 51.68,
+     "d1": 2.6,
+     "w1": 4.48,
+     "m1": 9.55,
+     "m3": -21.17,
+     "ytd": -32.22,
+     "y1": -38.51,
+     "y5": 42.32,
+     "fromHigh": 51.66,
      "date": "2026-12-24",
      "spark": [
       1518.1,
@@ -49938,7 +49942,7 @@
       1316.2,
       1304.0,
       1343.9,
-      1378.4
+      1378.9
      ]
     },
     {
@@ -49949,21 +49953,21 @@
      "unit": "$/troy ounce",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/PA=F/",
-     "price": 929.6,
+     "price": 920.6,
      "jaren": {
       "2022": -6.23,
       "2023": -38.3,
       "2024": -18.22,
       "2025": 80.44
      },
-     "d1": 2.42,
-     "w1": 1.8,
-     "m1": 8.34,
-     "m3": -26.81,
-     "ytd": -42.94,
-     "y1": -47.37,
-     "y5": -52.19,
-     "fromHigh": 57.16,
+     "d1": 1.43,
+     "w1": 0.81,
+     "m1": 7.3,
+     "m3": -27.52,
+     "ytd": -43.49,
+     "y1": -47.88,
+     "y5": -52.65,
+     "fromHigh": 57.57,
      "date": "2026-12-24",
      "spark": [
       989.7,
@@ -49995,7 +49999,7 @@
       903.9,
       886.0,
       907.6,
-      929.6
+      920.6
      ]
     }
    ]
@@ -50012,21 +50016,21 @@
      "unit": "$/pound",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/HG=F/",
-     "price": 5.5135,
+     "price": 5.455,
      "jaren": {
       "2022": -14.58,
       "2023": 1.97,
       "2024": 2.72,
       "2025": 41.24
      },
-     "d1": 1.89,
-     "w1": 1.88,
-     "m1": 2.82,
-     "m3": -17.94,
-     "ytd": -2.07,
-     "y1": 0.27,
-     "y5": 23.48,
-     "fromHigh": 19.28,
+     "d1": 0.81,
+     "w1": 0.8,
+     "m1": 1.72,
+     "m3": -18.81,
+     "ytd": -3.11,
+     "y1": -0.79,
+     "y5": 22.17,
+     "fromHigh": 20.13,
      "date": "2026-12-24",
      "spark": [
       6.1825,
@@ -50058,7 +50062,7 @@
       5.416,
       5.3885,
       5.411,
-      5.5135
+      5.455
      ]
     },
     {
@@ -50069,21 +50073,21 @@
      "unit": "$/ton",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/ALI=F/",
-     "price": 2644.5,
+     "price": 2735.5,
      "jaren": {
       "2022": -12.43,
       "2023": -3.24,
       "2024": 8.13,
       "2025": 15.25
      },
-     "d1": -4.05,
-     "w1": -9.52,
-     "m1": -7.94,
-     "m3": -22.83,
-     "ytd": -9.01,
-     "y1": -7.72,
-     "y5": -5.82,
-     "fromHigh": 36.96,
+     "d1": -0.75,
+     "w1": -6.41,
+     "m1": -4.77,
+     "m3": -20.17,
+     "ytd": -5.88,
+     "y1": -4.55,
+     "y5": -2.58,
+     "fromHigh": 34.79,
      "date": "2026-12-24",
      "spark": [
       3160.25,
@@ -50115,7 +50119,7 @@
       2892.75,
       2852.75,
       2756.25,
-      2644.5
+      2735.5
      ]
     },
     {
@@ -50207,21 +50211,21 @@
      "unit": "$/vat",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/BZ=F/",
-     "price": 88.22,
+     "price": 90.8,
      "jaren": {
       "2022": 10.45,
       "2023": -10.32,
       "2024": -3.12,
       "2025": -18.48
      },
-     "d1": -2.68,
-     "w1": -1.61,
-     "m1": -3.48,
-     "m3": -17.24,
-     "ytd": 44.98,
-     "y1": 41.74,
-     "y5": 12.24,
-     "fromHigh": 30.04,
+     "d1": 0.17,
+     "w1": 1.27,
+     "m1": -0.66,
+     "m3": -14.82,
+     "ytd": 49.22,
+     "y1": 45.89,
+     "y5": 15.52,
+     "fromHigh": 27.99,
      "date": "2026-12-24",
      "spark": [
       95.82,
@@ -50253,7 +50257,7 @@
       90.61,
       93.9,
       90.65,
-      88.22
+      90.8
      ]
     },
     {
@@ -50321,21 +50325,21 @@
      "unit": "$/MMBtu",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/NG=F/",
-     "price": 3.125,
+     "price": 3.444,
      "jaren": {
       "2022": 19.97,
       "2023": -43.82,
       "2024": 44.51,
       "2025": 1.46
      },
-     "d1": -11.8,
-     "w1": -13.36,
-     "m1": -5.96,
-     "m3": -5.22,
-     "ytd": -15.22,
-     "y1": -26.33,
-     "y5": -23.03,
-     "fromHigh": 60.07,
+     "d1": -2.79,
+     "w1": -4.52,
+     "m1": 3.64,
+     "m3": 4.46,
+     "ytd": -6.57,
+     "y1": -18.81,
+     "y5": -15.17,
+     "fromHigh": 56.0,
      "date": "2026-12-24",
      "spark": [
       3.34,
@@ -50367,7 +50371,7 @@
       3.499,
       3.579,
       3.543,
-      3.125
+      3.444
      ]
     },
     {
@@ -50390,21 +50394,21 @@
      "unit": "$/gallon",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/RB=F/",
-     "price": 2.4223,
+     "price": 2.418,
      "jaren": {
       "2022": 10.37,
       "2023": -14.51,
       "2024": -4.81,
       "2025": -14.79
      },
-     "d1": -2.21,
-     "w1": -1.62,
-     "m1": -1.3,
-     "m3": -32.05,
-     "ytd": 42.04,
-     "y1": 38.65,
-     "y5": 8.43,
-     "fromHigh": 36.64,
+     "d1": -2.39,
+     "w1": -1.79,
+     "m1": -1.48,
+     "m3": -32.17,
+     "ytd": 41.78,
+     "y1": 38.4,
+     "y5": 8.24,
+     "fromHigh": 36.75,
      "date": "2026-12-24",
      "spark": [
       2.6708,
@@ -50436,7 +50440,7 @@
       2.4704,
       2.5033,
       2.4771,
-      2.4223
+      2.418
      ]
     }
    ]
@@ -50598,21 +50602,21 @@
      "unit": "$/bushel",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/ZS=F/",
-     "price": 12.765,
+     "price": 12.79,
      "jaren": {
       "2022": 14.34,
       "2023": -14.86,
       "2024": -22.83,
       "2025": 3.23
      },
-     "d1": -0.64,
-     "w1": 1.35,
-     "m1": 3.44,
-     "m3": -3.11,
-     "ytd": 23.87,
-     "y1": 20.06,
-     "y5": -6.31,
-     "fromHigh": 4.18,
+     "d1": -0.45,
+     "w1": 1.55,
+     "m1": 3.65,
+     "m3": -2.92,
+     "ytd": 24.11,
+     "y1": 20.29,
+     "y5": -6.13,
+     "fromHigh": 4.0,
      "date": "2026-12-24",
      "spark": [
       12.27,
@@ -50644,7 +50648,7 @@
       12.9525,
       12.675,
       12.8475,
-      12.765
+      12.79
      ]
     },
     {
@@ -50838,21 +50842,21 @@
      "unit": "$/cwt",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/ZR=F/",
-     "price": 20.06,
+     "price": 19.58,
      "jaren": {
       "2022": 23.38,
       "2023": -4.13,
       "2024": -18.95,
       "2025": -31.59
      },
-     "d1": 3.56,
-     "w1": 7.04,
-     "m1": 6.5,
-     "m3": 21.1,
-     "ytd": 109.07,
-     "y1": 102.32,
-     "y5": 39.89,
-     "fromHigh": 0.1,
+     "d1": 1.08,
+     "w1": 4.48,
+     "m1": 3.96,
+     "m3": 18.2,
+     "ytd": 104.06,
+     "y1": 97.48,
+     "y5": 36.54,
+     "fromHigh": 0.05,
      "date": "2026-12-24",
      "spark": [
       18.29,
@@ -50884,7 +50888,7 @@
       19.22,
       19.3,
       19.37,
-      20.06
+      19.58
      ]
     }
    ]
@@ -50901,21 +50905,21 @@
      "unit": "$/pound",
      "currency": "USD",
      "src": "https://finance.yahoo.com/quote/LE=F/",
-     "price": 2.2673,
+     "price": 2.2257,
      "jaren": {
       "2022": 11.47,
       "2023": 12.18,
       "2024": 11.62,
       "2025": 19.68
      },
-     "d1": 3.29,
-     "w1": 4.99,
-     "m1": 0.37,
-     "m3": 3.49,
-     "ytd": -2.27,
-     "y1": -0.86,
-     "y5": 65.13,
-     "fromHigh": 12.37,
+     "d1": 1.4,
+     "w1": 3.07,
+     "m1": -1.47,
+     "m3": 1.6,
+     "ytd": -4.06,
+     "y1": -2.68,
+     "y5": 62.11,
+     "fromHigh": 13.97,
      "date": "2026-12-24",
      "spark": [
       2.189,
@@ -50947,7 +50951,7 @@
       2.2088,
       2.2025,
       2.195,
-      2.2673
+      2.2257
      ]
     },
     {
@@ -51010,11 +51014,11 @@
    ]
   }
  ],
- "eurusd": 1.070664,
+ "eurusd": 1.067464,
  "macro": {
   "ecb_deposit": {
    "value": 2.75,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "prev": 2.5,
    "since": "2026-12-23",
    "prev_until": "2026-12-22",
@@ -51024,7 +51028,7 @@
   },
   "ecb_mro": {
    "value": 2.9,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "prev": 2.65,
    "since": "2026-12-23",
    "prev_until": "2026-12-22",
@@ -57122,18 +57126,46 @@
  },
  "nieuws": [
   {
+   "t": "Dooft de echte kaars door het succes van de ledvariant? 'Wel zo veilig'",
+   "url": "https://nos.nl/l/2645357",
+   "src": "NOS",
+   "ts": "2026-12-25T19:30:01Z",
+   "img": "https://images.cdn.nos.nl/1/G/g/B/A/K/3MfET9dEoxxFDrRDzJt7LyTVydux5LQ9gyAaNQG/0x0x1920x1080-1024x576.webp"
+  },
+  {
+   "t": "Onenigheid tussen ziekenhuizen en verzekeraars: wat zijn de gevolgen?",
+   "url": "https://www.nu.nl/nujij/6420630/onenigheid-tussen-ziekenhuizen-en-verzekeraars-wat-zijn-de-gevolgen.html",
+   "src": "NU.nl",
+   "ts": "2026-12-25T14:11:27Z",
+   "img": "https://images.nu.nl/m/fdxxqoga1fnt_sqr256/370/0/4614/4614/onenigheid-tussen-ziekenhuizen-en-verzekeraars-wat-zijn-de-gevolgen.jpg"
+  },
+  {
+   "t": "Sligro roept op rundercarpaccio niet te eten vanwege ziekmakende poepbacterie",
+   "url": "https://www.nu.nl/economie/6420994/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.html",
+   "src": "NU.nl",
+   "ts": "2026-12-25T13:44:10Z",
+   "img": "https://images.nu.nl/m/y50x3hraexj6_sqr256/753/0/3192/3192/sligro-roept-op-rundercarpaccio-niet-te-eten-vanwege-ziekmakende-poepbacterie.jpg"
+  },
+  {
+   "t": "Hackers zien betaalgegevens in van honderdduizenden verzekerden",
+   "url": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html",
+   "src": "NU.nl",
+   "ts": "2026-12-25T13:02:51Z",
+   "img": "https://images.nu.nl/m/md2xxx9awb6k_sqr256/2088/0/5274/5274/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.jpg"
+  },
+  {
+   "t": "Tekort aan contant geld in Canada na waarschuwing voor cyberaanval",
+   "url": "https://www.nu.nl/economie/6420972/tekort-aan-contant-geld-in-canada-na-waarschuwing-voor-cyberaanval.html",
+   "src": "NU.nl",
+   "ts": "2026-12-25T09:08:28Z",
+   "img": "https://images.nu.nl/m/f7axtdka57s5_sqr256/1094/0/2343/2343/tekort-aan-contant-geld-in-canada-na-waarschuwing-voor-cyberaanval.jpg"
+  },
+  {
    "t": "Trump gaat ondanks eerdere kritiek wetten ondertekenen die ASML kunnen raken",
    "url": "https://nos.nl/l/2645280",
    "src": "NOS",
    "ts": "2026-12-24T20:21:50Z",
    "img": "https://images.cdn.nos.nl/8/2/a/g/t/a/pCDhbagREzsCHy2xKNDTWSfmgMgdG9CRyRNpGqf/0x337x4000x2250-1024x576.webp"
-  },
-  {
-   "t": "Trump gaat wetten ondertekenen over chipbeperkingen die ASML kunnen raken",
-   "url": "https://www.nu.nl/verkiezingen-vs/6420948/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.html",
-   "src": "NU.nl",
-   "ts": "2026-12-24T18:58:19Z",
-   "img": "https://images.nu.nl/m/fj9xl0sa59tk_sqr256/117/0/3744/3744/trump-gaat-wetten-ondertekenen-over-chipbeperkingen-die-asml-kunnen-raken.jpg"
   },
   {
    "t": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
@@ -57143,39 +57175,11 @@
    "img": "https://images.cdn.nos.nl/5/C/d/e/d/B/hrrSpv1aDJGWEMQpfnYaCfnxCiEXj1zeyzZyZuo/8x316x3616x2034-1024x576.webp"
   },
   {
-   "t": "Tata Steel werkt aan nieuwe opslag voor staalslakken in IJmuiden",
-   "url": "https://www.nu.nl/economie/6420939/tata-steel-werkt-aan-nieuwe-opslag-voor-staalslakken-in-ijmuiden.html",
-   "src": "NU.nl",
-   "ts": "2026-12-24T16:22:57Z",
-   "img": "https://images.nu.nl/m/r9nx4flah9k6_sqr256/1931/0/3640/3640/tata-steel-werkt-aan-nieuwe-opslag-voor-staalslakken-in-ijmuiden.jpg"
-  },
-  {
-   "t": "Toyota produceert in 2027 voor het eerst meer hybride auto's dan benzinewagens",
-   "url": "https://www.nu.nl/economie/6420929/toyota-produceert-in-2027-voor-het-eerst-meer-hybride-autos-dan-benzinewagens.html",
-   "src": "NU.nl",
-   "ts": "2026-12-24T14:18:49Z",
-   "img": "https://images.nu.nl/m/e30x1voa7eh0_sqr256/1012/0/3825/3825/toyota-produceert-in-2027-voor-het-eerst-meer-hybride-autos-dan-benzinewagens.jpg"
-  },
-  {
-   "t": "Prijzenoorlog legt het af tegen 'echte' oorlog: 2027 wordt duur boodschappenjaar",
-   "url": "https://www.nu.nl/economie/6420248/prijzenoorlog-legt-het-af-tegen-echte-oorlog-2027-wordt-duur-boodschappenjaar.html",
-   "src": "NU.nl",
-   "ts": "2026-12-24T14:06:32Z",
-   "img": "https://images.nu.nl/m/xqax4lva88ol_sqr256/179/0/5472/5472/prijzenoorlog-legt-het-af-tegen-echte-oorlog-2027-wordt-duur-boodschappenjaar.jpg"
-  },
-  {
    "t": "Rechter verbiedt verkoop van Meta-camerabrillen in Nederland",
    "url": "https://nos.nl/l/2645225",
    "src": "NOS",
    "ts": "2026-12-24T11:05:08Z",
    "img": "https://images.cdn.nos.nl/2/4/L/g/u/8/35sVc571HHcTXt5xm2RAotWcPK6DgEREQrUansz/8x307x3984x2241-1024x576.webp"
-  },
-  {
-   "t": "Internationaal Strafhof wil vanwege sancties VS uitwijken naar centrale bank",
-   "url": "https://nos.nl/l/2645155",
-   "src": "NOS",
-   "ts": "2026-12-23T17:20:00Z",
-   "img": "https://images.cdn.nos.nl/2/E/3/j/4/e/ev3R8g8FC8FTEAmKezNNnckbdcxqLcDZF9LBesh/268x336x3680x2070-1024x576.webp"
   }
  ]
 }

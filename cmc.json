@@ -62,7 +62,7 @@
 [
 "2222.SR",
 "Saudi Aramco",
-1694564039303.0,
+1681667862660.0,
 "Saudi Arabia"
 ],
 [
@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-893270430874.0,
+897553216489.0,
 "South Korea"
 ],
 [
@@ -126,16 +126,16 @@
 "United States"
 ],
 [
+"000660.KS",
+"SK Hynix",
+623279288301.0,
+"South Korea"
+],
+[
 "JNJ",
 "Johnson & Johnson",
 620508348416.0,
 "United States"
-],
-[
-"000660.KS",
-"SK Hynix",
-620305234483.0,
-"South Korea"
 ],
 [
 "MA",
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-459181923348.0,
+458563272158.0,
 "China"
 ],
 [
@@ -218,13 +218,13 @@
 [
 "688825.SS",
 "CXMT",
-392538313510.0,
+392009450586.0,
 "China"
 ],
 [
 "RO.SW",
 "Roche",
-387325743160.0,
+385392307359.0,
 "Switzerland"
 ],
 [
@@ -242,7 +242,7 @@
 [
 "1398.HK",
 "ICBC",
-364255267693.0,
+364250613786.0,
 "China"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "601988.SS",
 "Bank of China",
-337122067666.0,
+336667866493.0,
 "China"
 ],
 [
@@ -320,7 +320,7 @@
 [
 "SHEL",
 "Shell",
-274647138304.0,
+274460459008.0,
 "United Kingdom"
 ],
 [
@@ -354,16 +354,16 @@
 "United States"
 ],
 [
-"HSBC",
-"HSBC",
-267646615552.0,
-"United Kingdom"
-],
-[
 "CRWD",
 "CrowdStrike",
 267584094208.0,
 "United States"
+],
+[
+"HSBC",
+"HSBC",
+267575197696.0,
+"United Kingdom"
 ],
 [
 "MS",
@@ -372,21 +372,21 @@
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-260599686379.0,
-"France"
-],
-[
 "TM",
 "Toyota",
 259801530368.0,
 "Japan"
 ],
 [
+"OR.PA",
+"L'Oréal",
+259598235465.0,
+"France"
+],
+[
 "NESN.SW",
 "Nestlé",
-259312974082.0,
+258018546855.0,
 "Switzerland"
 ],
 [
@@ -452,7 +452,7 @@
 [
 "0857.HK",
 "PetroChina",
-228501825494.0,
+228498906041.0,
 "China"
 ],
 [
@@ -464,20 +464,20 @@
 [
 "0941.HK",
 "China Mobile",
-219364999589.0,
+219362196873.0,
 "China"
-],
-[
-"SIE.DE",
-"Siemens",
-215825964592.0,
-"Germany"
 ],
 [
 "GEV",
 "GE Vernova",
 215378313216.0,
 "United States"
+],
+[
+"SIE.DE",
+"Siemens",
+214996573305.0,
+"Germany"
 ],
 [
 "MUFG",
@@ -518,7 +518,7 @@
 [
 "ITX.MC",
 "Inditex",
-199277808600.0,
+198512009738.0,
 "Spain"
 ],
 [
@@ -528,16 +528,16 @@
 "United Kingdom"
 ],
 [
-"MC.PA",
-"LVMH",
-196210022237.0,
-"France"
-],
-[
 "WELL",
 "Welltower",
 195734437888.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+195456012480.0,
+"France"
 ],
 [
 "APH",
@@ -560,7 +560,7 @@
 [
 "ALV.DE",
 "Allianz SE",
-192915015847.0,
+192173668375.0,
 "Germany"
 ],
 [

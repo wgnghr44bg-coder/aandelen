@@ -140,7 +140,7 @@
 [
 "000660.KS",
 "SK Hynix",
-588317187522.0,
+590427712057.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-460497661896.0,
+462460594730.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-410193834688.0,
+412294692497.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "688825.SS",
 "CXMT",
-385234084513.0,
+385340355984.0,
 "China"
 ],
 [
@@ -228,16 +228,16 @@
 "Switzerland"
 ],
 [
+"1398.HK",
+"ICBC",
+367543970120.0,
+"China"
+],
+[
 "GE",
 "General Electric",
 366292271104.0,
 "United States"
-],
-[
-"1398.HK",
-"ICBC",
-366180152612.0,
-"China"
 ],
 [
 "ORCL",
@@ -246,16 +246,16 @@
 "United States"
 ],
 [
+"601988.SS",
+"Bank of China",
+340412884427.0,
+"China"
+],
+[
 "MRK",
 "Merck",
 340401127424.0,
 "United States"
-],
-[
-"601988.SS",
-"Bank of China",
-337995184702.0,
-"China"
 ],
 [
 "HD",
@@ -282,16 +282,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+294115136527.0,
+"China"
+],
+[
 "ANET",
 "Arista Networks",
 294019006464.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-293428521135.0,
-"China"
 ],
 [
 "PM",
@@ -434,7 +434,7 @@
 [
 "0857.HK",
 "PetroChina",
-234145444716.0,
+234378899993.0,
 "China"
 ],
 [

@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-862847248170.0,
+860889574315.0,
 "South Korea"
 ],
 [
@@ -140,7 +140,7 @@
 [
 "000660.KS",
 "SK Hynix",
-592529176917.0,
+590674193431.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-462255313192.0,
+461862583241.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-409309223547.0,
+409834660723.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "688825.SS",
 "CXMT",
-383795512632.0,
+383370254446.0,
 "China"
 ],
 [
@@ -228,16 +228,16 @@
 "Switzerland"
 ],
 [
+"1398.HK",
+"ICBC",
+366950966548.0,
+"China"
+],
+[
 "GE",
 "General Electric",
 366292271104.0,
 "United States"
-],
-[
-"1398.HK",
-"ICBC",
-365814209877.0,
-"China"
 ],
 [
 "ORCL",
@@ -288,16 +288,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+289587511033.0,
+"China"
+],
+[
 "PM",
 "Philip Morris International",
 289395572736.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-288846188484.0,
-"China"
 ],
 [
 "NVS",
@@ -432,16 +432,16 @@
 "United States"
 ],
 [
+"0857.HK",
+"PetroChina",
+231750451143.0,
+"China"
+],
+[
 "DIS",
 "Walt Disney",
 231438024704.0,
 "United States"
-],
-[
-"0857.HK",
-"PetroChina",
-230816453815.0,
-"China"
 ],
 [
 "SHOP",
@@ -464,7 +464,7 @@
 [
 "0941.HK",
 "China Mobile",
-221699507451.0,
+221561029091.0,
 "China"
 ],
 [

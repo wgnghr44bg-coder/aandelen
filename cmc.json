@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-465542666499.0,
+462003888064.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-415043304527.0,
+410835021079.0,
 "China"
 ],
 [
@@ -218,7 +218,7 @@
 [
 "688825.SS",
 "CXMT",
-382643127932.0,
+382856003107.0,
 "China"
 ],
 [
@@ -246,16 +246,16 @@
 "United States"
 ],
 [
-"601988.SS",
-"Bank of China",
-341429313526.0,
-"China"
-],
-[
 "MRK",
 "Merck",
 338231689216.0,
 "United States"
+],
+[
+"601988.SS",
+"Bank of China",
+337554915758.0,
+"China"
 ],
 [
 "HD",
@@ -282,16 +282,16 @@
 "United States"
 ],
 [
+"600519.SS",
+"Kweichow Moutai",
+295125390214.0,
+"China"
+],
+[
 "ANET",
 "Arista Networks",
 294675972096.0,
 "United States"
-],
-[
-"600519.SS",
-"Kweichow Moutai",
-294614317385.0,
-"China"
 ],
 [
 "PM",
@@ -408,16 +408,16 @@
 "Germany"
 ],
 [
-"0857.HK",
-"PetroChina",
-235745011950.0,
-"China"
-],
-[
 "WFC",
 "Wells Fargo",
 235585224704.0,
 "United States"
+],
+[
+"0857.HK",
+"PetroChina",
+233177480714.0,
+"China"
 ],
 [
 "LIN",
@@ -450,16 +450,16 @@
 "Canada"
 ],
 [
-"0941.HK",
-"China Mobile",
-224104850546.0,
-"China"
-],
-[
 "DELL",
 "Dell",
 224072515584.0,
 "United States"
+],
+[
+"0941.HK",
+"China Mobile",
+222166957710.0,
+"China"
 ],
 [
 "LRCX",
@@ -594,9 +594,9 @@
 "United States"
 ],
 [
-"3968.HK",
-"CM Bank",
-178346351583.0,
-"China"
+"2454.TW",
+"MediaTek",
+178774180643.0,
+"Taiwan"
 ]
 ]

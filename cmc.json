@@ -230,7 +230,7 @@
 [
 "1398.HK",
 "ICBC",
-369080935233.0,
+368171890300.0,
 "China"
 ],
 [
@@ -408,16 +408,16 @@
 "Germany"
 ],
 [
+"0857.HK",
+"PetroChina",
+235745011950.0,
+"China"
+],
+[
 "WFC",
 "Wells Fargo",
 235585224704.0,
 "United States"
-],
-[
-"0857.HK",
-"PetroChina",
-234344535807.0,
-"China"
 ],
 [
 "LIN",
@@ -450,16 +450,16 @@
 "Canada"
 ],
 [
+"0941.HK",
+"China Mobile",
+224104850546.0,
+"China"
+],
+[
 "DELL",
 "Dell",
 224072515584.0,
 "United States"
-],
-[
-"0941.HK",
-"China Mobile",
-223135912486.0,
-"China"
 ],
 [
 "LRCX",
@@ -588,15 +588,15 @@
 "United States"
 ],
 [
-"2454.TW",
-"MediaTek",
-179740516934.0,
-"Taiwan"
-],
-[
 "KLAC",
 "KLA",
 178883706880.0,
 "United States"
+],
+[
+"3968.HK",
+"CM Bank",
+178346351583.0,
+"China"
 ]
 ]

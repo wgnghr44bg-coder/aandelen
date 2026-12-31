@@ -378,12 +378,6 @@
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-256124481688.0,
-"France"
-],
-[
 "AMGN",
 "Amgen",
 255791644672.0,
@@ -394,6 +388,12 @@
 "Netflix",
 255741984768.0,
 "United States"
+],
+[
+"OR.PA",
+"L'Oréal",
+253780665721.0,
+"France"
 ],
 [
 "RY",
@@ -518,7 +518,7 @@
 [
 "ITX.MC",
 "Inditex",
-196935351197.0,
+195154035794.0,
 "Spain"
 ],
 [
@@ -526,12 +526,6 @@
 "Abbott Laboratories",
 193007583232.0,
 "United States"
-],
-[
-"MC.PA",
-"LVMH",
-192630660347.0,
-"France"
 ],
 [
 "ALV.DE",
@@ -550,6 +544,12 @@
 "Amphenol",
 191985074176.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+190500428031.0,
+"France"
 ],
 [
 "PEP",

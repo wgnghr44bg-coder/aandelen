@@ -92,7 +92,7 @@
 [
 "005930.KS",
 "Samsung",
-859884355282.0,
+864297799405.0,
 "South Korea"
 ],
 [
@@ -134,7 +134,7 @@
 [
 "000660.KS",
 "SK Hynix",
-594337786501.0,
+597388285785.0,
 "South Korea"
 ],
 [
@@ -176,7 +176,7 @@
 [
 "601939.SS",
 "China Construction Bank",
-458389357334.0,
+457653475700.0,
 "China"
 ],
 [
@@ -194,7 +194,7 @@
 [
 "601288.SS",
 "Agricultural Bank of China",
-406033517951.0,
+405381686480.0,
 "China"
 ],
 [
@@ -218,13 +218,13 @@
 [
 "688825.SS",
 "CXMT",
-387368770476.0,
+386746902714.0,
 "China"
 ],
 [
 "RO.SW",
 "Roche",
-382381591639.0,
+380002477553.0,
 "Switzerland"
 ],
 [
@@ -254,7 +254,7 @@
 [
 "601988.SS",
 "Bank of China",
-336046473200.0,
+335506996390.0,
 "China"
 ],
 [
@@ -284,7 +284,7 @@
 [
 "600519.SS",
 "Kweichow Moutai",
-294565612879.0,
+294092727937.0,
 "China"
 ],
 [
@@ -366,28 +366,28 @@
 "United States"
 ],
 [
-"NESN.SW",
-"Nestlé",
-257429201521.0,
-"Switzerland"
-],
-[
 "NFLX",
 "Netflix",
 255988367360.0,
 "United States"
 ],
 [
-"OR.PA",
-"L'Oréal",
-255735738431.0,
-"France"
+"NESN.SW",
+"Nestlé",
+255827520236.0,
+"Switzerland"
 ],
 [
 "MS",
 "Morgan Stanley",
 255510773760.0,
 "United States"
+],
+[
+"OR.PA",
+"L'Oréal",
+254642846261.0,
+"France"
 ],
 [
 "AMGN",
@@ -462,16 +462,16 @@
 "Canada"
 ],
 [
-"SIE.DE",
-"Siemens",
-215946448589.0,
-"Germany"
-],
-[
 "LRCX",
 "Lam Research",
 215219650560.0,
 "United States"
+],
+[
+"SIE.DE",
+"Siemens",
+215023596803.0,
+"Germany"
 ],
 [
 "VZ",
@@ -518,7 +518,7 @@
 [
 "ITX.MC",
 "Inditex",
-196080703332.0,
+195242748235.0,
 "Spain"
 ],
 [
@@ -530,20 +530,20 @@
 [
 "ALV.DE",
 "Allianz SE",
-192280861979.0,
+191459145586.0,
 "Germany"
-],
-[
-"MC.PA",
-"LVMH",
-191047595519.0,
-"France"
 ],
 [
 "ABT",
 "Abbott Laboratories",
 190530895872.0,
 "United States"
+],
+[
+"MC.PA",
+"LVMH",
+190231149517.0,
+"France"
 ],
 [
 "PEP",

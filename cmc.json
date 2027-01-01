@@ -180,6 +180,12 @@
 "China"
 ],
 [
+"601288.SS",
+"Agricultural Bank of China",
+428634705039.0,
+"China"
+],
+[
 "PANW",
 "Palo Alto Networks",
 422133563392.0,
@@ -190,12 +196,6 @@
 "Chevron",
 421217107968.0,
 "United States"
-],
-[
-"601288.SS",
-"Agricultural Bank of China",
-405381686480.0,
-"China"
 ],
 [
 "0700.HK",
@@ -222,16 +222,16 @@
 "China"
 ],
 [
+"1398.HK",
+"ICBC",
+382249439225.0,
+"China"
+],
+[
 "RO.SW",
 "Roche",
 380002477553.0,
 "Switzerland"
-],
-[
-"1398.HK",
-"ICBC",
-371261256990.0,
-"China"
 ],
 [
 "GE",
@@ -320,7 +320,7 @@
 [
 "SHEL",
 "Shell",
-277471297536.0,
+277368012800.0,
 "United Kingdom"
 ],
 [
@@ -344,7 +344,7 @@
 [
 "HSBC",
 "HSBC",
-262489276416.0,
+262479462400.0,
 "United Kingdom"
 ],
 [

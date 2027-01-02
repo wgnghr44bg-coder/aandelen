@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T13:09:17Z",
+ "updated": "2027-01-02T11:44:00Z",
  "lenders": [
   {
    "id": "rnhb",
    "name": "RNHB",
    "url": "https://www.rnhb.nl/rente",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
@@ -15,7 +15,7 @@
    "id": "nibc",
    "name": "NIBC",
    "url": "https://nibc.nl/vastgoed-hypotheek/rentes-vastgoed-hypotheek",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
@@ -25,7 +25,7 @@
    "id": "domivest",
    "name": "Domivest",
    "url": "https://www.domivest.nl/",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
@@ -35,7 +35,7 @@
    "id": "nestr",
    "name": "Nestr",
    "url": "https://www.nestr.nl/rente",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [
     {
      "seg": "residentieel",
@@ -315,7 +315,7 @@
    "id": "dcmf",
    "name": "DCMF",
    "url": "https://dcmf.nl/verhuurhypotheek/",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [
     {
      "seg": "residentieel",
@@ -416,7 +416,7 @@
    "id": "solidbriq",
    "name": "SolidBriq",
    "url": "https://www.solidbriq.nl/actuele-rentetarieven/",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [
     {
      "seg": "residentieel",
@@ -626,7 +626,7 @@
    "id": "mogelijk",
    "name": "Mogelijk",
    "url": "https://www.mogelijk.nl/verhuurhypotheek",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [
     {
      "seg": "residentieel",
@@ -704,7 +704,7 @@
    "id": "hyra",
    "name": "Hyra",
    "url": "https://hyra.nl/",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "segments": [],
    "facts": [],
    "status": "aanvraag",
